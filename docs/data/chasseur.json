@@ -1,26 +1,23 @@
 {
- "t": "2026-11-28T20:51:27Z",
+ "t": "2026-11-28T20:57:15Z",
  "nb_analyses": 450,
- "nb_en_mouvement": 15,
+ "nb_en_mouvement": 14,
  "tendance": [
   "ADA",
-  "BONK",
   "BTC",
   "ETH",
   "FIS",
   "HIMX",
-  "KHC",
-  "MDB",
+  "LTC",
   "MELANIA",
   "O",
-  "OKTA",
   "PBR",
   "PEARL",
   "PENGU",
   "PUMPCHAN",
   "SNOW",
   "SOL",
-  "SONY",
+  "TOSHI",
   "TRUMP",
   "USD1",
   "VAR",
@@ -29,15 +26,17 @@
   "WCT",
   "WDAY",
   "WLFI",
+  "XLM",
   "XMR",
   "XRP",
+  "ZBCN",
   "ZYLO"
  ],
  "buzz_reseaux": {
   "ETH": {
    "source": "Reddit + StockTwits",
-   "mentions": 37,
-   "x_vs_hier": 2.8
+   "mentions": 38,
+   "x_vs_hier": 2.9
   },
   "WLFI": {
    "source": "StockTwits",
@@ -54,47 +53,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SNOW": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "VRTX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "KHC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SONY": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "WDAY": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MDB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "OKTA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "PBR": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "BONK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -104,7 +63,47 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "SNOW": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "XLM": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LTC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "PBR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "HIMX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TRUMP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "WDAY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ZBCN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TOSHI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -112,22 +111,12 @@
  },
  "candidats": [
   {
-   "sym": "PORTAL",
-   "pair": "PORTALEUR",
-   "action": false,
-   "variation_24h_pct": -63.48,
-   "volume_24h_eur": 96260.1,
-   "spread_pct": 0.4418,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "SKY",
    "pair": "SKYEUR",
    "action": false,
-   "variation_24h_pct": -8.82,
-   "volume_24h_eur": 197246.52,
-   "spread_pct": 0.1155,
+   "variation_24h_pct": -8.93,
+   "volume_24h_eur": 196440.25,
+   "spread_pct": 0.1156,
    "tendance": false,
    "impulsion": null
   },
@@ -137,7 +126,7 @@
    "action": false,
    "variation_24h_pct": -9.14,
    "volume_24h_eur": 63345.47,
-   "spread_pct": 0.2553,
+   "spread_pct": 0.2128,
    "tendance": false,
    "impulsion": null
   },
@@ -145,9 +134,9 @@
    "sym": "GENIUS",
    "pair": "GENIUSEUR",
    "action": false,
-   "variation_24h_pct": -9.16,
-   "volume_24h_eur": 51560.26,
-   "spread_pct": 0.1316,
+   "variation_24h_pct": -9.28,
+   "volume_24h_eur": 51651.77,
+   "spread_pct": 0.1757,
    "tendance": false,
    "impulsion": null
   },
@@ -166,7 +155,7 @@
    "pair": "WEUR",
    "action": false,
    "variation_24h_pct": -6.4,
-   "volume_24h_eur": 123615.08,
+   "volume_24h_eur": 123592.16,
    "spread_pct": 0.2532,
    "tendance": false,
    "impulsion": null
@@ -176,8 +165,8 @@
    "pair": "MNTEUR",
    "action": false,
    "variation_24h_pct": 6.93,
-   "volume_24h_eur": 48903.59,
-   "spread_pct": 0.1112,
+   "volume_24h_eur": 48760.76,
+   "spread_pct": 0.3893,
    "tendance": false,
    "impulsion": null
   },
@@ -188,6 +177,16 @@
    "variation_24h_pct": -6.37,
    "volume_24h_eur": 48402.76,
    "spread_pct": 0.4255,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "GALA",
+   "pair": "GALAEUR",
+   "action": false,
+   "variation_24h_pct": -5.91,
+   "volume_24h_eur": 59717.91,
+   "spread_pct": 0.1612,
    "tendance": false,
    "impulsion": null
   }
