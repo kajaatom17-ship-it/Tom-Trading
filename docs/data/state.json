@@ -2,7 +2,7 @@
  "mode": "PAPER_ONLY",
  "devise": "EUR",
  "capital_initial": 500,
- "cash": 155.5653426982832,
+ "cash": 155.51939135494726,
  "positions": [
   {
    "id": "P0027",
@@ -20,13 +20,13 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T13:31:00Z",
+   "verifie_jusqu_a": "2026-11-28T16:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.284e-06,
+   "dernier_prix": 3.271e-06,
    "atr": 3.3103e-08,
-   "rollover": 0.15426871508738885,
-   "rollover_periodes": 27
+   "rollover": 0.15998237120173658,
+   "rollover_periodes": 28
   },
   {
    "id": "P0028",
@@ -44,13 +44,13 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T13:31:00Z",
+   "verifie_jusqu_a": "2026-11-28T16:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54256.2,
+   "dernier_prix": 54435.9,
    "atr": 640.9446,
-   "rollover": 0.4723840812721193,
-   "rollover_periodes": 27
+   "rollover": 0.4898797879859015,
+   "rollover_periodes": 28
   },
   {
    "id": "P0029",
@@ -68,13 +68,13 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-28T13:31:00Z",
+   "verifie_jusqu_a": "2026-11-28T16:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.85765792146707,
+   "dernier_prix": 45.002424896827506,
    "atr": 0.4821303,
-   "rollover": 0.052156824702368675,
-   "rollover_periodes": 4
+   "rollover": 0.06519603087796084,
+   "rollover_periodes": 5
   },
   {
    "id": "P0030",
@@ -92,13 +92,13 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-28T13:31:00Z",
+   "verifie_jusqu_a": "2026-11-28T16:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.93026107486342,
+   "dernier_prix": 98.92664000805249,
    "atr": 0.5475606,
-   "rollover": 0.0388110973287555,
-   "rollover_periodes": 4
+   "rollover": 0.04851387166094437,
+   "rollover_periodes": 5
   },
   {
    "id": "P0031",
@@ -116,16 +116,16 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-28T13:31:00Z",
+   "verifie_jusqu_a": "2026-11-28T16:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 251.2651104054759,
+   "dernier_prix": 251.13695634270655,
    "atr": 0.9690521,
    "rollover": 0.019398401774060093,
    "rollover_periodes": 1
   }
  ],
- "frais_cumules": 19.63192728167997,
+ "frais_cumules": 19.677878625015882,
  "pnl_realise": -15.851976589443927,
  "pic_equity": 516.8047301078759,
  "entrees_par_jour": {
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-28T13:31:25Z",
+ "maj": "2026-11-28T16:53:22Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -164,47 +164,32 @@
   "2026-11-28": 484.24
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-28T13:28:28Z",
+ "chasseur_t": "2026-11-28T16:53:15Z",
  "tendance": [
   "WLFI",
-  "PENGU",
+  "VAR",
   "USD1",
   "PUMPCHAN",
-  "TRUMP",
+  "PENGU",
   "ZYLO",
-  "BTW",
-  "AERO",
-  "PEARL",
-  "ZEC",
+  "TRUMP",
   "BTC",
   "HYPE",
-  "BDX",
-  "ETHFI",
-  "XMR"
+  "UNI",
+  "O",
+  "PEARL",
+  "BTW",
+  "TAO",
+  "ICP"
  ],
- "tendance_t": "2026-11-28T12:46:26Z",
+ "tendance_t": "2026-11-28T16:53:15Z",
  "buzz": {
   "ETH": {
    "source": "Reddit",
-   "mentions": 39,
-   "x_vs_hier": 3.0
-  },
-  "TSLA": {
-   "source": "Reddit",
-   "mentions": 44,
-   "x_vs_hier": 3.7
-  },
-  "GOOG": {
-   "source": "Reddit",
-   "mentions": 32,
-   "x_vs_hier": 3.6
+   "mentions": 40,
+   "x_vs_hier": 4.4
   },
   "WLFI": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "GNRC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -214,77 +199,82 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MELANIA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TJX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "PRAX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "NIGHT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "DFTX": {
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "VRTX": {
+  "LUNC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LTC": {
+  "UEC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NTSK": {
+  "AVAX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MDB": {
+  "ABSI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NEM": {
+  "MLTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "AXON": {
+  "BONK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CURLF": {
+  "UUP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "S": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "KYMR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "PYTH": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "BNB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-28T13:22:31Z",
- "sources_t": "2026-11-28T13:12:23Z",
+ "buzz_t": "2026-11-28T16:53:16Z",
+ "sources_t": "2026-11-28T16:53:20Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 7,
+   "mentions": 13,
    "sentiment": "bearish",
    "titres": [
-    "BTC slid under its value-area low at 59,400 and is pressing a",
-    "BTCUSD – Bearish Pressure Builds Within a Contracting Market"
+    "BTC cycle low: two scenarios, one switch level at 52,000",
+    "BTCUSD – Bullish Trendline Support, Target 62,000"
    ]
   },
   {
@@ -292,35 +282,8 @@
    "mentions": 6,
    "sentiment": "neutral",
    "titres": [
-    "CoreWeave revenue more than doubles as Nvidia props up the AI cloud",
-    "AI data centers in space: Millions of satellites and so many unknowns"
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 4,
-   "sentiment": "neutral",
-   "titres": [
-    "BNB Chain, Woori Bank and BPN reportedly plan cross-border stablecoin pilot",
-    "Binance taps SAFU and futures insurance fund after $6.3B hack"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 3,
-   "sentiment": "bearish",
-   "titres": [
-    "⛽ ETH Gas: 🐢 0.051750493 | 🚶 0.052750493 | 🚀 0.057325493 Gwei",
-    "Ethereum in the upcoming week??"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "BNB Chain, Woori Bank and BPN reportedly plan cross-border stablecoin pilot",
-    "Biggest US Bank Failure Since 2024 Will Cost the FDIC $1.83 Billion"
+    "Nvidia H100 rental prices could soar with AI advancements, predicts investor",
+    "Global AI-related debt issuance hits a record $599 billion in 2026"
    ]
   },
   {
@@ -328,17 +291,17 @@
    "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "BNB Chain, Woori Bank and BPN reportedly plan cross-border stablecoin pilot",
-    "Ripple’s RLUSD stablecoin hits record supply as XRP slips below $1"
+    "ARX/USDT: +100% Oversold Mean-Reversion Squeeze Setup",
+    "BTC Price Prediction: A Massive Move Is Coming!"
    ]
   },
   {
-   "sujet": "Security",
-   "mentions": 2,
+   "sujet": "Ethereum",
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Binance taps SAFU and futures insurance fund after $6.3B hack",
-    "CZ says crypto leaders are discussing a security alliance after Binance’s $6.3 billion hack"
+    "Ethereum Bearish Setup: Why $1,720 Is the Level to Watch",
+    "ETH | Ethereum Support Retest Could Trigger a Strong Rally 30 M"
    ]
   },
   {
@@ -346,8 +309,35 @@
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Ripple’s RLUSD stablecoin hits record supply as XRP slips below $1",
-    "Ripple’s stablecoin gains traction as XRP price falls below $1"
+    "XRP 4 closes in 0.9379-0.9489: 0.86 floor, 0.9781 lid",
+    "XRPUSDT | A1000x Golden AS – Massive Buy Opportunity"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "BNB Chain tops four real-world asset metrics as RWA market cap hits $6.1B",
+    "ETH 4H — Bitman long: failed breakout, −9.3% flush to 1,608"
+   ]
+  },
+  {
+   "sujet": "SEC/Regulation",
+   "mentions": 2,
+   "sentiment": "bullish",
+   "titres": [
+    "Global AI-related debt issuance hits a record $599 billion in 2026",
+    "Here’s what happened in crypto today"
+   ]
+  },
+  {
+   "sujet": "Security",
+   "mentions": 2,
+   "sentiment": "bearish",
+   "titres": [
+    "Bitcoin wallet from 2010 wakes up, sparks AI hacking fears",
+    "Bybit declines to publish full postmortem of $1.4B hack"
    ]
   }
  ],
