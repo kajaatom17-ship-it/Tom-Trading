@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T21:18:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.254e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T21:18:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54218.8,
+   "dernier_prix": 54207.1,
    "atr": 640.9446,
    "rollover": 0.5073754946996837,
    "rollover_periodes": 29
@@ -68,7 +68,7 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-28T21:18:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
    "dernier_prix": 44.93754861142883,
@@ -92,7 +92,7 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-28T21:18:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
    "dernier_prix": 98.9248295740495,
@@ -116,7 +116,7 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-28T21:18:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
    "dernier_prix": 251.39772155373564,
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-28T21:18:47Z",
+ "maj": "2026-11-28T21:20:51Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -164,7 +164,7 @@
   "2026-11-28": 484.24
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-28T21:14:54Z",
+ "chasseur_t": "2026-11-28T21:20:45Z",
  "tendance": [
   "WLFI",
   "VAR",
@@ -261,24 +261,24 @@
   }
  },
  "buzz_t": "2026-11-28T21:14:55Z",
- "sources_t": "2026-11-28T21:00:08Z",
+ "sources_t": "2026-11-28T21:20:50Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
    "mentions": 17,
    "sentiment": "neutral",
    "titres": [
-    "BTCUSDT: Bitcoin Eyes a Recovery Towards $68K",
-    "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?"
+    "Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
+    "BTC Playing out as Expected"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 11,
+   "mentions": 13,
    "sentiment": "bullish",
    "titres": [
-    "Leopold Aschenbrenner’s hedge fund is spending nearly $50,000 a day on Claude",
-    "Federal Reserve flags more than $3 trillion in Big Tech AI commitments"
+    "Oklo teams up with Nvidia and Los Alamos on AI-powered nuclear fuel research",
+    "Leopold Aschenbrenner’s fund takes a brutal quarter while still paying for Claude"
    ]
   },
   {
@@ -286,13 +286,13 @@
    "mentions": 5,
    "sentiment": "bearish",
    "titres": [
-    "Bank of Japan explores blockchain integration with stablecoins, tokenized finance",
-    "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking"
+    "PARTI/USDT: +90% Post-Flush Short-Squeeze Setup",
+    "WCT/USDT: +70% Oversold Mean-Reversion Squeeze Setup"
    ]
   },
   {
    "sujet": "Coinbase",
-   "mentions": 3,
+   "mentions": 2,
    "sentiment": "neutral",
    "titres": [
     "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?",
@@ -300,12 +300,19 @@
    ]
   },
   {
-   "sujet": "XRP",
-   "mentions": 2,
+   "sujet": "Binance",
+   "mentions": 1,
    "sentiment": "bearish",
    "titres": [
-    "XRP's Weekend Bounce Faces a Lower High",
-    "XRP 4 closes in 0.9379-0.9489: 0.86 floor, 0.9781 lid"
+    "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink"
    ]
   },
   {
@@ -322,14 +329,6 @@
    "sentiment": "neutral",
    "titres": [
     "More Americans own Bitcoin than ETFs, says Bloomberg’s Eric Balchunas"
-   ]
-  },
-  {
-   "sujet": "Chainlink",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "LINK Cuts 11 Blockchains From CCIP on Nov. 30, Leaving Chainlink Near $9. What's Next?"
    ]
   }
  ],
