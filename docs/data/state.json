@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T21:40:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:41:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.254e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T21:40:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:41:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54153.8,
+   "dernier_prix": 54155.0,
    "atr": 640.9446,
    "rollover": 0.5073754946996837,
    "rollover_periodes": 29
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-28T21:40:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:41:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.792372028330384,
+   "dernier_prix": 44.79155228578749,
    "atr": 0.4821303,
    "rollover": 0.07823523705355301,
    "rollover_periodes": 6
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-28T21:40:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:41:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.92754524990393,
+   "dernier_prix": 98.92573478276783,
    "atr": 0.5475606,
    "rollover": 0.05821664599313324,
    "rollover_periodes": 6
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-28T21:40:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:41:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 251.40462290221632,
+   "dernier_prix": 251.4000219611288,
    "atr": 0.9690521,
    "rollover": 0.05819520532218028,
    "rollover_periodes": 3
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-28T21:40:15Z",
+ "maj": "2026-11-28T21:41:13Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -261,20 +261,20 @@
   }
  },
  "buzz_t": "2026-11-28T21:32:26Z",
- "sources_t": "2026-11-28T21:20:50Z",
+ "sources_t": "2026-11-28T21:41:12Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 17,
+   "mentions": 16,
    "sentiment": "neutral",
    "titres": [
-    "Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
-    "BTC Playing out as Expected"
+    "BTC Buy Setup with small stop!",
+    "BTC/USD: Range Consolidation, Liquidity Sweep & Bullish Breakout"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 13,
+   "mentions": 11,
    "sentiment": "bullish",
    "titres": [
     "Oklo teams up with Nvidia and Los Alamos on AI-powered nuclear fuel research",
@@ -283,7 +283,7 @@
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 5,
+   "mentions": 4,
    "sentiment": "bearish",
    "titres": [
     "PARTI/USDT: +90% Post-Flush Short-Squeeze Setup",
@@ -295,24 +295,16 @@
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?",
-    "XRP's Weekend Bounce Faces a Lower High"
+    "XRP's Weekend Bounce Faces a Lower High",
+    "BTCUSD 1H Fair Value Gap: One Box Run Through, One Intact"
    ]
   },
   {
    "sujet": "Binance",
    "mentions": 1,
-   "sentiment": "bearish",
-   "titres": [
-    "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink"
+    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
    ]
   },
   {
@@ -329,6 +321,14 @@
    "sentiment": "neutral",
    "titres": [
     "More Americans own Bitcoin than ETFs, says Bloomberg’s Eric Balchunas"
+   ]
+  },
+  {
+   "sujet": "XRP",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "XRP's Weekend Bounce Faces a Lower High"
    ]
   }
  ],
