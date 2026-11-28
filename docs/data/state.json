@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T18:14:00Z",
+   "verifie_jusqu_a": "2026-11-28T18:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.262e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T18:14:00Z",
+   "verifie_jusqu_a": "2026-11-28T18:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54330.5,
+   "dernier_prix": 54342.7,
    "atr": 640.9446,
    "rollover": 0.4898797879859015,
    "rollover_periodes": 28
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-28T18:14:00Z",
+   "verifie_jusqu_a": "2026-11-28T18:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.036554456532684,
+   "dernier_prix": 45.035318230062586,
    "atr": 0.4821303,
    "rollover": 0.07823523705355301,
    "rollover_periodes": 6
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-28T18:14:00Z",
+   "verifie_jusqu_a": "2026-11-28T18:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.92120890483032,
+   "dernier_prix": 98.91849357684004,
    "atr": 0.5475606,
    "rollover": 0.04851387166094437,
    "rollover_periodes": 5
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-28T18:14:00Z",
+   "verifie_jusqu_a": "2026-11-28T18:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 251.20551931118413,
+   "dernier_prix": 251.19862386999966,
    "atr": 0.9690521,
    "rollover": 0.038796803548120186,
    "rollover_periodes": 2
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-28T18:14:34Z",
+ "maj": "2026-11-28T18:15:32Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -266,21 +266,39 @@
   }
  },
  "buzz_t": "2026-11-28T18:00:56Z",
- "sources_t": "2026-11-28T17:54:57Z",
+ "sources_t": "2026-11-28T18:15:31Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 11,
+   "mentions": 16,
+   "sentiment": "bullish",
+   "titres": [
+    "BTC/USD Bullish Ascending Channel – Potential Rally Toward 61,72",
+    "Stacks lets institutions earn yield on Bitcoin without moving it off layer 1"
+   ]
+  },
+  {
+   "sujet": "AI",
+   "mentions": 9,
+   "sentiment": "neutral",
+   "titres": [
+    "Fed warns US banks face nearly $1 trillion in AI exposure",
+    "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
+   "mentions": 5,
    "sentiment": "bearish",
    "titres": [
-    "Title: BTCUSD Weekly: Third Touch of the 2020 Support Line Into",
-    "#BTC: Beware the Risk of a Rebound"
+    "Bank of Japan explores blockchain integration with stablecoins, tokenized finance",
+    "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking"
    ]
   },
   {
    "sujet": "XRP",
-   "mentions": 3,
-   "sentiment": "neutral",
+   "mentions": 2,
+   "sentiment": "bearish",
    "titres": [
     "XRP's Weekend Bounce Faces a Lower High",
     "XRP 4 closes in 0.9379-0.9489: 0.86 floor, 0.9781 lid"
@@ -296,38 +314,19 @@
    ]
   },
   {
-   "sujet": "AI",
-   "mentions": 2,
+   "sujet": "Chainlink",
+   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Grand Theft Anthropic: How GTA Inspires Fighting Against AI (Guardian, Hurst)",
-    "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "ARX/USDT: +100% Oversold Mean-Reversion Squeeze Setup",
-    "BTC Price Prediction: A Massive Move Is Coming!"
+    "LINK Cuts 11 Blockchains From CCIP on Nov. 30, Leaving Chainlink Near $9. What's Next?"
    ]
   },
   {
    "sujet": "Ethereum",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Ethereum Bearish Setup: Why $1,720 Is the Level to Watch",
-    "ETH | Ethereum Support Retest Could Trigger a Strong Rally 30 M"
-   ]
-  },
-  {
-   "sujet": "Layer 2",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Real estate stocks jump amid broader market optimism"
+    "Ethereum Bearish Setup: Why $1,720 Is the Level to Watch"
    ]
   },
   {
@@ -335,7 +334,7 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Binance wins Gelephu Central Bank nod for Bhutan Asia hub"
+    "BNB Chain tops four real-world asset metrics as RWA market cap hits $6.1B"
    ]
   }
  ],
