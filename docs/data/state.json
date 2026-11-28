@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T23:06:00Z",
+   "verifie_jusqu_a": "2026-11-28T23:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.254e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T23:06:00Z",
+   "verifie_jusqu_a": "2026-11-28T23:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54343.5,
+   "dernier_prix": 54316.4,
    "atr": 640.9446,
    "rollover": 0.5248712014134659,
    "rollover_periodes": 30
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-28T23:06:00Z",
+   "verifie_jusqu_a": "2026-11-28T23:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.0574081698001,
+   "dernier_prix": 45.055759361077314,
    "atr": 0.4821303,
    "rollover": 0.09127444322914517,
    "rollover_periodes": 7
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-28T23:06:00Z",
+   "verifie_jusqu_a": "2026-11-28T23:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.90672887791042,
+   "dernier_prix": 98.90310953352424,
    "atr": 0.5475606,
    "rollover": 0.06791942032532211,
    "rollover_periodes": 7
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-28T23:06:00Z",
+   "verifie_jusqu_a": "2026-11-28T23:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 251.40661451900644,
+   "dernier_prix": 251.3974146685086,
    "atr": 0.9690521,
    "rollover": 0.05819520532218028,
    "rollover_periodes": 3
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-28T23:06:59Z",
+ "maj": "2026-11-28T23:09:05Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,7 +165,7 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-28T23:03:02Z",
+ "chasseur_t": "2026-11-28T23:08:57Z",
  "tendance": [
   "WLFI",
   "ZYLO",
@@ -262,20 +262,20 @@
   }
  },
  "buzz_t": "2026-11-28T23:03:03Z",
- "sources_t": "2026-11-28T22:48:05Z",
+ "sources_t": "2026-11-28T23:09:03Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
    "mentions": 10,
    "sentiment": "bearish",
    "titres": [
-    "Bitcoin: Two Triangles, One Decision",
-    "BTC Buy Setup with small stop!"
+    "BTC Down to $18,700 (monthly)",
+    "Bitcoin: Two Triangles, One Decision"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 5,
+   "mentions": 6,
    "sentiment": "bearish",
    "titres": [
     "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
@@ -287,17 +287,8 @@
    "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "Claude AI Could Be Censoring and Sabotaging Your Work",
-    "Oklo teams up with Nvidia and Los Alamos on AI-powered nuclear fuel research"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 2,
-   "sentiment": "bearish",
-   "titres": [
-    "Pavel Durov and CZ Warn iPhone Users of Massive iOS Hacks",
-    "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy"
+    "Take-Two takes down 3,007 GitHub repos linked to leaked GTA VI PC port",
+    "New York bans AI toys that form emotional relationships with children"
    ]
   },
   {
@@ -315,6 +306,14 @@
    "sentiment": "neutral",
    "titres": [
     "XRP Ledger’s LendingProtocol amendment could go live Dec. 11"
+   ]
+  },
+  {
+   "sujet": "Security",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Pavel Durov and CZ Warn iPhone Users of Massive iOS Hacks"
    ]
   },
   {
