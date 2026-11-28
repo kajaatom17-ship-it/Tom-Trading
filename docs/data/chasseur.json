@@ -1,35 +1,35 @@
 {
- "t": "2026-11-28T21:44:11Z",
+ "t": "2026-11-28T21:50:01Z",
  "nb_analyses": 450,
- "nb_en_mouvement": 21,
+ "nb_en_mouvement": 19,
  "tendance": [
-  "ADA",
+  "BB.TSX",
   "BTC",
   "DRTS",
   "ETH",
   "FIS",
   "GNRC",
+  "HYMC",
   "HYPE",
+  "LINK",
   "MA",
   "MELANIA",
-  "O",
   "PEARL",
   "PENGU",
-  "PUMPCHAN",
+  "PONS",
+  "PUMP",
   "RSP",
   "SOL",
-  "TRUMP",
+  "SUI",
   "USD1",
   "V",
   "VAR",
   "VLO",
   "VVV",
-  "WCT",
   "WLFI",
   "XLM",
-  "XMR",
-  "XRP",
   "XTZ",
+  "ZEC",
   "ZYLO"
  ],
  "buzz_reseaux": {
@@ -53,17 +53,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SOL": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "GNRC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "FIS": {
+  "SOL": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -73,12 +68,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ETH": {
+  "MA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MA": {
+  "FIS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -88,17 +83,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "BB.TSX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "RSP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "XLM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TRUMP": {
+  "ETH": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -107,36 +102,21 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
+  },
+  "HYMC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
   }
  },
  "candidats": [
   {
-   "sym": "PORTAL",
-   "pair": "PORTALEUR",
-   "action": false,
-   "variation_24h_pct": -63.27,
-   "volume_24h_eur": 88234.24,
-   "spread_pct": 0.4392,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "SKY",
    "pair": "SKYEUR",
    "action": false,
-   "variation_24h_pct": -9.73,
-   "volume_24h_eur": 174237.64,
+   "variation_24h_pct": -9.77,
+   "volume_24h_eur": 172304.61,
    "spread_pct": 0.0933,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "ZAMA",
-   "pair": "ZAMAEUR",
-   "action": false,
-   "variation_24h_pct": -9.14,
-   "volume_24h_eur": 63280.81,
-   "spread_pct": 0.2553,
    "tendance": false,
    "impulsion": null
   },
@@ -154,9 +134,9 @@
    "sym": "FUN",
    "pair": "FUNEUR",
    "action": false,
-   "variation_24h_pct": -9.42,
-   "volume_24h_eur": 40255.09,
-   "spread_pct": 0.2167,
+   "variation_24h_pct": -9.32,
+   "volume_24h_eur": 40452.13,
+   "spread_pct": 0.2165,
    "tendance": false,
    "impulsion": null
   },
@@ -164,9 +144,19 @@
    "sym": "2Z",
    "pair": "2ZEUR",
    "action": false,
-   "variation_24h_pct": -9.2,
-   "volume_24h_eur": 41079.03,
+   "variation_24h_pct": -9.26,
+   "volume_24h_eur": 40893.51,
    "spread_pct": 0.0699,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "ZAMA",
+   "pair": "ZAMAEUR",
+   "action": false,
+   "variation_24h_pct": -8.8,
+   "volume_24h_eur": 63268.17,
+   "spread_pct": 0.2331,
    "tendance": false,
    "impulsion": null
   },
@@ -174,9 +164,9 @@
    "sym": "W",
    "pair": "WEUR",
    "action": false,
-   "variation_24h_pct": -7.23,
-   "volume_24h_eur": 123847.42,
-   "spread_pct": 0.1277,
+   "variation_24h_pct": -6.99,
+   "volume_24h_eur": 123997.29,
+   "spread_pct": 0.1274,
    "tendance": false,
    "impulsion": null
   },
@@ -184,9 +174,19 @@
    "sym": "SYRUP",
    "pair": "SYRUPEUR",
    "action": false,
-   "variation_24h_pct": -7.3,
-   "volume_24h_eur": 49572.91,
-   "spread_pct": 0.2545,
+   "variation_24h_pct": -7.12,
+   "volume_24h_eur": 49688.53,
+   "spread_pct": 0.2879,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "MNT",
+   "pair": "MNTEUR",
+   "action": false,
+   "variation_24h_pct": 6.42,
+   "volume_24h_eur": 49363.92,
+   "spread_pct": 0.1118,
    "tendance": false,
    "impulsion": null
   }

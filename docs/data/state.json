@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T21:47:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:49:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.242e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-28T21:47:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:49:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54164.3,
+   "dernier_prix": 54174.0,
    "atr": 640.9446,
    "rollover": 0.5073754946996837,
    "rollover_periodes": 29
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-28T21:47:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:49:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.79032272822934,
+   "dernier_prix": 44.79114242576749,
    "atr": 0.4821303,
    "rollover": 0.07823523705355301,
    "rollover_periodes": 6
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-28T21:47:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:49:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.92301920630999,
+   "dernier_prix": 98.9248295740495,
    "atr": 0.5475606,
    "rollover": 0.05821664599313324,
    "rollover_periodes": 6
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-28T21:47:00Z",
+   "verifie_jusqu_a": "2026-11-28T21:49:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 251.39312086524473,
+   "dernier_prix": 251.39772155373564,
    "atr": 0.9690521,
    "rollover": 0.05819520532218028,
    "rollover_periodes": 3
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-28T21:47:58Z",
+ "maj": "2026-11-28T21:50:01Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -164,25 +164,25 @@
   "2026-11-28": 484.24
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-28T21:44:06Z",
+ "chasseur_t": "2026-11-28T21:49:55Z",
  "tendance": [
   "WLFI",
   "VAR",
   "ZYLO",
-  "PUMPCHAN",
-  "USD1",
-  "PENGU",
-  "VVV",
-  "PEARL",
-  "XMR",
-  "ADA",
-  "O",
-  "WCT",
-  "TRUMP",
   "BTC",
-  "XRP"
+  "PENGU",
+  "USD1",
+  "PEARL",
+  "VVV",
+  "PONS",
+  "PUMP",
+  "SOL",
+  "LINK",
+  "ZEC",
+  "XLM",
+  "SUI"
  ],
- "tendance_t": "2026-11-28T20:51:22Z",
+ "tendance_t": "2026-11-28T21:49:55Z",
  "buzz": {
   "WLFI": {
    "source": "StockTwits",
@@ -204,17 +204,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SOL": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "GNRC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "FIS": {
+  "SOL": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -224,12 +219,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ETH": {
+  "MA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MA": {
+  "FIS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -239,17 +234,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "BB.TSX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "RSP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "XLM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TRUMP": {
+  "ETH": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -258,9 +253,14 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
+  },
+  "HYMC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-28T21:32:26Z",
+ "buzz_t": "2026-11-28T21:49:56Z",
  "sources_t": "2026-11-28T21:41:12Z",
  "actus_tendance": [
   {
