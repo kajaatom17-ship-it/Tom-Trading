@@ -1,19 +1,22 @@
 {
- "t": "2026-11-29T05:07:36Z",
+ "t": "2026-11-29T05:13:30Z",
  "nb_analyses": 452,
  "nb_en_mouvement": 1,
  "tendance": [
   "BTC",
+  "CRWD",
   "DDOG",
   "DJIA",
+  "DOGE",
   "HYPE",
   "IBRX",
   "KAS",
   "KNTQ",
   "LINK",
   "LIT",
-  "LTC",
   "MELANIA",
+  "NIGHT",
+  "PANW",
   "PEARL",
   "PENGU",
   "PI",
@@ -23,11 +26,8 @@
   "SUI",
   "TRUMP",
   "UMAC",
-  "USAR",
   "USD1",
-  "VRT",
   "WLFI",
-  "XLP",
   "XMR",
   "ZEC",
   "ZS"
@@ -43,7 +43,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "NIGHT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "RYCEY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "UMAC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "RIOT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -58,7 +78,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MELANIA": {
+  "ZS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "PANW": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -68,42 +93,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "RYCEY": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "RIOT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "XLP": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "VRT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LTC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "USAR": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "LINK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ZS": {
+  "CRWD": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "DOGE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -114,12 +114,18 @@
    "sym": "PORTAL",
    "pair": "PORTALEUR",
    "action": false,
-   "variation_24h_pct": 7.49,
-   "volume_24h_eur": 42411.81,
-   "spread_pct": 0.4785,
+   "variation_24h_pct": 8.89,
+   "volume_24h_eur": 41593.95,
+   "spread_pct": 0.3374,
    "tendance": false,
-   "impulsion": null
+   "impulsion": {
+    "sens": "long",
+    "mouvement_pct": 6.01,
+    "volume_x": 14.1
+   }
   }
  ],
- "ajoutes": []
+ "ajoutes": [
+  "PORTAL"
+ ]
 }
