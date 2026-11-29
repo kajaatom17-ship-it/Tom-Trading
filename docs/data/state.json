@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T05:30:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:31:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.243e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T05:30:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:31:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54320.5,
+   "dernier_prix": 54320.0,
    "atr": 640.9446,
    "rollover": 0.5423669081272481,
    "rollover_periodes": 31
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T05:30:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:31:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.95389344262295,
+   "dernier_prix": 44.954304690287344,
    "atr": 0.4821303,
    "rollover": 0.10431364940473734,
    "rollover_periodes": 8
@@ -95,7 +95,7 @@
    "verifie_jusqu_a": "2026-11-29T05:31:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.90039519906323,
+   "dernier_prix": 98.9012999606627,
    "atr": 0.5475606,
    "rollover": 0.07762219465751098,
    "rollover_periodes": 8
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T05:31:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:32:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 252.59806791569085,
+   "dernier_prix": 252.6003787359003,
    "atr": 0.9690521,
    "rollover": 0.09699200887030046,
    "rollover_periodes": 5
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T05:31:04Z",
+ "maj": "2026-11-29T05:32:03Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,75 +262,76 @@
   }
  },
  "buzz_t": "2026-11-29T05:31:03Z",
- "sources_t": "2026-11-29T05:11:26Z",
+ "sources_t": "2026-11-29T05:32:01Z",
  "actus_tendance": [
   {
    "sujet": "AI",
-   "mentions": 10,
-   "sentiment": "bullish",
+   "mentions": 11,
+   "sentiment": "neutral",
    "titres": [
     "WUS Printed Circuit targets 50% AI revenue share by 2027",
-    "他在 Anthropic 總部外絕食抗議，要求 AI 停止遞迴自我改進"
+    "House GOP report warns US firms are leaning on Chinese AI models"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 8,
+   "mentions": 10,
    "sentiment": "bearish",
    "titres": [
-    "Can Bitcoin Really Reach $400K by 2030? A Coinbase CEO's Call Meets the Chart",
-    "BTC/USD – Bearish Reversal Toward $54,083"
-   ]
-  },
-  {
-   "sujet": "Coinbase",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "Can Bitcoin Really Reach $400K by 2030? A Coinbase CEO's Call Meets the Chart",
-    "Coinbase assures clients assets are safe amid AI cryptography rumors"
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance secures in-principle nod to set up Asia hub in Bhutan",
-    "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval"
+    "First chance at a bottom",
+    "BTC overlay analysis based on the top 6,000 accounts on Hyperliq"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 2,
-   "sentiment": "neutral",
+   "mentions": 5,
+   "sentiment": "bullish",
    "titres": [
-    "World Liberty Financial faces scrutiny after USD1 slips to 94 cents",
-    "Bank of Japan Warns Stablecoins Could Fragment Global Money"
-   ]
-  },
-  {
-   "sujet": "Dogecoin",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Dogecoin Could Slide to $0.053 if $0.058 Turns It Away Again, Crypto Trader Says"
+    "\"To buy or not to buy, that is the question!\" USDT.D - BTC",
+    "World Liberty Financial faces scrutiny after USD1 slips to 94 cents"
    ]
   },
   {
    "sujet": "Ethereum",
-   "mentions": 1,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown"
+    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown",
+    "ETH 4H: 19 Days Oversold on the Daily. Is That a Buy Signal?"
    ]
   },
   {
    "sujet": "XRP",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown",
+    "XRP Ledger’s LendingProtocol amendment could go live Dec. 11"
+   ]
+  },
+  {
+   "sujet": "Coinbase",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Coinbase assures clients assets are safe amid AI cryptography rumors",
+    "Coinbase reassures client asset safety amid AI cryptography rumors"
+   ]
+  },
+  {
+   "sujet": "SEC/Regulation",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown"
+    "Injective goes live on o1 Exchange, putting INJ in front of 400,000 beta users"
+   ]
+  },
+  {
+   "sujet": "Security",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "CZ warns crypto could face 5 to 10 hacks a day within a year"
    ]
   }
  ],
