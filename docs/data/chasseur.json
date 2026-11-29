@@ -1,37 +1,37 @@
 {
- "t": "2026-11-29T22:27:20Z",
+ "t": "2026-11-29T22:33:08Z",
  "nb_analyses": 450,
- "nb_en_mouvement": 3,
+ "nb_en_mouvement": 4,
  "tendance": [
   "BOBO",
   "DRTS",
   "ETH",
   "EVAA",
   "FIGHT",
+  "HYMC",
   "HYPE",
+  "IBIT",
   "JNJ",
   "KNTQ",
   "LIT",
   "LUNC",
-  "MELANIA",
   "MONTRA",
   "MRK",
   "PEARL",
   "PEI",
   "PENGU",
   "PONS",
-  "SHIB",
-  "SHOP",
+  "PTON",
   "SNDQ",
+  "SNOW",
   "SPX",
-  "STUDY",
-  "SUI",
+  "SVIX",
   "TAO",
+  "TDOC",
   "TRUMP",
   "UCO",
   "USD1",
-  "WLFI",
-  "ZBCN"
+  "WLFI"
  ],
  "buzz_reseaux": {
   "WLFI": {
@@ -44,32 +44,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LUNC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SHIB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "DRTS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SUI": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "STUDY": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ZBCN": {
+  "LUNC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -84,12 +64,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MRK": {
+  "TDOC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "JNJ": {
+  "IBIT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "HYMC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SVIX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -99,12 +89,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MELANIA": {
+  "PTON": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SHOP": {
+  "MRK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SNOW": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "JNJ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -116,7 +116,7 @@
    "pair": "BASEDEUR",
    "action": false,
    "variation_24h_pct": 9.12,
-   "volume_24h_eur": 51156.92,
+   "volume_24h_eur": 51090.91,
    "spread_pct": 0.1389,
    "tendance": false,
    "impulsion": null
@@ -127,7 +127,17 @@
    "action": false,
    "variation_24h_pct": 7.61,
    "volume_24h_eur": 50020.07,
-   "spread_pct": 0.3187,
+   "spread_pct": 0.225,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "XMR",
+   "pair": "XMREUR",
+   "action": false,
+   "variation_24h_pct": -6.41,
+   "volume_24h_eur": 59402.32,
+   "spread_pct": 0.2781,
    "tendance": false,
    "impulsion": null
   },
@@ -137,7 +147,7 @@
    "action": false,
    "variation_24h_pct": 5.71,
    "volume_24h_eur": 50336.88,
-   "spread_pct": 0.003,
+   "spread_pct": 0.1915,
    "tendance": false,
    "impulsion": null
   }
