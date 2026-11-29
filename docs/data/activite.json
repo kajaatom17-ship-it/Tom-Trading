@@ -1,20 +1,5 @@
 [
  {
-  "t": "2026-11-27T18:08:24Z",
-  "agent": "Execution",
-  "type": "ouverture",
-  "msg": "CRCL short ouvert à 45.22264 | 65.20 € engagés | stop 48.51102 | objectif 34.47775 | risque 4.85 EUR",
-  "data": {
-   "id": "P0029"
-  }
- },
- {
-  "t": "2026-11-27T18:08:24Z",
-  "agent": "Trader de garde",
-  "type": "entrée",
-  "msg": "Entrée SWG-1 : CRCL short, stop 48.51102, objectif 34.47775, risque 4.85 €."
- },
- {
   "t": "2026-11-27T18:09:20Z",
   "agent": "Chasseur de mouvements",
   "type": "tendance",
@@ -2688,5 +2673,17 @@
   "agent": "Scanner",
   "type": "scan",
   "msg": "47 actifs analysés, 7 signal(aux) : NVDA short (SWG-1, 70), HYPE short (SWG-1, 70), DOGE short (SWG-1, 50)"
+ },
+ {
+  "t": "2026-11-29T01:07:46Z",
+  "agent": "Chasseur de mouvements",
+  "type": "réseaux sociaux",
+  "msg": "On en parle beaucoup (Reddit, StockTwits) : ARKK, CMG, IBB, MELANIA, OPEAZZX, OXY, SHIB, SOL, SONY, TDOC, TGT, TSN"
+ },
+ {
+  "t": "2026-11-29T01:07:47Z",
+  "agent": "Chasseur de mouvements",
+  "type": "scan",
+  "msg": "451 actifs hors univers analysés, 1 en mouvement : 1INCH -5.1 %."
  }
 ]
