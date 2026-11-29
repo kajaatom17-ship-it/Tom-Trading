@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T07:50:00Z",
+   "verifie_jusqu_a": "2026-11-29T07:52:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.243e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T07:50:00Z",
+   "verifie_jusqu_a": "2026-11-29T07:52:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54351.2,
+   "dernier_prix": 54333.5,
    "atr": 640.9446,
    "rollover": 0.5598626148410303,
    "rollover_periodes": 32
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T07:50:00Z",
+   "verifie_jusqu_a": "2026-11-29T07:52:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.2998023281353,
+   "dernier_prix": 45.30063146334767,
    "atr": 0.4821303,
    "rollover": 0.1173528555803295,
    "rollover_periodes": 9
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T07:50:00Z",
+   "verifie_jusqu_a": "2026-11-29T07:52:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.93659857969105,
+   "dernier_prix": 98.93840944449529,
    "atr": 0.5475606,
    "rollover": 0.08732496898969985,
    "rollover_periodes": 9
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T07:50:00Z",
+   "verifie_jusqu_a": "2026-11-29T07:52:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 253.5416209092906,
+   "dernier_prix": 253.54626155394894,
    "atr": 0.9690521,
    "rollover": 0.09699200887030046,
    "rollover_periodes": 5
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T07:50:43Z",
+ "maj": "2026-11-29T07:52:45Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,32 +165,32 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T07:46:51Z",
+ "chasseur_t": "2026-11-29T07:52:42Z",
  "tendance": [
   "WLFI",
-  "PENGU",
   "BTC",
-  "TRUMP",
   "LIT",
-  "PEARL",
-  "HYPE",
-  "USD1",
-  "PI",
-  "MON",
   "PUMP",
+  "ARB",
   "QNT",
-  "MONTRA",
+  "FET",
+  "NEAR",
   "SOL",
-  "ETH"
+  "RENDER",
+  "PEARL",
+  "OP",
+  "ONDO",
+  "KITE",
+  "DRV"
  ],
- "tendance_t": "2026-11-29T06:53:27Z",
+ "tendance_t": "2026-11-29T07:52:42Z",
  "buzz": {
-  "MA": {
+  "NIGHT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "GLSI": {
+  "MA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -200,22 +200,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "CDE": {
+  "RETIRE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "FPS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ADBE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NIGHT": {
+  "TOSHI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -225,79 +215,71 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ADI": {
+  "SHIB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ZIM": {
+  "ADBE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "PEP": {
+  "CDE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "GEO": {
+  "GLSI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "FUBO": {
+  "KO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "VST": {
+  "ORCL": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SEZL": {
+  "FPS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "DOGE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TRUMP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-29T07:35:08Z",
- "sources_t": "2026-11-29T07:33:04Z",
+ "buzz_t": "2026-11-29T07:52:43Z",
+ "sources_t": "2026-11-29T07:52:44Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 10,
-   "sentiment": "bearish",
-   "titres": [
-    "BTC/USD 45-Minute Chart Analysis – Bullish Reversal Setup",
-    "Seeking Advice- Selling Bitcoin without it being seized for \"compliance reasons\""
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 3,
+   "mentions": 8,
    "sentiment": "neutral",
    "titres": [
-    "SSV Coin – Market Outlook (1H Timeframe)",
-    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit"
+    "Bitcoin (BTC) Bullish Hook and Flag Pattern: Eyeing Further Upsi",
+    "BTC/USD 45-Minute Chart Analysis – Bullish Reversal Setup"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 3,
+   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-    "AI disruption puts private equity’s law firm deals on hold"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 2,
-   "sentiment": "bearish",
-   "titres": [
-    "Peter Schiff Sees Plenty of Reasons to Sell ETH as Ethereum Fails to Reclaim $1,700",
-    "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap"
+    "SpaceX becomes Nvidia’s top customer as AI spending deepens",
+    "靠 AI 說話的漸凍症患者被 YouTube 停營利，炎上後官方火速道歉"
    ]
   },
   {
@@ -305,8 +287,34 @@
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit",
-    "\"To buy or not to buy, that is the question!\" USDT.D - BTC"
+    "Brazil Stock Exchange B3 Unveils Open BRL Real Stablecoin",
+    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "SSV Coin – Market Outlook (1H Timeframe)",
+    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap",
+    "巨鯨 4 年前質押 10,117 枚 ETH，連本帶利賣仍虧 2,500 萬美元"
+   ]
+  },
+  {
+   "sujet": "Layer 2",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Arbitrum price prediction 2026-2032: Will ARB reach $1?"
    ]
   },
   {
@@ -323,14 +331,6 @@
    "sentiment": "neutral",
    "titres": [
     "SOL/USD Technical Analysis: Bulls Preparing for a Major Move!"
-   ]
-  },
-  {
-   "sujet": "ETF",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap"
    ]
   }
  ],
