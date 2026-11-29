@@ -1,16 +1,17 @@
 {
- "t": "2026-11-29T16:07:22Z",
+ "t": "2026-11-29T16:13:07Z",
  "nb_analyses": 449,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
   "AGQ",
   "AKE",
+  "AMGN",
   "BTC",
+  "ELF",
   "EVAA",
-  "GDX",
   "HYPE",
-  "LTC",
-  "MA",
+  "ICP",
+  "KRMN",
   "MELANIA",
   "MS",
   "NEAR",
@@ -20,12 +21,11 @@
   "PEI",
   "PENGU",
   "PUMPCHAN",
+  "RARE",
   "SHIB",
   "SOL",
   "TAO",
-  "V",
   "WLFI",
-  "XLP",
   "XMR",
   "XRP",
   "ZEC",
@@ -37,7 +37,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SHIB": {
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -47,22 +47,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MELANIA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SOL": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "V": {
+  "SHIB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -72,17 +57,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "GDX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LTC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "HYPE": {
+  "SOL": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -92,17 +67,42 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "KRMN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ICP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "AMGN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "HYPE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "NEAR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "MS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "XLP": {
+  "ELF": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TAO": {
+  "RARE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -113,9 +113,19 @@
    "sym": "ZEC",
    "pair": "ZECEUR",
    "action": false,
-   "variation_24h_pct": 3.71,
-   "volume_24h_eur": 2195679.65,
-   "spread_pct": 0.0569,
+   "variation_24h_pct": 3.12,
+   "volume_24h_eur": 2201728.48,
+   "spread_pct": 0.0389,
+   "tendance": true,
+   "impulsion": null
+  },
+  {
+   "sym": "ICP",
+   "pair": "ICPEUR",
+   "action": false,
+   "variation_24h_pct": 3.53,
+   "volume_24h_eur": 183518.16,
+   "spread_pct": 0.0559,
    "tendance": true,
    "impulsion": null
   }
