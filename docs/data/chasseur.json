@@ -1,13 +1,11 @@
 {
- "t": "2026-11-29T13:49:07Z",
+ "t": "2026-11-29T13:54:52Z",
  "nb_analyses": 451,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
   "AFRM",
-  "AVAX",
-  "BONK",
   "BTC",
-  "C",
+  "CVX",
   "DJIA",
   "DOGE",
   "ETH",
@@ -19,21 +17,23 @@
   "LIT",
   "MELANIA",
   "MONTRA",
+  "OTLY",
+  "OXY",
   "PENGU",
   "RTX",
   "RYTM",
   "SUI",
   "TAG",
-  "TDOC",
   "USD1",
   "WLFI",
+  "XLE",
   "XMR",
   "XRP",
   "ZEC",
   "ZYLO"
  ],
  "buzz_reseaux": {
-  "WLFI": {
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -43,17 +43,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SUI": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "DJIA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MELANIA": {
+  "WLFI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -63,22 +53,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "XLE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "LINK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TDOC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "RTX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "C": {
+  "SUI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -88,12 +73,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "BONK": {
+  "RTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "AVAX": {
+  "OXY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "DJIA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "DOGE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "CVX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -103,7 +103,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "DOGE": {
+  "OTLY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -114,16 +114,28 @@
    "sym": "ICNT",
    "pair": "ICNTEUR",
    "action": false,
-   "variation_24h_pct": 12.56,
-   "volume_24h_eur": 58619.86,
-   "spread_pct": 0.454,
+   "variation_24h_pct": 15.5,
+   "volume_24h_eur": 58922.9,
+   "spread_pct": 0.4794,
    "tendance": false,
    "impulsion": {
     "sens": "short",
     "mouvement_pct": -7.97,
-    "volume_x": 3.2
+    "volume_x": 3.6
    }
+  },
+  {
+   "sym": "FUN",
+   "pair": "FUNEUR",
+   "action": false,
+   "variation_24h_pct": 5.08,
+   "volume_24h_eur": 99845.93,
+   "spread_pct": 0.1029,
+   "tendance": false,
+   "impulsion": null
   }
  ],
- "ajoutes": []
+ "ajoutes": [
+  "ICNT"
+ ]
 }
