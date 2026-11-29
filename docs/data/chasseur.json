@@ -1,13 +1,13 @@
 {
- "t": "2026-11-29T14:40:52Z",
+ "t": "2026-11-29T14:46:38Z",
  "nb_analyses": 449,
  "nb_en_mouvement": 1,
  "tendance": [
   "AKE",
-  "BONK",
+  "ARWR",
+  "ASML",
   "BP",
   "BTC",
-  "CVX",
   "DJIA",
   "ETH",
   "EVAA",
@@ -16,7 +16,9 @@
   "GM",
   "ICP",
   "KNTQ",
+  "LUNC",
   "MELANIA",
+  "MO",
   "NTNX",
   "O",
   "OP",
@@ -24,27 +26,15 @@
   "PENGU",
   "PONS",
   "PUMPCHAN",
-  "RTX",
   "SHIB",
-  "SPOT",
+  "UCO",
   "WLFI",
-  "XLE",
   "ZEC",
   "ZM",
   "ZYLO"
  ],
  "buzz_reseaux": {
-  "ICP": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "MELANIA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "WLFI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -54,7 +44,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "BONK": {
+  "WLFI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ZM": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ICP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "UCO": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ASML": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -69,12 +79,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SPOT": {
+  "GM": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RTX": {
+  "MO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -84,27 +94,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "GM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ZM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "XLE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "CVX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "GHRS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ARWR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LUNC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -115,12 +115,18 @@
    "sym": "FUN",
    "pair": "FUNEUR",
    "action": false,
-   "variation_24h_pct": 7.89,
-   "volume_24h_eur": 94944.21,
-   "spread_pct": 0.1002,
+   "variation_24h_pct": 9.3,
+   "volume_24h_eur": 96045.94,
+   "spread_pct": 0.2967,
    "tendance": false,
-   "impulsion": null
+   "impulsion": {
+    "sens": "long",
+    "mouvement_pct": 3.58,
+    "volume_x": 3.8
+   }
   }
  ],
- "ajoutes": []
+ "ajoutes": [
+  "FUN"
+ ]
 }
