@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T17:03:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:04:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.327e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T17:03:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:04:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54958.5,
+   "dernier_prix": 54928.0,
    "atr": 640.9446,
    "rollover": 0.5948540282685947,
    "rollover_periodes": 34
@@ -68,7 +68,7 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T17:03:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:04:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
    "dernier_prix": 45.955243270937395,
@@ -92,7 +92,7 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T17:03:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
    "dernier_prix": 98.90944356004464,
@@ -116,7 +116,7 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T17:03:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
    "dernier_prix": 255.9148048526102,
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T17:03:08Z",
+ "maj": "2026-11-29T17:05:06Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,7 +165,7 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T16:59:18Z",
+ "chasseur_t": "2026-11-29T17:05:02Z",
  "tendance": [
   "PEI",
   "PUMPCHAN",
@@ -190,52 +190,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "HYPE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NXT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "WFC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NIGHT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "JNUG": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "BRK.A": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "OPEAZZX": {
+  "HYPE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "WLFI": {
+  "BOBO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MDB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SHAZ": {
+  "GDX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -245,7 +215,37 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "PENN": {
+  "WFC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "WLFI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "JNUG": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MDB": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SNDQ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "OPEAZZX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -255,22 +255,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "BOBO": {
+  "KO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-29T16:47:51Z",
- "sources_t": "2026-11-29T16:44:56Z",
+ "buzz_t": "2026-11-29T17:05:03Z",
+ "sources_t": "2026-11-29T17:05:05Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 11,
+   "mentions": 12,
    "sentiment": "bearish",
    "titres": [
-    "‘The Dots Add Up’: Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater",
-    "# BTC | 3H Timeframe – Trading Outlook"
+    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+    "Bitcoin | Revisiting the Corrective Structure"
    ]
   },
   {
@@ -310,6 +310,14 @@
    ]
   },
   {
+   "sujet": "ETF",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
+   ]
+  },
+  {
    "sujet": "DeFi",
    "mentions": 1,
    "sentiment": "bearish",
@@ -323,14 +331,6 @@
    "sentiment": "bearish",
    "titres": [
     "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
-   ]
-  },
-  {
-   "sujet": "Layer 2",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030"
    ]
   }
  ],
