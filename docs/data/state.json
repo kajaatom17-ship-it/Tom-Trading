@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T17:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:45:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.318e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T17:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:45:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54776.5,
+   "dernier_prix": 54771.5,
    "atr": 640.9446,
    "rollover": 0.5948540282685947,
    "rollover_periodes": 34
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T17:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:45:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.87038460131006,
+   "dernier_prix": 45.87164356616806,
    "atr": 0.4821303,
    "rollover": 0.14343126793151384,
    "rollover_periodes": 11
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T17:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:45:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.9040143447872,
+   "dernier_prix": 98.90672887791042,
    "atr": 0.5475606,
    "rollover": 0.1067305176540776,
    "rollover_periodes": 11
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T17:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:45:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 256.0654297947085,
+   "dernier_prix": 256.0724578015644,
    "atr": 0.9690521,
    "rollover": 0.15518721419248074,
    "rollover_periodes": 8
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T17:43:37Z",
+ "maj": "2026-11-29T17:45:37Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,7 +165,7 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T17:39:48Z",
+ "chasseur_t": "2026-11-29T17:45:34Z",
  "tendance": [
   "DRV",
   "PEI",
@@ -262,51 +262,48 @@
   }
  },
  "buzz_t": "2026-11-29T17:39:48Z",
- "sources_t": "2026-11-29T17:25:14Z",
+ "sources_t": "2026-11-29T17:45:36Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 12,
+   "mentions": 10,
    "sentiment": "bearish",
    "titres": [
-    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-    "Bitcoin | Revisiting the Corrective Structure"
+    "Bitcoin | Examining the Bearish Structure at a Smaller Degree",
+    "BTCUSD Liquidity Sweep and Bearish Market Structure Shift on 30M"
    ]
   },
   {
    "sujet": "AI",
    "mentions": 9,
-   "sentiment": "bullish",
+   "sentiment": "neutral",
    "titres": [
-    "All Your Bitcoins Are Belong To US",
-    "Retail investors pour $4B into Nvidia, Anthropic shares in November"
+    "US export limits on Nvidia chips challenge Chinese AI developers",
+    "Amazon outpaces Google with 4.6GW data center projects for AI expansion"
    ]
   },
   {
-   "sujet": "Stablecoins",
-   "mentions": 2,
+   "sujet": "SEC/Regulation",
+   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Hyperliquid expands market offerings with HIP-3 initiative",
-    "三星钱包支持 Solana 与 Sui 网络 USDC"
+    "Kalshi faces mounting state lawsuits as governments chase prediction market tax revenue"
    ]
   },
   {
    "sujet": "Ethereum",
-   "mentions": 2,
-   "sentiment": "bearish",
+   "mentions": 1,
+   "sentiment": "neutral",
    "titres": [
-    "数据：Wintermute 持有 1.32 亿美元为空头头寸，累计盈利 2.09 亿美元",
-    "ETHUSDT Liquidity Sweep + Trendline Break, Buying the Key Level"
+    "ETH 1604.97 : Entry Points and Market Scenarios"
    ]
   },
   {
-   "sujet": "Solana",
-   "mentions": 2,
+   "sujet": "Cardano",
+   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "数据：Wintermute 持有 1.32 亿美元为空头头寸，累计盈利 2.09 亿美元",
-    "三星钱包支持 Solana 与 Sui 网络 USDC"
+    "Charles Hoskinson Calls Midnight His Magnum Opus as ADA Sinks 40% Since October"
    ]
   },
   {
@@ -315,22 +312,6 @@
    "sentiment": "neutral",
    "titres": [
     "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
-   ]
-  },
-  {
-   "sujet": "DeFi",
-   "mentions": 1,
-   "sentiment": "bearish",
-   "titres": [
-    "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 1,
-   "sentiment": "bearish",
-   "titres": [
-    "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
    ]
   }
  ],
