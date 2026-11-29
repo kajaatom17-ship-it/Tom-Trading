@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T01:08:00Z",
+   "verifie_jusqu_a": "2026-11-29T01:09:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.247e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T01:08:00Z",
+   "verifie_jusqu_a": "2026-11-29T01:09:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54136.1,
+   "dernier_prix": 54137.8,
    "atr": 640.9446,
    "rollover": 0.5248712014134659,
    "rollover_periodes": 30
@@ -68,7 +68,7 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T01:08:00Z",
+   "verifie_jusqu_a": "2026-11-29T01:09:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
    "dernier_prix": 45.08691674290942,
@@ -92,7 +92,7 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T01:08:00Z",
+   "verifie_jusqu_a": "2026-11-29T01:09:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
    "dernier_prix": 98.91125343092406,
@@ -116,7 +116,7 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T01:08:00Z",
+   "verifie_jusqu_a": "2026-11-29T01:09:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
    "dernier_prix": 251.7657822506862,
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T01:08:47Z",
+ "maj": "2026-11-29T01:09:57Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,59 +262,58 @@
   }
  },
  "buzz_t": "2026-11-29T01:07:46Z",
- "sources_t": "2026-11-29T00:49:54Z",
+ "sources_t": "2026-11-29T01:09:44Z",
  "actus_tendance": [
   {
-   "sujet": "Bitcoin",
-   "mentions": 12,
-   "sentiment": "bearish",
-   "titres": [
-    "BTC Down to $18,700 (monthly)",
-    "Bitcoin: Two Triangles, One Decision"
-   ]
-  },
-  {
    "sujet": "AI",
-   "mentions": 8,
+   "mentions": 6,
    "sentiment": "neutral",
    "titres": [
-    "CZ warns crypto could face 5 to 10 hacks a day within a year",
-    "Take-Two takes down 3,007 GitHub repos linked to leaked GTA VI PC port"
+    "Google’s next big Gemini model may be called Krypton, according to unverified chatter",
+    "Micron guides to $61.5 billion in fiscal Q1 revenue as margins slip slightly"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 7,
-   "sentiment": "bearish",
-   "titres": [
-    "Ukraine passes crypto tax bill, leaving a question for stablecoin recipients",
-    "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 2,
+   "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "World Liberty Financial sells ETH and mETH to repay debt, cuts WLFI liquidation risk",
-    "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink"
+    "Tether burned 4 billion USDT. Global circulation fell by 491 million that day",
+    "Russian venture capitalist Vitaly Bezrodnykh holds billions of dollars worth of Tether shares."
    ]
   },
   {
-   "sujet": "Binance",
-   "mentions": 2,
+   "sujet": "Bitcoin",
+   "mentions": 4,
    "sentiment": "bearish",
    "titres": [
-    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-    "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO"
+    "Peter Schiff Sees More Reasons to Sell as Bitcoin and Ether Slide",
+    "Two Solo Bitcoin Miners Hit $376K in Jackpots as 2026 Tally Reaches 41"
    ]
   },
   {
    "sujet": "Security",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "CZ warns crypto could face 5 to 10 hacks a day within a year",
+    "Pavel Durov and CZ Warn iPhone Users of Massive iOS Hacks"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "CZ warns crypto could face 5 to 10 hacks a day within a year"
+    "World Liberty Financial sells ETH and mETH to repay debt, cuts WLFI liquidation risk"
+   ]
+  },
+  {
+   "sujet": "ETF",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Alerian MLP ETF Tax Update"
    ]
   },
   {
@@ -323,14 +322,6 @@
    "sentiment": "neutral",
    "titres": [
     "XRP Ledger’s LendingProtocol amendment could go live Dec. 11"
-   ]
-  },
-  {
-   "sujet": "Coinbase",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?"
    ]
   }
  ],
