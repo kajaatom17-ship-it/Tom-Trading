@@ -1,15 +1,6 @@
 [
  {
   "t": "2026-11-27T18:19:56Z",
-  "agent": "Execution",
-  "type": "ouverture",
-  "msg": "ORCL short ouvert à 98.02862 | 48.51 € engagés | stop 102.5169 | objectif 83.71747 | risque 2.30 EUR",
-  "data": {
-   "id": "P0030"
-  }
- },
- {
-  "t": "2026-11-27T18:19:56Z",
   "agent": "Trader de garde",
   "type": "entrée",
   "msg": "Entrée SWG-1 : ORCL short, stop 102.5169, objectif 83.71747, risque 2.30 €."
@@ -2686,6 +2677,12 @@
  },
  {
   "t": "2026-11-29T01:25:38Z",
+  "agent": "Chasseur de mouvements",
+  "type": "scan",
+  "msg": "451 actifs hors univers analysés, 1 en mouvement : 1INCH -5.1 %."
+ },
+ {
+  "t": "2026-11-29T01:31:48Z",
   "agent": "Chasseur de mouvements",
   "type": "scan",
   "msg": "451 actifs hors univers analysés, 1 en mouvement : 1INCH -5.1 %."
