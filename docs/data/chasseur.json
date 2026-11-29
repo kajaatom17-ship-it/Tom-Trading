@@ -1,26 +1,23 @@
 {
- "t": "2026-11-29T21:36:34Z",
+ "t": "2026-11-29T21:41:19Z",
  "nb_analyses": 450,
- "nb_en_mouvement": 4,
+ "nb_en_mouvement": 3,
  "tendance": [
-  "AGEN",
+  "BB",
   "BONK",
   "BTC",
-  "CASHCAT",
   "CI",
   "CTVA",
   "ETH",
-  "EURUSD",
   "EVAA",
   "FIGHT",
-  "HBAR",
   "HYPE",
-  "IBB",
   "INJ",
   "KNTQ",
+  "KORU",
+  "KWEB",
   "LLY",
   "MA",
-  "MELANIA",
   "PEARL",
   "PEI",
   "PENGU",
@@ -29,7 +26,10 @@
   "PUMPCHAN",
   "SHIB",
   "SPOT",
+  "STUDY",
+  "SUI",
   "TRUMP",
+  "USDCHF",
   "WLFI",
   "XCN"
  ],
@@ -39,22 +39,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "CASHCAT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "SHIB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "AGEN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "IBB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -64,17 +49,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "HBAR": {
+  "SUI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CI": {
+  "BB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "EURUSD": {
+  "KWEB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -84,17 +69,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LLY": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MELANIA": {
+  "CI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -108,26 +83,51 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
+  },
+  "LLY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "USDCHF": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "KORU": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "STUDY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
   }
  },
  "candidats": [
-  {
-   "sym": "BASED",
-   "pair": "BASEDEUR",
-   "action": false,
-   "variation_24h_pct": 10.88,
-   "volume_24h_eur": 48786.07,
-   "spread_pct": 0.2733,
-   "tendance": false,
-   "impulsion": null
-  },
   {
    "sym": "BLUAI",
    "pair": "BLUAIEUR",
    "action": false,
    "variation_24h_pct": 10.25,
    "volume_24h_eur": 47474.81,
-   "spread_pct": 0.2928,
+   "spread_pct": 0.2379,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "BASED",
+   "pair": "BASEDEUR",
+   "action": false,
+   "variation_24h_pct": 10.18,
+   "volume_24h_eur": 49113.13,
+   "spread_pct": 0.2475,
    "tendance": false,
    "impulsion": null
   },
@@ -135,19 +135,9 @@
    "sym": "ZRO",
    "pair": "ZROEUR",
    "action": false,
-   "variation_24h_pct": 5.78,
-   "volume_24h_eur": 434823.39,
-   "spread_pct": 0.0976,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "DRV",
-   "pair": "DRVEUR",
-   "action": false,
-   "variation_24h_pct": 6.9,
-   "volume_24h_eur": 46245.7,
-   "spread_pct": 0.2693,
+   "variation_24h_pct": 5.68,
+   "volume_24h_eur": 437833.48,
+   "spread_pct": 0.1953,
    "tendance": false,
    "impulsion": null
   }
