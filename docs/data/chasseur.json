@@ -1,25 +1,24 @@
 {
- "t": "2026-11-29T08:39:59Z",
+ "t": "2026-11-29T08:45:52Z",
  "nb_analyses": 451,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
   "ABBV",
   "ADMA",
   "ARB",
   "BTC",
-  "CDE",
-  "DOGE",
   "DRV",
   "FET",
+  "GILD",
+  "GLSI",
+  "GSAT",
   "KITE",
   "KRMN",
   "LINK",
   "LIT",
-  "MA",
-  "MELANIA",
+  "LTC",
   "NEAR",
   "NIGHT",
-  "NTSK",
   "ONDO",
   "OP",
   "PEARL",
@@ -30,12 +29,23 @@
   "RETIRE",
   "SHIB",
   "SOL",
-  "TOSHI",
   "V",
-  "WLFI"
+  "WLFI",
+  "WMT",
+  "ZM"
  ],
  "buzz_reseaux": {
   "NIGHT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "KRMN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "GILD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -50,42 +60,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SHIB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NTSK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "KRMN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ABBV": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ADMA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MELANIA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "CDE": {
+  "GSAT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -95,23 +70,58 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "ABBV": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "WMT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ADMA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SHIB": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "PEPE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "DOGE": {
+  "LTC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TOSHI": {
+  "GLSI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ZM": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
  "candidats": [
+  {
+   "sym": "ICNT",
+   "pair": "ICNTEUR",
+   "action": false,
+   "variation_24h_pct": 19.51,
+   "volume_24h_eur": 43121.82,
+   "spread_pct": 0.4989,
+   "tendance": false,
+   "impulsion": null
+  },
   {
    "sym": "CVC",
    "pair": "CVCEUR",
