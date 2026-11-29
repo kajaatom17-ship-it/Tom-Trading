@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T05:10:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:11:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.238e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T05:10:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:11:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54307.9,
+   "dernier_prix": 54291.8,
    "atr": 640.9446,
    "rollover": 0.5423669081272481,
    "rollover_periodes": 31
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T05:10:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:11:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.951426114638025,
+   "dernier_prix": 44.95060373216246,
    "atr": 0.4821303,
    "rollover": 0.10431364940473734,
    "rollover_periodes": 8
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T05:10:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:11:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.89496697707605,
+   "dernier_prix": 98.8931577021588,
    "atr": 0.5475606,
    "rollover": 0.07762219465751098,
    "rollover_periodes": 8
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T05:10:00Z",
+   "verifie_jusqu_a": "2026-11-29T05:11:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 252.48358001427027,
+   "dernier_prix": 252.47896084888401,
    "atr": 0.9690521,
    "rollover": 0.09699200887030046,
    "rollover_periodes": 5
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T05:10:27Z",
+ "maj": "2026-11-29T05:11:28Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,7 +262,7 @@
   }
  },
  "buzz_t": "2026-11-29T04:54:47Z",
- "sources_t": "2026-11-29T04:51:46Z",
+ "sources_t": "2026-11-29T05:11:26Z",
  "actus_tendance": [
   {
    "sujet": "AI",
@@ -270,34 +270,16 @@
    "sentiment": "bullish",
    "titres": [
     "WUS Printed Circuit targets 50% AI revenue share by 2027",
-    "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It"
+    "他在 Anthropic 總部外絕食抗議，要求 AI 停止遞迴自我改進"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 9,
+   "mentions": 8,
    "sentiment": "bearish",
    "titres": [
     "Can Bitcoin Really Reach $400K by 2030? A Coinbase CEO's Call Meets the Chart",
     "BTC/USD – Bearish Reversal Toward $54,083"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 4,
-   "sentiment": "neutral",
-   "titres": [
-    "World Liberty Financial faces scrutiny after USD1 slips to 94 cents",
-    "Bank of Japan Warns Stablecoins Could Fragment Global Money"
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance secures in-principle nod to set up Asia hub in Bhutan",
-    "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval"
    ]
   },
   {
@@ -310,12 +292,37 @@
    ]
   },
   {
-   "sujet": "Ethereum",
+   "sujet": "Binance",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown",
-    "ETH 4H: 19 Days Oversold on the Daily. Is That a Buy Signal?"
+    "Binance secures in-principle nod to set up Asia hub in Bhutan",
+    "Binance Moves Toward Bhutan Hub for Asia With Preliminary Approval"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "World Liberty Financial faces scrutiny after USD1 slips to 94 cents",
+    "Bank of Japan Warns Stablecoins Could Fragment Global Money"
+   ]
+  },
+  {
+   "sujet": "Dogecoin",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Dogecoin Could Slide to $0.053 if $0.058 Turns It Away Again, Crypto Trader Says"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown"
    ]
   },
   {
@@ -324,14 +331,6 @@
    "sentiment": "neutral",
    "titres": [
     "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Injective goes live on o1 Exchange, putting INJ in front of 400,000 beta users"
    ]
   }
  ],
