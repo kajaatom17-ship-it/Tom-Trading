@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T17:55:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.319e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T17:55:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54857.0,
+   "dernier_prix": 54893.0,
    "atr": 640.9446,
    "rollover": 0.5948540282685947,
    "rollover_periodes": 34
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T17:55:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.06996487119437,
+   "dernier_prix": 46.07080779434636,
    "atr": 0.4821303,
    "rollover": 0.14343126793151384,
    "rollover_periodes": 11
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T17:55:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:57:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.90039519906323,
+   "dernier_prix": 98.90220473881621,
    "atr": 0.5475606,
    "rollover": 0.1067305176540776,
    "rollover_periodes": 11
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T17:55:00Z",
+   "verifie_jusqu_a": "2026-11-29T17:57:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 256.08350409836066,
+   "dernier_prix": 256.0424480834324,
    "atr": 0.9690521,
    "rollover": 0.15518721419248074,
    "rollover_periodes": 8
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T17:55:09Z",
+ "maj": "2026-11-29T17:57:05Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,7 +165,7 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T17:51:17Z",
+ "chasseur_t": "2026-11-29T17:57:02Z",
  "tendance": [
   "DRV",
   "PEI",
@@ -185,17 +185,7 @@
  ],
  "tendance_t": "2026-11-29T17:34:04Z",
  "buzz": {
-  "MELANIA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "MA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "BRK.A": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -205,12 +195,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "AGEN": {
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "HYPE": {
+  "AMGN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "EURUSD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -220,32 +215,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MDB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "NIGHT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SHAZ": {
+  "AGEN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "BLK": {
+  "BOBO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "GDX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LINK": {
+  "BRK.A": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -255,13 +240,28 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "LINK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "AMP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "AGQ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "GNRC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-29T17:39:48Z",
+ "buzz_t": "2026-11-29T17:57:03Z",
  "sources_t": "2026-11-29T17:45:36Z",
  "actus_tendance": [
   {
