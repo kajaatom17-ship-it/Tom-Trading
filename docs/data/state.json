@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T14:42:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:43:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.3e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T14:42:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:43:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54858.1,
+   "dernier_prix": 54905.1,
    "atr": 640.9446,
    "rollover": 0.5773583215548125,
    "rollover_periodes": 33
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T14:42:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:43:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.65131837859111,
+   "dernier_prix": 45.650900571093864,
    "atr": 0.4821303,
    "rollover": 0.14343126793151384,
    "rollover_periodes": 11
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T14:42:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:43:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.94474799337378,
+   "dernier_prix": 98.94384243666715,
    "atr": 0.5475606,
    "rollover": 0.1067305176540776,
    "rollover_periodes": 11
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T14:42:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:43:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 254.9444917309611,
+   "dernier_prix": 254.94215844193877,
    "atr": 0.9690521,
    "rollover": 0.13578881241842064,
    "rollover_periodes": 7
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T14:42:48Z",
+ "maj": "2026-11-29T14:43:45Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,15 +262,24 @@
   }
  },
  "buzz_t": "2026-11-29T14:29:24Z",
- "sources_t": "2026-11-29T14:23:43Z",
+ "sources_t": "2026-11-29T14:43:45Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 13,
-   "sentiment": "bearish",
+   "mentions": 17,
+   "sentiment": "neutral",
    "titres": [
-    "Altcoin Scenarios for the Week Ahead",
-    "Bear Markets Back on the Menu — Week in Review"
+    "Strategy faces MSCI index removal as trading resumes Monday",
+    "Bitcoin-potential 4 years cycle bottom"
+   ]
+  },
+  {
+   "sujet": "AI",
+   "mentions": 4,
+   "sentiment": "bullish",
+   "titres": [
+    "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers",
+    "A mirrored tabletop left two AI robot controllers unable to stack blocks"
    ]
   },
   {
@@ -278,17 +287,35 @@
    "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "Tether Holds $132 Billion in US Debt. A Russian Investor Owns a Stake",
-    "BTCUSDT (1D): Major Demand Zone Reaction"
+    "BTCUSDT (1D): Major Demand Zone Reaction",
+    "USDT.D (2H): Rising Trendline & Fib Resistance Rejection"
    ]
   },
   {
-   "sujet": "AI",
-   "mentions": 3,
+   "sujet": "Binance",
+   "mentions": 2,
+   "sentiment": "bullish",
+   "titres": [
+    "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers",
+    "BTCUSDT (15m): Descending Trendline Breakout & Intraday Bullish"
+   ]
+  },
+  {
+   "sujet": "SEC/Regulation",
+   "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "AI’s drug discovery boom faces new test: Proving its medicines work",
-    "A mirrored tabletop left two AI robot controllers unable to stack blocks"
+    "Here’s what happened in crypto today",
+    "The SEC’s custody proposal could leave some client crypto unstaked"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 2,
+   "sentiment": "bullish",
+   "titres": [
+    "ETC/USDT (2H): Inverse Head & Shoulders Reversal Setup",
+    "SharpLink CEO Sees an ETH Rally After Anthropic's IPO, Citing Ethereum's 40% SpaceX Run"
    ]
   },
   {
@@ -300,27 +327,11 @@
    ]
   },
   {
-   "sujet": "Binance",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "BTCUSDT (15m): Descending Trendline Breakout & Intraday Bullish"
-   ]
-  },
-  {
    "sujet": "Solana",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
     "$SOL 4H: Knocking On The Trendline Again"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Air Force cloud breach is said to disrupt systems, raise contractor risks"
    ]
   }
  ],
