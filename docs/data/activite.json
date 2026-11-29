@@ -1,17 +1,5 @@
 [
  {
-  "t": "2026-11-28T00:04:02Z",
-  "agent": "Scanner",
-  "type": "scan",
-  "msg": "47 actifs analysés, 0 signal(aux). Rien qui respecte les règles."
- },
- {
-  "t": "2026-11-28T00:04:59Z",
-  "agent": "Chasseur de mouvements",
-  "type": "scan",
-  "msg": "450 actifs hors univers analysés, 2 en mouvement : XMR -10.2 %, ICNT +9.9 %."
- },
- {
   "t": "2026-11-28T00:06:55Z",
   "agent": "Veille",
   "type": "actu",
@@ -2727,5 +2715,23 @@
   "agent": "Chasseur de mouvements",
   "type": "scan",
   "msg": "451 actifs hors univers analysés, 1 en mouvement : CVC -7.0 %."
+ },
+ {
+  "t": "2026-11-29T07:03:32Z",
+  "agent": "Veille",
+  "type": "actu",
+  "msg": "[régulation, macro] Moscow Exchange Plans Crypto Trading as SEC Vote, Jobs Report Near - www.tokenpost.com (www.tokenpost.com)",
+  "data": {
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QSFpmOHhQS1VsTGZURGNFcmdfRTFhbVhWdWpGbFNZOUZ6YnZxNUtGMHMyQVpHRVI2QmNlMnFYdzBSQktub1dReERnSGlRdi14LXlfX3VIUW4?oc=5",
+   "actifs": [
+    "NEAR"
+   ]
+  }
+ },
+ {
+  "t": "2026-11-29T07:04:33Z",
+  "agent": "Scanner",
+  "type": "scan",
+  "msg": "47 actifs analysés, 2 signal(aux) : ONDO short (SWG-1, 80), INJ short (SWG-1, 70)"
  }
 ]
