@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T16:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T16:44:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.317e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T16:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T16:44:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54839.9,
+   "dernier_prix": 54840.0,
    "atr": 640.9446,
    "rollover": 0.5948540282685947,
    "rollover_periodes": 34
@@ -68,7 +68,7 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T16:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T16:44:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
    "dernier_prix": 45.95356156112199,
@@ -92,7 +92,7 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T16:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T16:44:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
    "dernier_prix": 98.90582401697986,
@@ -116,7 +116,7 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T16:43:00Z",
+   "verifie_jusqu_a": "2026-11-29T16:44:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
    "dernier_prix": 255.6584268018224,
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T16:44:00Z",
+ "maj": "2026-11-29T16:44:57Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,67 +262,75 @@
   }
  },
  "buzz_t": "2026-11-29T16:30:35Z",
- "sources_t": "2026-11-29T16:24:35Z",
+ "sources_t": "2026-11-29T16:44:56Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 16,
-   "sentiment": "neutral",
+   "mentions": 11,
+   "sentiment": "bearish",
    "titres": [
-    "Weekly Bitcoin Analysis | BTC",
-    "BTC Bull Market Structure Broken — Genuine Breakdown or Bear T"
+    "‘The Dots Add Up’: Saylor Hints at Fresh Bitcoin Buy as Strategy Sits Underwater",
+    "# BTC | 3H Timeframe – Trading Outlook"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 7,
+   "mentions": 9,
    "sentiment": "bullish",
    "titres": [
-    "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-    "AI-generated proofs claim VP ≠ VNP, pending review"
+    "All Your Bitcoins Are Belong To US",
+    "Retail investors pour $4B into Nvidia, Anthropic shares in November"
    ]
   },
   {
-   "sujet": "Binance",
-   "mentions": 3,
-   "sentiment": "bullish",
-   "titres": [
-    "HOW-TO: Read the crowd extreme in DGEN Crowd Positioning",
-    "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers"
-   ]
-  },
-  {
-   "sujet": "Layer 2",
+   "sujet": "Stablecoins",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030",
-    "Arbitrum Price Prediction: ARB Consolidation Forecasts 26% Crash Toward $0.08"
+    "Hyperliquid expands market offerings with HIP-3 initiative",
+    "三星钱包支持 Solana 与 Sui 网络 USDC"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 2,
+   "sentiment": "bearish",
+   "titres": [
+    "数据：Wintermute 持有 1.32 亿美元为空头头寸，累计盈利 2.09 亿美元",
+    "ETHUSDT Liquidity Sweep + Trendline Break, Buying the Key Level"
    ]
   },
   {
    "sujet": "Solana",
    "mentions": 2,
-   "sentiment": "bearish",
+   "sentiment": "neutral",
    "titres": [
-    "SOL Co-Founder Anatoly Yakovenko Wants a World Index Fund on Solana, but With Nine Stocks",
-    "$SOL 4H: Knocking On The Trendline Again"
+    "数据：Wintermute 持有 1.32 亿美元为空头头寸，累计盈利 2.09 亿美元",
+    "三星钱包支持 Solana 与 Sui 网络 USDC"
    ]
   },
   {
-   "sujet": "Stablecoins",
+   "sujet": "DeFi",
+   "mentions": 1,
+   "sentiment": "bearish",
+   "titres": [
+    "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
+   ]
+  },
+  {
+   "sujet": "Security",
+   "mentions": 1,
+   "sentiment": "bearish",
+   "titres": [
+    "IBS Token Crashes to Zero After $5.72M Pots Money Exploit"
+   ]
+  },
+  {
+   "sujet": "Layer 2",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Hyperliquid expands market offerings with HIP-3 initiative"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 1,
-   "sentiment": "bearish",
-   "titres": [
-    "ETHUSDT Liquidity Sweep + Trendline Break, Buying the Key Level"
+    "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030"
    ]
   }
  ],
