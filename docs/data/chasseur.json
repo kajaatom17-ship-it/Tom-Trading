@@ -1,44 +1,44 @@
 {
- "t": "2026-11-29T09:50:35Z",
+ "t": "2026-11-29T09:56:27Z",
  "nb_analyses": 451,
- "nb_en_mouvement": 3,
+ "nb_en_mouvement": 1,
  "tendance": [
   "ABBV",
+  "AG",
   "ARB",
   "BTC",
-  "CRCL",
+  "CCJ",
+  "EBAY",
   "ETH",
   "F",
-  "FLNC",
   "GLSI",
-  "HUBS",
   "HYPE",
+  "KOD",
   "LINK",
   "LIT",
-  "LRCX",
   "LTC",
   "MA",
   "NEAR",
-  "NIGHT",
-  "NOW",
   "PENGU",
   "PI",
+  "PRAX",
   "RBRK",
   "SOL",
   "SUI",
   "TRUMP",
   "USD1",
+  "VG",
   "WLFI",
-  "XLM",
-  "XMR"
+  "XMR",
+  "XOM"
  ],
  "buzz_reseaux": {
-  "GLSI": {
+  "ABBV": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ABBV": {
+  "BTC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -48,7 +48,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "XLM": {
+  "KOD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -58,17 +58,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "FLNC": {
+  "PRAX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "F": {
+  "EBAY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ETH": {
+  "XOM": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -78,17 +78,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "HUBS": {
+  "F": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NOW": {
+  "GLSI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CRCL": {
+  "CCJ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "VG": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -98,12 +103,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NIGHT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LRCX": {
+  "AG": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -111,32 +111,12 @@
  },
  "candidats": [
   {
-   "sym": "ICNT",
-   "pair": "ICNTEUR",
-   "action": false,
-   "variation_24h_pct": 19.55,
-   "volume_24h_eur": 46129.66,
-   "spread_pct": 0.4275,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "CVC",
    "pair": "CVCEUR",
    "action": false,
    "variation_24h_pct": -8.18,
    "volume_24h_eur": 65546.67,
-   "spread_pct": 0.3425,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "VVV",
-   "pair": "VVVEUR",
-   "action": false,
-   "variation_24h_pct": -5.32,
-   "volume_24h_eur": 294517.25,
-   "spread_pct": 0.0933,
+   "spread_pct": 0.2055,
    "tendance": false,
    "impulsion": null
   }
