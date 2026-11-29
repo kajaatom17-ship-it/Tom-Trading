@@ -1,23 +1,5 @@
 [
  {
-  "t": "2026-11-28T18:53:43Z",
-  "agent": "Chasseur de mouvements",
-  "type": "scan",
-  "msg": "450 actifs hors univers analysés, 14 en mouvement : PORTAL -61.4 %, GENIUS -8.9 %, SKY -7.8 %."
- },
- {
-  "t": "2026-11-28T18:59:46Z",
-  "agent": "Chasseur de mouvements",
-  "type": "scan",
-  "msg": "450 actifs hors univers analysés, 15 en mouvement : PORTAL -61.4 %, SKY -8.0 %, GENIUS -8.7 %."
- },
- {
-  "t": "2026-11-28T19:04:33Z",
-  "agent": "Scanner",
-  "type": "scan",
-  "msg": "47 actifs analysés, 0 signal(aux). Rien qui respecte les règles."
- },
- {
   "t": "2026-11-28T19:05:36Z",
   "agent": "Chasseur de mouvements",
   "type": "scan",
@@ -2748,5 +2730,26 @@
   "agent": "Chasseur de mouvements",
   "type": "scan",
   "msg": "450 actifs hors univers analysés, 4 en mouvement : BASED +10.2 %, BLUAI +8.3 %, ZRO +6.0 %."
+ },
+ {
+  "t": "2026-11-29T22:03:08Z",
+  "agent": "Execution",
+  "type": "ouverture",
+  "msg": "MSTR short ouvert à 74.0362 | 80.94 € engagés | stop 78.32179 | objectif 60.96383 | risque 4.82 EUR",
+  "data": {
+   "id": "P0032"
+  }
+ },
+ {
+  "t": "2026-11-29T22:03:08Z",
+  "agent": "Trader de garde",
+  "type": "entrée",
+  "msg": "Entrée SWG-1 : MSTR short, stop 78.32179, objectif 60.96383, risque 4.82 €."
+ },
+ {
+  "t": "2026-11-29T22:03:08Z",
+  "agent": "Scanner",
+  "type": "scan",
+  "msg": "47 actifs analysés, 18 signal(aux) : BTC short (SWG-1, 80), ETH short (SWG-1, 80), XRP short (SWG-1, 80)"
  }
 ]
