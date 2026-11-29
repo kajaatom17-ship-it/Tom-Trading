@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T04:38:00Z",
+   "verifie_jusqu_a": "2026-11-29T04:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.235e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T04:38:00Z",
+   "verifie_jusqu_a": "2026-11-29T04:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54192.1,
+   "dernier_prix": 54197.7,
    "atr": 640.9446,
    "rollover": 0.5423669081272481,
    "rollover_periodes": 31
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T04:38:00Z",
+   "verifie_jusqu_a": "2026-11-29T04:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.95060373216246,
+   "dernier_prix": 44.950192552208634,
    "atr": 0.4821303,
    "rollover": 0.10431364940473734,
    "rollover_periodes": 8
@@ -95,7 +95,7 @@
    "verifie_jusqu_a": "2026-11-29T04:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.8931577021588,
+   "dernier_prix": 98.89225308952534,
    "atr": 0.5475606,
    "rollover": 0.07762219465751098,
    "rollover_periodes": 8
@@ -119,7 +119,7 @@
    "verifie_jusqu_a": "2026-11-29T04:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 252.44237102085623,
+   "dernier_prix": 252.44006183624376,
    "atr": 0.9690521,
    "rollover": 0.07759360709624037,
    "rollover_periodes": 4
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T04:39:03Z",
+ "maj": "2026-11-29T04:40:02Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,7 +165,7 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T04:35:04Z",
+ "chasseur_t": "2026-11-29T04:40:00Z",
  "tendance": [
   "WLFI",
   "PENGU",
@@ -190,12 +190,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "XCN": {
+  "TRUMP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LTC": {
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -205,22 +205,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "XLP": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TRUMP": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "RIG": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "DDOG": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "XLP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -230,17 +220,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "LINK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "ADBE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NEAR": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "FUBO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -250,18 +235,33 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SHIB": {
+  "ZS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MELANIA": {
+  "SNAP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "CRWD": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "USAR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "FUBO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-29T04:23:09Z",
+ "buzz_t": "2026-11-29T04:40:01Z",
  "sources_t": "2026-11-29T04:31:56Z",
  "actus_tendance": [
   {
