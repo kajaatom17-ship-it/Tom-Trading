@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T02:28:00Z",
+   "verifie_jusqu_a": "2026-11-29T02:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.248e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T02:28:00Z",
+   "verifie_jusqu_a": "2026-11-29T02:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54211.4,
+   "dernier_prix": 54201.2,
    "atr": 640.9446,
    "rollover": 0.5248712014134659,
    "rollover_periodes": 30
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T02:28:00Z",
+   "verifie_jusqu_a": "2026-11-29T02:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.951837317160184,
+   "dernier_prix": 44.95101491963885,
    "atr": 0.4821303,
    "rollover": 0.10431364940473734,
    "rollover_periodes": 8
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T02:28:00Z",
+   "verifie_jusqu_a": "2026-11-29T02:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.89587163936076,
+   "dernier_prix": 98.89406233134221,
    "atr": 0.5475606,
    "rollover": 0.07762219465751098,
    "rollover_periodes": 8
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T02:28:00Z",
+   "verifie_jusqu_a": "2026-11-29T02:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 251.9004363456736,
+   "dernier_prix": 251.89582780669414,
    "atr": 0.9690521,
    "rollover": 0.07759360709624037,
    "rollover_periodes": 4
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T02:28:49Z",
+ "maj": "2026-11-29T02:30:51Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,7 +165,7 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T02:24:54Z",
+ "chasseur_t": "2026-11-29T02:30:48Z",
  "tendance": [
   "WLFI",
   "ZYLO",
@@ -262,42 +262,42 @@
   }
  },
  "buzz_t": "2026-11-29T02:19:05Z",
- "sources_t": "2026-11-29T02:09:16Z",
+ "sources_t": "2026-11-29T02:30:49Z",
  "actus_tendance": [
   {
-   "sujet": "Stablecoins",
-   "mentions": 6,
-   "sentiment": "bullish",
+   "sujet": "Bitcoin",
+   "mentions": 10,
+   "sentiment": "neutral",
    "titres": [
-    "World Liberty Financial faces scrutiny after USD1 slips to 94 cents",
-    "Trump’s crypto company scrambles to save a loan backed by its own token"
+    "Bitcoin 1H: Weekend coil at 59k, 58,719 vs 60,200 decides",
+    "BTCUSDT 1H | Structure Edge – Bearish Continuation Setup"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 6,
+   "mentions": 10,
    "sentiment": "neutral",
    "titres": [
-    "Coinbase assures clients assets are safe amid AI cryptography rumors",
-    "Coinbase reassures client asset safety amid AI cryptography rumors"
+    "AI agent swarms reportedly solve over 1,000 open math problems in 48 hours",
+    "Coinbase assures clients assets are safe amid AI cryptography rumors"
    ]
   },
   {
-   "sujet": "Bitcoin",
-   "mentions": 5,
-   "sentiment": "bearish",
+   "sujet": "Stablecoins",
+   "mentions": 9,
+   "sentiment": "neutral",
    "titres": [
-    "BTCUSDT 1H | Structure Edge – Bearish Continuation Setup",
-    "Binance Moves 7,500 Bitcoin Out of Emergency Fund in $500M USDC Swap"
+    "World Liberty Financial faces scrutiny after USD1 slips to 94 cents",
+    "Tether burned 4 billion USDT. Global circulation fell by 491 million that day"
    ]
   },
   {
    "sujet": "Ethereum",
-   "mentions": 4,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Trump’s crypto company scrambles to save a loan backed by its own token",
-    "ETH 4H: 19 Days Oversold on the Daily. Is That a Buy Signal?"
+    "ETH 4H: 19 Days Oversold on the Daily. Is That a Buy Signal?",
+    "World Liberty Financial sells ETH and mETH to repay debt, cuts WLFI liquidation risk"
    ]
   },
   {
@@ -311,10 +311,11 @@
   },
   {
    "sujet": "Binance",
-   "mentions": 1,
-   "sentiment": "neutral",
+   "mentions": 2,
+   "sentiment": "bearish",
    "titres": [
-    "Binance Moves 7,500 Bitcoin Out of Emergency Fund in $500M USDC Swap"
+    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+    "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO"
    ]
   },
   {
@@ -326,11 +327,11 @@
    ]
   },
   {
-   "sujet": "ETF",
+   "sujet": "XRP",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Alerian MLP ETF Tax Update"
+    "XRP Ledger’s LendingProtocol amendment could go live Dec. 11"
    ]
   }
  ],
