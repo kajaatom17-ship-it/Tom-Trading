@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T14:21:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:23:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.263e-06,
+   "dernier_prix": 3.262e-06,
    "atr": 3.3103e-08,
    "rollover": 0.18855065177347527,
    "rollover_periodes": 33
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T14:21:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:23:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54482.5,
+   "dernier_prix": 54540.6,
    "atr": 640.9446,
    "rollover": 0.5773583215548125,
    "rollover_periodes": 33
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T14:21:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:23:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.649229417578795,
+   "dernier_prix": 45.6496471944869,
    "atr": 0.4821303,
    "rollover": 0.14343126793151384,
    "rollover_periodes": 11
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T14:21:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:23:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.94022037559029,
+   "dernier_prix": 98.94112586599796,
    "atr": 0.5475606,
    "rollover": 0.1067305176540776,
    "rollover_periodes": 11
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T14:21:00Z",
+   "verifie_jusqu_a": "2026-11-29T14:23:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 254.9785847640663,
+   "dernier_prix": 254.953462619089,
    "atr": 0.9690521,
    "rollover": 0.13578881241842064,
    "rollover_periodes": 7
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T14:21:45Z",
+ "maj": "2026-11-29T14:23:43Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -165,25 +165,25 @@
   "2026-11-29": 485.45
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-29T14:17:57Z",
+ "chasseur_t": "2026-11-29T14:23:42Z",
  "tendance": [
   "ZYLO",
-  "WLFI",
-  "BTC",
-  "ZEC",
-  "KNTQ",
+  "PUMPCHAN",
   "PENGU",
-  "TAG",
-  "XRP",
-  "XMR",
-  "MONTRA",
-  "GRVT",
+  "WLFI",
+  "ZEC",
+  "BTC",
+  "EVAA",
+  "PONS",
+  "BP",
   "ETH",
-  "SUI",
-  "USD1",
-  "LIT"
+  "PEARL",
+  "AKE",
+  "OP",
+  "O",
+  "KNTQ"
  ],
- "tendance_t": "2026-11-29T13:23:13Z",
+ "tendance_t": "2026-11-29T14:23:42Z",
  "buzz": {
   "MELANIA": {
    "source": "StockTwits",
@@ -262,51 +262,57 @@
   }
  },
  "buzz_t": "2026-11-29T14:12:13Z",
- "sources_t": "2026-11-29T14:03:25Z",
+ "sources_t": "2026-11-29T14:23:43Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 11,
+   "mentions": 13,
    "sentiment": "bearish",
    "titres": [
-    "Strive CEO 发布比特币持仓数据图，或于下周披露 BTC 增持数据",
-    "Michael Saylor 发布比特币买入记录图，或暗示 Strategy 将增持 BTC"
+    "Altcoin Scenarios for the Week Ahead",
+    "Bear Markets Back on the Menu — Week in Review"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 5,
+   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "USDT.D (2H): Rising Trendline & Fib Resistance Rejection",
-    "Tether’s $200B Business Has a Russian Co-Owner"
+    "Tether Holds $132 Billion in US Debt. A Russian Investor Owns a Stake",
+    "BTCUSDT (1D): Major Demand Zone Reaction"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 4,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "AI data centers and US manufacturing vie for electricity, straining power grid",
-    "Anthropic 将成全球最赚钱公司！25 岁 AI 股神 167 页绝密信刷屏"
+    "AI’s drug discovery boom faces new test: Proving its medicines work",
+    "A mirrored tabletop left two AI robot controllers unable to stack blocks"
    ]
   },
   {
-   "sujet": "Ethereum",
-   "mentions": 2,
-   "sentiment": "bullish",
+   "sujet": "Layer 2",
+   "mentions": 1,
+   "sentiment": "bearish",
    "titres": [
-    "ETC/USDT (2H): Inverse Head & Shoulders Reversal Setup",
-    "SharpLink CEO Sees an ETH Rally After Anthropic's IPO, Citing Ethereum's 40% SpaceX Run"
+    "Arbitrum Price Prediction: ARB Consolidation Forecasts 26% Crash Toward $0.08"
    ]
   },
   {
-   "sujet": "Coinbase",
-   "mentions": 2,
+   "sujet": "Binance",
+   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Coinbase says AI poses no immediate threat to crypto security",
-    "Bitcoin trades at a discount on Coinbase for 50 of 57 weeks, CryptoQuant data shows"
+    "BTCUSDT (15m): Descending Trendline Breakout & Intraday Bullish"
+   ]
+  },
+  {
+   "sujet": "Solana",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "$SOL 4H: Knocking On The Trendline Again"
    ]
   },
   {
@@ -315,22 +321,6 @@
    "sentiment": "neutral",
    "titres": [
     "Air Force cloud breach is said to disrupt systems, raise contractor risks"
-   ]
-  },
-  {
-   "sujet": "ETF",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind"
-   ]
-  },
-  {
-   "sujet": "Institutions",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind"
    ]
   }
  ],
