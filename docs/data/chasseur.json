@@ -1,9 +1,9 @@
 {
- "t": "2026-11-29T08:22:05Z",
+ "t": "2026-11-29T08:27:58Z",
  "nb_analyses": 451,
- "nb_en_mouvement": 2,
+ "nb_en_mouvement": 1,
  "tendance": [
-  "ADI",
+  "ABBV",
   "ADMA",
   "ARB",
   "BTC",
@@ -12,7 +12,6 @@
   "DRV",
   "FET",
   "KITE",
-  "KO",
   "KRMN",
   "LINK",
   "LIT",
@@ -23,14 +22,15 @@
   "NTSK",
   "ONDO",
   "OP",
-  "ORCL",
   "PEARL",
+  "PEPE",
   "PUMP",
   "QNT",
   "RENDER",
   "RETIRE",
   "SHIB",
   "SOL",
+  "TOSHI",
   "V",
   "WLFI"
  ],
@@ -40,12 +40,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ADMA": {
+  "RETIRE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -55,7 +50,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "RETIRE": {
+  "MA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -70,32 +65,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ADI": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "KRMN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "KO": {
+  "ABBV": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "DOGE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "CDE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ORCL": {
+  "ADMA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -105,7 +85,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "CDE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "LINK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "PEPE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "DOGE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TOSHI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -113,22 +113,12 @@
  },
  "candidats": [
   {
-   "sym": "ICNT",
-   "pair": "ICNTEUR",
-   "action": false,
-   "variation_24h_pct": 21.76,
-   "volume_24h_eur": 40534.19,
-   "spread_pct": 0.1749,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "CVC",
    "pair": "CVCEUR",
    "action": false,
-   "variation_24h_pct": -7.92,
-   "volume_24h_eur": 64311.28,
-   "spread_pct": 0.2732,
+   "variation_24h_pct": -8.49,
+   "volume_24h_eur": 64740.19,
+   "spread_pct": 0.2062,
    "tendance": false,
    "impulsion": null
   }
