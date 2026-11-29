@@ -1313,11 +1313,18 @@
  ],
  "alertes": [
   {
+   "sym": "ICNT",
+   "horizon": "15 min",
+   "variation_pct": 2.71,
+   "prix": 0.3034,
+   "t": "2026-11-29T18:20:08Z"
+  },
+  {
    "sym": "KNTQ",
    "horizon": "15 min",
-   "variation_pct": 3.39,
-   "prix": 0.2077,
-   "t": "2026-11-29T18:18:10Z"
+   "variation_pct": 4.26,
+   "prix": 0.20945,
+   "t": "2026-11-29T18:20:08Z"
   },
   {
    "sym": "SPACE",
@@ -1339,13 +1346,6 @@
    "variation_pct": -2.99,
    "prix": 0.01072,
    "t": "2026-11-29T17:28:23Z"
-  },
-  {
-   "sym": "ICNT",
-   "horizon": "15 min",
-   "variation_pct": -2.99,
-   "prix": 0.2948,
-   "t": "2026-11-29T17:03:08Z"
   },
   {
    "sym": "TEL",
@@ -1378,5 +1378,5 @@
  ],
  "t_actus": "2026-11-29T18:12:25Z",
  "erreurs_sources": [],
- "t": "2026-11-29T18:18:10Z"
+ "t": "2026-11-29T18:20:08Z"
 }
