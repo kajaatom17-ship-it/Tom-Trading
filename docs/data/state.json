@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T08:12:00Z",
+   "verifie_jusqu_a": "2026-11-29T08:13:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.234e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T08:12:00Z",
+   "verifie_jusqu_a": "2026-11-29T08:13:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54253.6,
+   "dernier_prix": 54231.2,
    "atr": 640.9446,
    "rollover": 0.5598626148410303,
    "rollover_periodes": 32
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T08:12:00Z",
+   "verifie_jusqu_a": "2026-11-29T08:13:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.30063146334767,
+   "dernier_prix": 45.30021689194754,
    "atr": 0.4821303,
    "rollover": 0.1173528555803295,
    "rollover_periodes": 9
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T08:12:00Z",
+   "verifie_jusqu_a": "2026-11-29T08:13:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.93840944449529,
+   "dernier_prix": 98.93750400380704,
    "atr": 0.5475606,
    "rollover": 0.08732496898969985,
    "rollover_periodes": 9
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T08:12:00Z",
+   "verifie_jusqu_a": "2026-11-29T08:13:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 253.25340898691317,
+   "dernier_prix": 253.25109132340694,
    "atr": 0.9690521,
    "rollover": 0.09699200887030046,
    "rollover_periodes": 5
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T08:12:16Z",
+ "maj": "2026-11-29T08:13:17Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,12 +262,12 @@
   }
  },
  "buzz_t": "2026-11-29T08:10:18Z",
- "sources_t": "2026-11-29T07:52:44Z",
+ "sources_t": "2026-11-29T08:13:16Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 8,
-   "sentiment": "neutral",
+   "mentions": 14,
+   "sentiment": "bearish",
    "titres": [
     "Bitcoin (BTC) Bullish Hook and Flag Pattern: Eyeing Further Upsi",
     "BTC/USD 45-Minute Chart Analysis – Bullish Reversal Setup"
@@ -275,54 +275,47 @@
   },
   {
    "sujet": "AI",
-   "mentions": 4,
+   "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "SpaceX becomes Nvidia’s top customer as AI spending deepens",
-    "靠 AI 說話的漸凍症患者被 YouTube 停營利，炎上後官方火速道歉"
+    "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "AI is tackling one of healthcare’s least glamorous problems: The staff rota"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 2,
+   "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "Brazil Stock Exchange B3 Unveils Open BRL Real Stablecoin",
-    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit"
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "SSV Coin – Market Outlook (1H Timeframe)",
-    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit"
+    "\"To buy or not to buy, that is the question!\" USDT.D - BTC",
+    "Tether burned 4 billion USDT. Global circulation fell by 491 million that day"
    ]
   },
   {
    "sujet": "Ethereum",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "$ETH 1D: Squeezed Into The Apex. Something Has To Give",
+    "Ethereum: Still bullish, but very risky in a low volume market"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 3,
+   "sentiment": "neutral",
+   "titres": [
+    "SSV Coin – Market Outlook (1H Timeframe)",
+    "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%"
+   ]
+  },
+  {
+   "sujet": "XRP",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin ETF Outflows Hit $5.39B, an ETH Whale’s $31K to $87M Bet, And More – Weekly Recap",
-    "巨鯨 4 年前質押 10,117 枚 ETH，連本帶利賣仍虧 2,500 萬美元"
-   ]
-  },
-  {
-   "sujet": "Layer 2",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Arbitrum price prediction 2026-2032: Will ARB reach $1?"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "IBS Token on BNB Chain Falls to Near Zero After $5.7 Million Mint Exploit"
+    "David Schwartz Says Validators Can't Force a 31.1B XRP Escrow Burn, Even With 80%",
+    "PF 1.92 Over 128 Trades: A 5-Year BTC 2H Backtest Teardown"
    ]
   },
   {
@@ -331,6 +324,14 @@
    "sentiment": "neutral",
    "titres": [
     "SOL/USD Technical Analysis: Bulls Preparing for a Major Move!"
+   ]
+  },
+  {
+   "sujet": "Dogecoin",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Dogecoin Could Slide to $0.053 if $0.058 Turns It Away Again, Crypto Trader Says"
    ]
   }
  ],
