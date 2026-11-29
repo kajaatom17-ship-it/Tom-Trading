@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T10:15:00Z",
+   "verifie_jusqu_a": "2026-11-29T10:16:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.196e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T10:15:00Z",
+   "verifie_jusqu_a": "2026-11-29T10:16:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 53623.3,
+   "dernier_prix": 53600.0,
    "atr": 640.9446,
    "rollover": 0.5598626148410303,
    "rollover_periodes": 32
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T10:15:00Z",
+   "verifie_jusqu_a": "2026-11-29T10:16:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.390748418865606,
+   "dernier_prix": 44.391154719191626,
    "atr": 0.4821303,
    "rollover": 0.13039206175592166,
    "rollover_periodes": 10
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T10:15:00Z",
+   "verifie_jusqu_a": "2026-11-29T10:16:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.95018168172291,
+   "dernier_prix": 98.95108735447023,
    "atr": 0.5475606,
    "rollover": 0.08732496898969985,
    "rollover_periodes": 9
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T10:15:00Z",
+   "verifie_jusqu_a": "2026-11-29T10:16:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 252.56962940589617,
+   "dernier_prix": 252.5719411290913,
    "atr": 0.9690521,
    "rollover": 0.11639041064436055,
    "rollover_periodes": 6
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T10:15:18Z",
+ "maj": "2026-11-29T10:16:17Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,42 +262,67 @@
   }
  },
  "buzz_t": "2026-11-29T10:14:19Z",
- "sources_t": "2026-11-29T09:56:27Z",
+ "sources_t": "2026-11-29T10:16:15Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 11,
+   "mentions": 13,
    "sentiment": "bearish",
    "titres": [
-    "Bitcoin Bearish Pressure intensifies Next downside Target",
-    "BTCUSD #5: All the Way Back to July 2026"
+    "BITCOIN, LIQUIDITY & THE USDT DOMINANCE BREAKOUT",
+    "CoinShares Flags BTC Oversold Near 2022 Lows, Yet Whales Dumped 20,000 Coins"
    ]
   },
   {
    "sujet": "AI",
    "mentions": 7,
-   "sentiment": "bullish",
-   "titres": [
-    "Advanced Energy Industries posts 50% revenue jump to $696 million on chip and data center demand",
-    "Binance Blockchain Week puts AI infrastructure at center stage"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "ETH/USD Technical Analysis – Key Support Bounce Setup | 45-Minut",
-    "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions"
+    "YZi Labs 管理合伙人：YZi Labs 过去两年投出逾 9 亿美元，加密领域账面回报超 3 倍",
+    "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics"
    ]
   },
   {
    "sujet": "Binance",
-   "mentions": 5,
+   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "Binance Blockchain Week panel discusses pre-IPO perpetuals as a bridge between crypto and private equity",
-    "数据：沉寂逾 6 年钱包从 Binance 累计提取 260 枚 BTC"
+    "YZi Labs 管理合伙人：YZi Labs 过去两年投出逾 9 亿美元，加密领域账面回报超 3 倍",
+    "Binance Blockchain Week panel discusses pre-IPO perpetuals as a bridge between crypto and private equity"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "BITCOIN, LIQUIDITY & THE USDT DOMINANCE BREAKOUT",
+    "Report Links Russian Billionaire to Multibillion Tether Stake"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "ETH/USD Technical Analysis – Key Support Bounce Setup | 45-Minut",
+    "What is Ethereum's next goal?"
+   ]
+  },
+  {
+   "sujet": "Solana",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "SOL lowest close since 20 Nov: 64.87 floor, 74.04 21 MA"
+   ]
+  },
+  {
+   "sujet": "ETF",
+   "mentions": 1,
+   "sentiment": "bearish",
+   "titres": [
+    "CoinShares Flags BTC Oversold Near 2022 Lows, Yet Whales Dumped 20,000 Coins"
    ]
   },
   {
@@ -306,30 +331,6 @@
    "sentiment": "neutral",
    "titres": [
     "Binance Blockchain Week puts AI infrastructure at center stage"
-   ]
-  },
-  {
-   "sujet": "ETF",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost"
-   ]
-  },
-  {
-   "sujet": "Chainlink",
-   "mentions": 1,
-   "sentiment": "bullish",
-   "titres": [
-    "'The Stock Market Is Closed, Chainlink Isn't': LINK Launches 24/7 Feeds as Its Rally Gets Tested"
-   ]
-  },
-  {
-   "sujet": "Solana",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Potential Short-Term Upside For Solana for Cyber Monday"
    ]
   }
  ],
