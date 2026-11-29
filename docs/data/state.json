@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T18:04:00Z",
+   "verifie_jusqu_a": "2026-11-29T18:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.319e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T18:04:00Z",
+   "verifie_jusqu_a": "2026-11-29T18:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54851.1,
+   "dernier_prix": 54855.8,
    "atr": 640.9446,
    "rollover": 0.5948540282685947,
    "rollover_periodes": 34
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T18:04:00Z",
+   "verifie_jusqu_a": "2026-11-29T18:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.0254873798132,
+   "dernier_prix": 46.023382183434876,
    "atr": 0.4821303,
    "rollover": 0.14343126793151384,
    "rollover_periodes": 11
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T18:04:00Z",
+   "verifie_jusqu_a": "2026-11-29T18:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.90310953352424,
+   "dernier_prix": 98.89858572552464,
    "atr": 0.5475606,
    "rollover": 0.1067305176540776,
    "rollover_periodes": 11
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T18:04:00Z",
+   "verifie_jusqu_a": "2026-11-29T18:05:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 255.98075181366588,
+   "dernier_prix": 255.96904330643832,
    "atr": 0.9690521,
    "rollover": 0.15518721419248074,
    "rollover_periodes": 8
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T18:04:44Z",
+ "maj": "2026-11-29T18:05:41Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,24 +262,41 @@
   }
  },
  "buzz_t": "2026-11-29T17:57:03Z",
- "sources_t": "2026-11-29T17:45:36Z",
+ "sources_t": "2026-11-29T18:05:40Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 10,
+   "mentions": 21,
    "sentiment": "bearish",
    "titres": [
-    "Bitcoin | Examining the Bearish Structure at a Smaller Degree",
-    "BTCUSD Liquidity Sweep and Bearish Market Structure Shift on 30M"
+    "BTC: Breakout or Another Rejection?",
+    "Bitcoin | Examining the Bearish Structure at a Smaller Degree"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 9,
+   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "US export limits on Nvidia chips challenge Chinese AI developers",
-    "Amazon outpaces Google with 4.6GW data center projects for AI expansion"
+    "All Your Bitcoins Are Belong To US",
+    "A mirrored tabletop left two AI robot controllers unable to stack blocks"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 3,
+   "sentiment": "bearish",
+   "titres": [
+    "ETH 1604.97 : Entry Points and Market Scenarios",
+    "ETHUSDT Liquidity Sweep + Trendline Break, Buying the Key Level"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "HOW-TO: Read the crowd extreme in DGEN Crowd Positioning"
    ]
   },
   {
@@ -287,23 +304,7 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Kalshi faces mounting state lawsuits as governments chase prediction market tax revenue"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "ETH 1604.97 : Entry Points and Market Scenarios"
-   ]
-  },
-  {
-   "sujet": "Cardano",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Charles Hoskinson Calls Midnight His Magnum Opus as ADA Sinks 40% Since October"
+    "The SEC’s custody proposal could leave some client crypto unstaked"
    ]
   },
   {
@@ -311,7 +312,7 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
+    "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost"
    ]
   }
  ],
