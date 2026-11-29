@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T09:34:00Z",
+   "verifie_jusqu_a": "2026-11-29T09:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.21e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-29T09:34:00Z",
+   "verifie_jusqu_a": "2026-11-29T09:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 53699.1,
+   "dernier_prix": 53633.7,
    "atr": 640.9446,
    "rollover": 0.5598626148410303,
    "rollover_periodes": 32
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-29T09:34:00Z",
+   "verifie_jusqu_a": "2026-11-29T09:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.48309001876345,
+   "dernier_prix": 44.48268287325182,
    "atr": 0.4821303,
    "rollover": 0.1173528555803295,
    "rollover_periodes": 9
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-29T09:34:00Z",
+   "verifie_jusqu_a": "2026-11-29T09:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 98.95199304379663,
+   "dernier_prix": 98.95108735447023,
    "atr": 0.5475606,
    "rollover": 0.08732496898969985,
    "rollover_periodes": 9
@@ -116,10 +116,10 @@
    "risque_eur": 2.156046768855159,
    "rr_net": 2.38,
    "ouvert_le": "2026-11-28T09:05:38Z",
-   "verifie_jusqu_a": "2026-11-29T09:34:00Z",
+   "verifie_jusqu_a": "2026-11-29T09:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261128-090538-GOOGL",
-   "dernier_prix": 252.72069928149745,
+   "dernier_prix": 252.71838617558763,
    "atr": 0.9690521,
    "rollover": 0.11639041064436055,
    "rollover_periodes": 6
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-29T09:34:50Z",
+ "maj": "2026-11-29T09:35:50Z",
  "seq": 31,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -262,24 +262,24 @@
   }
  },
  "buzz_t": "2026-11-29T09:21:06Z",
- "sources_t": "2026-11-29T09:15:17Z",
+ "sources_t": "2026-11-29T09:35:49Z",
  "actus_tendance": [
   {
-   "sujet": "AI",
-   "mentions": 8,
-   "sentiment": "neutral",
+   "sujet": "Bitcoin",
+   "mentions": 11,
+   "sentiment": "bearish",
    "titres": [
-    "Binance Blockchain Week puts AI infrastructure at center stage",
-    "Grok takes 20% of AI agent orders during Cyber Week 2026, Forter data shows"
+    "Bitcoin Bearish Pressure intensifies Next downside Target",
+    "BTCUSD #5: All the Way Back to July 2026"
    ]
   },
   {
-   "sujet": "Bitcoin",
-   "mentions": 8,
-   "sentiment": "neutral",
+   "sujet": "AI",
+   "mentions": 7,
+   "sentiment": "bullish",
    "titres": [
-    "Bitcoin: The Whole Cycle Now Comes Down to These Fibs",
-    "Potential Short Term Cyber Monday Pump for Bitcoin"
+    "Advanced Energy Industries posts 50% revenue jump to $696 million on chip and data center demand",
+    "Binance Blockchain Week puts AI infrastructure at center stage"
    ]
   },
   {
@@ -287,17 +287,17 @@
    "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.042763227 | 🚶 0.042768334 | 🚀 0.043741816 Gwei",
-    "What is Ethereum's next goal?"
+    "ETH/USD Technical Analysis – Key Support Bounce Setup | 45-Minut",
+    "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions"
    ]
   },
   {
    "sujet": "Binance",
-   "mentions": 3,
+   "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "Binance Blockchain Week puts AI infrastructure at center stage",
-    "ETH 4H: wait for a 1,665-1,680 retest before considering shorts"
+    "Binance Blockchain Week panel discusses pre-IPO perpetuals as a bridge between crypto and private equity",
+    "数据：沉寂逾 6 年钱包从 Binance 累计提取 260 枚 BTC"
    ]
   },
   {
@@ -306,6 +306,14 @@
    "sentiment": "neutral",
    "titres": [
     "Binance Blockchain Week puts AI infrastructure at center stage"
+   ]
+  },
+  {
+   "sujet": "ETF",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost"
    ]
   },
   {
@@ -322,14 +330,6 @@
    "sentiment": "neutral",
    "titres": [
     "Potential Short-Term Upside For Solana for Cyber Monday"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Brazil Stock Exchange B3 Unveils Open BRL Real Stablecoin"
    ]
   }
  ],
