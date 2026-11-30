@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T06:53:00Z",
+   "verifie_jusqu_a": "2026-11-30T06:55:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.3e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T06:53:00Z",
+   "verifie_jusqu_a": "2026-11-30T06:55:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54957.4,
+   "dernier_prix": 54943.3,
    "atr": 640.9446,
    "rollover": 0.6473411484099413,
    "rollover_periodes": 37
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T06:53:00Z",
+   "verifie_jusqu_a": "2026-11-30T06:55:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.05474154914735,
+   "dernier_prix": 46.05642966451932,
    "atr": 0.4821303,
    "rollover": 0.19558809263388255,
    "rollover_periodes": 15
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T06:53:00Z",
+   "verifie_jusqu_a": "2026-11-30T06:55:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 100.21900284978604,
+   "dernier_prix": 100.65336717769205,
    "atr": 0.5475606,
    "rollover": 0.1455416149828331,
    "rollover_periodes": 15
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T06:53:00Z",
+   "verifie_jusqu_a": "2026-11-30T06:55:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 75.39562544098378,
+   "dernier_prix": 75.16013452216225,
    "atr": 0.6184861,
    "rollover": 0.03237793992094538,
    "rollover_periodes": 2
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T06:53:31Z",
+ "maj": "2026-11-30T06:55:29Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -167,77 +167,52 @@
   "2026-11-30": 483.14
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-30T06:49:38Z",
+ "chasseur_t": "2026-11-30T06:55:26Z",
  "tendance": [
   "EVAA",
-  "BTC",
-  "PENGU",
-  "HYPE",
   "WLFI",
+  "PENGU",
+  "BTC",
+  "SOL",
   "LIT",
-  "FIGHT",
-  "PEARL",
-  "BDX",
-  "XRP",
-  "XMR",
-  "ZEC",
   "KNTQ",
-  "INJ",
-  "LINK"
+  "HYPE",
+  "FIGHT",
+  "TRUMP",
+  "PEARL",
+  "CORE",
+  "MON",
+  "ETH",
+  "ZRO"
  ],
- "tendance_t": "2026-11-30T05:51:45Z",
+ "tendance_t": "2026-11-30T06:55:26Z",
  "buzz": {
   "NVDA": {
    "source": "Reddit",
    "mentions": 165,
-   "x_vs_hier": 2.8
+   "x_vs_hier": 2.9
   },
   "TSLA": {
    "source": "Reddit",
-   "mentions": 40,
-   "x_vs_hier": 13.3
+   "mentions": 41,
+   "x_vs_hier": 20.5
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 36,
-   "x_vs_hier": 2.2
-  },
-  "BB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
+   "mentions": 39,
+   "x_vs_hier": 2.4
   },
   "RIVN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "VOYG": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LMT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "XAUUSD": {
+  "BB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
   "DIS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "XBI": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "RGTI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -252,22 +227,47 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "IONQ": {
+  "DIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "AVAV": {
+  "LMT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "PEP": {
+  "XAUUSD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ROOT": {
+  "SKHY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "XBI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SRPT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "B": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "XOM": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "CVNA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -278,43 +278,43 @@
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-30T06:38:08Z",
- "sources_t": "2026-11-30T06:35:14Z",
+ "buzz_t": "2026-11-30T06:55:26Z",
+ "sources_t": "2026-11-30T06:55:28Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 11,
-   "sentiment": "neutral",
+   "mentions": 19,
+   "sentiment": "bearish",
    "titres": [
-    "EVAA Up 600% in a Month — Leverage Pump or a New TON Leader?",
-    "Binance’s emergency fund adds 500 million USDC as 7,500 BTC moves out"
+    "The Nine straight candle rule",
+    "EVAA Up 600% in a Month — Leverage Pump or a New TON Leader?"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 5,
-   "sentiment": "neutral",
+   "mentions": 11,
+   "sentiment": "bearish",
    "titres": [
-    "Amazon said to target Nvidia with new AI chip business",
-    "Asian equities advance broadly, tracking Wall Street’s AI-driven gains; Nikkei tops 60,000 and KOSPI surges nearly 5%"
+    "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+    "Viking Global makes TSMC its top holding, exits Microsoft, and halves Meta"
+   ]
+  },
+  {
+   "sujet": "SEC/Regulation",
+   "mentions": 3,
+   "sentiment": "bullish",
+   "titres": [
+    "Here’s what happened in crypto today",
+    "Coinbase CEO sees regulatory progress, adoption boosting crypto industry"
    ]
   },
   {
    "sujet": "XRP",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December?",
-    "XRP Lending Wins Validator Vote, Bringing Interest Payments to Ripple Ledger by Dec. 11"
-   ]
-  },
-  {
-   "sujet": "ETF",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record",
-    "MAPS Trading Systems joins Iress UK retail network as ETF liquidity provider"
+    "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December?",
+    "Ripple’s native lending system set to go live on the XRP Ledger December 11"
    ]
   },
   {
@@ -342,11 +342,11 @@
    ]
   },
   {
-   "sujet": "SEC/Regulation",
+   "sujet": "ETF",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Here’s what happened in crypto today"
+    "Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record"
    ]
   }
  ],
