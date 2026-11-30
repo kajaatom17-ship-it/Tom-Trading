@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T09:59:00Z",
+   "verifie_jusqu_a": "2026-11-30T10:01:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.322e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T09:59:00Z",
+   "verifie_jusqu_a": "2026-11-30T10:01:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54316.2,
+   "dernier_prix": 54315.0,
    "atr": 640.9446,
    "rollover": 0.6648368551237235,
    "rollover_periodes": 38
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T09:59:00Z",
+   "verifie_jusqu_a": "2026-11-30T10:01:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.401170577766365,
+   "dernier_prix": 45.40033758990166,
    "atr": 0.4821303,
    "rollover": 0.19558809263388255,
    "rollover_periodes": 15
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T09:59:00Z",
+   "verifie_jusqu_a": "2026-11-30T10:01:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 100.76509549933031,
+   "dernier_prix": 100.76324673418466,
    "atr": 0.5475606,
    "rollover": 0.1455416149828331,
    "rollover_periodes": 15
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T09:59:00Z",
+   "verifie_jusqu_a": "2026-11-30T10:01:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 73.08771994202154,
+   "dernier_prix": 73.01298987230295,
    "atr": 0.6184861,
    "rollover": 0.03237793992094538,
    "rollover_periodes": 2
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T09:59:24Z",
+ "maj": "2026-11-30T10:01:28Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -167,30 +167,30 @@
   "2026-11-30": 483.14
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-30T09:55:30Z",
+ "chasseur_t": "2026-11-30T10:01:24Z",
  "tendance": [
-  "EVAA",
-  "BTC",
-  "EUL",
-  "PENGU",
   "WLFI",
-  "FIGHT",
-  "LIT",
-  "HYPE",
-  "ETH",
-  "ZRO",
-  "ZAMA",
-  "XRP",
+  "EVAA",
+  "PENGU",
   "CASHCAT",
+  "EUL",
+  "BTC",
+  "LIT",
   "USD1",
-  "BP"
+  "FIGHT",
+  "ETHFI",
+  "HYPE",
+  "TRUMP",
+  "MONTRA",
+  "ETH",
+  "PEARL"
  ],
- "tendance_t": "2026-11-30T09:02:22Z",
+ "tendance_t": "2026-11-30T10:01:24Z",
  "buzz": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 194,
-   "x_vs_hier": 3.7
+   "mentions": 200,
+   "x_vs_hier": 3.8
   },
   "TSLA": {
    "source": "Reddit",
@@ -205,14 +205,14 @@
   "AMD": {
    "source": "Reddit",
    "mentions": 37,
-   "x_vs_hier": 2.6
+   "x_vs_hier": 3.1
   },
-  "MLTX": {
+  "VZ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "VZ": {
+  "WLFI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -227,12 +227,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "WLFI": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ASST": {
+  "MLTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -242,7 +237,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NOW": {
+  "META": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -252,17 +247,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ETH": {
+  "MELANIA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RUN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "BMNR": {
+  "ASST": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -272,18 +262,28 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LRCX": {
+  "XOM": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "BB.TSX": {
+  "FRVO": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TRUMP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "AMZN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-30T09:43:40Z",
+ "buzz_t": "2026-11-30T10:01:25Z",
  "sources_t": "2026-11-30T09:58:25Z",
  "actus_tendance": [
   {
