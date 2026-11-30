@@ -1,7 +1,7 @@
 {
- "t": "2026-11-30T09:18:21Z",
- "nb_analyses": 154,
- "nb_en_mouvement": 0,
+ "t": "2026-11-30T09:22:16Z",
+ "nb_analyses": 606,
+ "nb_en_mouvement": 3,
  "tendance": [
   "AMD",
   "ASST",
@@ -128,6 +128,37 @@
    "x_vs_hier": null
   }
  },
- "candidats": [],
+ "candidats": [
+  {
+   "sym": "KNTQ",
+   "pair": "KNTQEUR",
+   "action": false,
+   "variation_24h_pct": -7.61,
+   "volume_24h_eur": 234280.69,
+   "spread_pct": 0.0555,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "USELESS",
+   "pair": "USELESSEUR",
+   "action": false,
+   "variation_24h_pct": 6.72,
+   "volume_24h_eur": 182252.26,
+   "spread_pct": 0.2551,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "TQQQ",
+   "pair": "TQQQxUSD",
+   "action": true,
+   "variation_24h_pct": 3.1,
+   "volume_24h_eur": 68890.9,
+   "spread_pct": 0.1591,
+   "tendance": false,
+   "impulsion": null
+  }
+ ],
  "ajoutes": []
 }
