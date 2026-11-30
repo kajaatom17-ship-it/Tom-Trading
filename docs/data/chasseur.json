@@ -1,22 +1,22 @@
 {
- "t": "2026-11-30T01:56:42Z",
+ "t": "2026-11-30T02:02:30Z",
  "nb_analyses": 604,
- "nb_en_mouvement": 3,
+ "nb_en_mouvement": 2,
  "tendance": [
   "ABBV",
-  "ABVX",
+  "BB",
   "BP",
   "ETH",
   "EUL",
   "EVAA",
   "FIGHT",
-  "GEV",
   "GNRC",
   "HYMC",
   "ICP",
+  "IONQ",
   "JNJ",
   "KNTQ",
-  "LABU",
+  "KRMN",
   "LIT",
   "LLY",
   "LULU",
@@ -26,11 +26,12 @@
   "NTNX",
   "PENGU",
   "SEI",
+  "SLS",
   "SOL",
   "TRUMP",
-  "TSN",
   "VVV",
   "WLFI",
+  "XLP",
   "ZEC"
  ],
  "buzz_reseaux": {
@@ -54,12 +55,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ABBV": {
+  "LLY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LLY": {
+  "ABBV": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -74,17 +75,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NTNX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TSN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ABVX": {
+  "SLS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -94,17 +85,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LABU": {
+  "BB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "GEV": {
+  "NTNX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TRUMP": {
+  "XLP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -113,26 +104,26 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
+  },
+  "IONQ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "KRMN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
   }
  },
  "candidats": [
   {
-   "sym": "EUL",
-   "pair": "EULEUR",
-   "action": false,
-   "variation_24h_pct": 24.84,
-   "volume_24h_eur": 71610.46,
-   "spread_pct": 0.3827,
-   "tendance": true,
-   "impulsion": null
-  },
-  {
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 5.58,
-   "volume_24h_eur": 298292.36,
-   "spread_pct": 0.1595,
+   "variation_24h_pct": 5.96,
+   "volume_24h_eur": 298904.6,
+   "spread_pct": 0.2582,
    "tendance": false,
    "impulsion": null
   },
@@ -142,7 +133,7 @@
    "action": false,
    "variation_24h_pct": -4.61,
    "volume_24h_eur": 222953.72,
-   "spread_pct": 0.112,
+   "spread_pct": 0.0672,
    "tendance": true,
    "impulsion": null
   }
