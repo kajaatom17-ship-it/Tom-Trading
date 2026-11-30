@@ -1,26 +1,25 @@
 {
- "t": "2026-11-29T23:54:55Z",
+ "t": "2026-11-30T00:00:41Z",
  "nb_analyses": 450,
- "nb_en_mouvement": 6,
+ "nb_en_mouvement": 3,
  "tendance": [
   "AGEN",
   "AMZN",
-  "AXSM",
   "BTC",
-  "CRO",
   "DRTS",
   "EURUSD",
   "EVAA",
   "F",
   "FIGHT",
-  "FTNT",
   "HYPE",
-  "IBIT",
-  "JASMY",
   "KNTQ",
+  "KWEB",
   "LIT",
   "MCD",
+  "MDB",
+  "MRK",
   "NIGHT",
+  "OKTA",
   "PEARL",
   "PENGU",
   "PUMP",
@@ -29,27 +28,18 @@
   "SUI",
   "TDOC",
   "TRUMP",
+  "USDCAD",
   "VVV",
   "WLFI",
   "ZEC"
  ],
  "buzz_reseaux": {
-  "DRTS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "WLFI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "AMZN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SNDQ": {
+  "DRTS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -69,7 +59,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "AGEN": {
+  "AMZN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "KWEB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -79,32 +74,37 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "AGEN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "USDCAD": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "OKTA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MRK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SNDQ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MDB": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "NIGHT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "CRO": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "FTNT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "AXSM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "JASMY": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "IBIT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -112,22 +112,12 @@
  },
  "candidats": [
   {
-   "sym": "ZRO",
-   "pair": "ZROEUR",
-   "action": false,
-   "variation_24h_pct": 7.33,
-   "volume_24h_eur": 462792.87,
-   "spread_pct": 0.0962,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "BLUAI",
    "pair": "BLUAIEUR",
    "action": false,
    "variation_24h_pct": 7.24,
    "volume_24h_eur": 44341.27,
-   "spread_pct": 0.4703,
+   "spread_pct": 0.4138,
    "tendance": false,
    "impulsion": null
   },
@@ -137,18 +127,8 @@
    "action": false,
    "variation_24h_pct": 6.52,
    "volume_24h_eur": 50844.57,
-   "spread_pct": 0.1158,
+   "spread_pct": 0.2435,
    "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "ZEC",
-   "pair": "ZECEUR",
-   "action": false,
-   "variation_24h_pct": 4.2,
-   "volume_24h_eur": 3502168.98,
-   "spread_pct": 0.0598,
-   "tendance": true,
    "impulsion": null
   },
   {
@@ -157,18 +137,8 @@
    "action": false,
    "variation_24h_pct": 5.05,
    "volume_24h_eur": 146257.97,
-   "spread_pct": 0.1663,
+   "spread_pct": 0.1488,
    "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "PUMP",
-   "pair": "PUMPEUR",
-   "action": false,
-   "variation_24h_pct": 4.43,
-   "volume_24h_eur": 327374.1,
-   "spread_pct": 0.1647,
-   "tendance": true,
    "impulsion": null
   }
  ],
