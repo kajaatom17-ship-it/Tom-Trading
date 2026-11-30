@@ -1,7 +1,7 @@
 {
- "t": "2026-11-30T01:04:18Z",
+ "t": "2026-11-30T01:10:03Z",
  "nb_analyses": 603,
- "nb_en_mouvement": 0,
+ "nb_en_mouvement": 1,
  "tendance": [
   "ABBV",
   "AERO",
@@ -15,19 +15,19 @@
   "LABU",
   "LIT",
   "LLY",
+  "MA",
   "MCD",
   "MON",
   "MRK",
+  "OKTA",
   "OSCR",
   "PEARL",
   "PENGU",
   "PONS",
-  "RTY_F",
+  "PURR",
   "SE",
   "SOL",
   "TRUMP",
-  "USDCHF",
-  "WEN",
   "WLFI",
   "ZEC",
   "ZRO"
@@ -48,7 +48,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MCD": {
+  "LLY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -58,7 +58,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LLY": {
+  "MCD": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -68,22 +73,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "CHTR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "IBB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "USDCHF": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "RTY_F": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "CHTR": {
+  "OKTA": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -93,12 +93,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "TRUMP": {
+  "PURR": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "WEN": {
+  "TRUMP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -109,6 +109,17 @@
    "x_vs_hier": null
   }
  },
- "candidats": [],
+ "candidats": [
+  {
+   "sym": "ZEC",
+   "pair": "ZECEUR",
+   "action": false,
+   "variation_24h_pct": 3.16,
+   "volume_24h_eur": 3808386.3,
+   "spread_pct": 0.1229,
+   "tendance": true,
+   "impulsion": null
+  }
+ ],
  "ajoutes": []
 }
