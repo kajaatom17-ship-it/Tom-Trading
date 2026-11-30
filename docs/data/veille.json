@@ -1562,6 +1562,13 @@
  ],
  "alertes": [
   {
+   "sym": "ICNT",
+   "horizon": "15 min",
+   "variation_pct": 2.82,
+   "prix": 0.2732,
+   "t": "2026-11-30T17:48:50Z"
+  },
+  {
    "sym": "2Z",
    "horizon": "15 min",
    "variation_pct": -4.06,
@@ -1616,13 +1623,6 @@
    "variation_pct": 2.61,
    "prix": 0.01179,
    "t": "2026-11-30T16:39:16Z"
-  },
-  {
-   "sym": "ICNT",
-   "horizon": "15 min",
-   "variation_pct": -3.5,
-   "prix": 0.2726,
-   "t": "2026-11-30T16:36:23Z"
   },
   {
    "sym": "MSTR",
@@ -1700,5 +1700,5 @@
  ],
  "t_actus": "2026-11-30T17:46:45Z",
  "erreurs_sources": [],
- "t": "2026-11-30T17:47:42Z"
+ "t": "2026-11-30T17:48:50Z"
 }
