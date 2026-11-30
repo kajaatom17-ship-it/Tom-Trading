@@ -1,14 +1,13 @@
 {
- "t": "2026-11-30T04:42:13Z",
+ "t": "2026-11-30T04:47:59Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
-  "AAVE",
-  "AKE",
   "AMKR",
   "BB",
   "BTC",
   "CHFJPY",
+  "DOT",
   "DRTS",
   "DVN",
   "EVAA",
@@ -16,7 +15,6 @@
   "IBB",
   "IONQ",
   "IONS",
-  "KAS",
   "LIT",
   "LLY",
   "MON",
@@ -30,11 +28,13 @@
   "PYPL",
   "RBRK",
   "SNDK",
+  "TAO",
   "TRUMP",
   "TSLA",
-  "VVV",
+  "USD1",
   "WLFI",
-  "ZAMA"
+  "XMR",
+  "ZEC"
  ],
  "buzz_reseaux": {
   "NVDA": {
@@ -130,13 +130,23 @@
  },
  "candidats": [
   {
+   "sym": "EUL",
+   "pair": "EULEUR",
+   "action": false,
+   "variation_24h_pct": 50.16,
+   "volume_24h_eur": 104350.93,
+   "spread_pct": 0.4242,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 6.02,
-   "volume_24h_eur": 259864.7,
-   "spread_pct": 0.1588,
-   "tendance": true,
+   "variation_24h_pct": 5.89,
+   "volume_24h_eur": 259943.2,
+   "spread_pct": 0.159,
+   "tendance": false,
    "impulsion": null
   }
  ],
