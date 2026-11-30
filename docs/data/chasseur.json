@@ -1,44 +1,44 @@
 {
- "t": "2026-11-30T03:21:50Z",
+ "t": "2026-11-30T03:26:39Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 2,
+ "nb_en_mouvement": 1,
  "tendance": [
-  "ABBV",
-  "ALM",
   "BLK",
   "BTC",
+  "CASHCAT",
   "DRV",
   "EVAA",
   "FIGHT",
   "HYPE",
   "JNJ",
+  "KORU",
   "LIT",
   "LLY",
   "MRK",
   "MU",
   "NDAQ",
   "NEAR",
-  "NTSK",
   "NVDA",
   "PENGU",
   "RBLX",
-  "RDW",
+  "SECZ",
   "SLS",
   "SOL",
   "SUI",
+  "TOSHI",
   "TRUMP",
   "TTMI",
-  "UCO",
   "USD1",
-  "USDCHF",
+  "VRTX",
   "WLFI",
+  "XAUUSD",
   "XMR",
   "XRP"
  ],
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 145,
+   "mentions": 146,
    "x_vs_hier": 2.1
   },
   "MU": {
@@ -56,17 +56,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SLS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "MRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ABBV": {
+  "SLS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -76,37 +71,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NTSK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ALM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "UCO": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "USDCHF": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "RBLX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TTMI": {
+  "CASHCAT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RDW": {
+  "XAUUSD": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "KORU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -116,7 +96,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "TTMI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TOSHI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "BLK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SECZ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "VRTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -124,22 +124,12 @@
  },
  "candidats": [
   {
-   "sym": "EUL",
-   "pair": "EULEUR",
-   "action": false,
-   "variation_24h_pct": 17.83,
-   "volume_24h_eur": 90162.32,
-   "spread_pct": 0.1351,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 5.56,
-   "volume_24h_eur": 259390.77,
-   "spread_pct": 0.1595,
+   "variation_24h_pct": 5.64,
+   "volume_24h_eur": 259654.08,
+   "spread_pct": 0.1395,
    "tendance": false,
    "impulsion": null
   }
