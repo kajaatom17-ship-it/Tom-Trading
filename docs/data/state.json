@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T11:16:00Z",
+   "verifie_jusqu_a": "2026-11-30T11:18:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.379e-06,
+   "dernier_prix": 3.38e-06,
    "atr": 3.3103e-08,
    "rollover": 0.2228325884595617,
    "rollover_periodes": 39
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T11:16:00Z",
+   "verifie_jusqu_a": "2026-11-30T11:18:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54736.1,
+   "dernier_prix": 54731.7,
    "atr": 640.9446,
    "rollover": 0.6823325618375057,
    "rollover_periodes": 39
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T11:16:00Z",
+   "verifie_jusqu_a": "2026-11-30T11:18:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.50582925911997,
+   "dernier_prix": 45.570038250213265,
    "atr": 0.4821303,
    "rollover": 0.20862729880947473,
    "rollover_periodes": 16
@@ -92,7 +92,7 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T11:16:00Z",
+   "verifie_jusqu_a": "2026-11-30T11:18:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
    "dernier_prix": 100.00091727130133,
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T11:16:00Z",
+   "verifie_jusqu_a": "2026-11-30T11:18:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 73.56515836689017,
+   "dernier_prix": 73.69357634907676,
    "atr": 0.6184861,
    "rollover": 0.04856690988141807,
    "rollover_periodes": 3
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T11:16:42Z",
+ "maj": "2026-11-30T11:18:47Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -167,7 +167,7 @@
   "2026-11-30": 483.14
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-30T11:12:42Z",
+ "chasseur_t": "2026-11-30T11:18:41Z",
  "tendance": [
   "EVAA",
   "WLFI",
@@ -289,15 +289,15 @@
   }
  },
  "buzz_t": "2026-11-30T11:12:42Z",
- "sources_t": "2026-11-30T10:58:47Z",
+ "sources_t": "2026-11-30T11:18:45Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 9,
-   "sentiment": "bearish",
+   "mentions": 11,
+   "sentiment": "neutral",
    "titres": [
-    "Bitcoin short-term holders sit 26% underwater, a level tied to past market bottoms",
-    "BITCOIN A Bottom like every other."
+    "NOVEMBER 30 Bitcoin chart analysis.",
+    "SpaceX and Tesla reportedly in merger talks, could form major Bitcoin treasury"
    ]
   },
   {
@@ -305,58 +305,61 @@
    "mentions": 8,
    "sentiment": "neutral",
    "titres": [
-    "Anthropic’s run-rate revenue to rise 10% in November, says analyst",
-    "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 4,
-   "sentiment": "neutral",
-   "titres": [
-    "RE/USDT (Re Protocol): +100% Oversold Mean-Reversion Squeeze",
-    "Bitcoin (BTC/USDT) 15m Analysis: Rebound Testing Key Supply"
+    "AM Markets Need to Know: Ackman sees year-end rally, AI revenue gap raises concerns, and more",
+    "Nvidia lifts its growth forecast to 75% as Vera Rubin ramps"
    ]
   },
   {
    "sujet": "SEC/Regulation",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "Meta avoids EU fine by simplifying how users report illegal content",
+    "India’s Enforcement Directorate searches Aspora premises over alleged stablecoin remittance scheme"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
+   "mentions": 3,
+   "sentiment": "neutral",
+   "titres": [
+    "India’s Enforcement Directorate searches Aspora premises over alleged stablecoin remittance scheme",
+    "RE/USDT (Re Protocol): +100% Oversold Mean-Reversion Squeeze"
+   ]
+  },
+  {
+   "sujet": "ETF",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Nvidia faces congressional scrutiny over alleged chip diversion to China",
-    "Bank Sepah International Plc intention to enter administration"
-   ]
-  },
-  {
-   "sujet": "Solana",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "SOLANA: How a Breakout Above $85 Could Reverse Bearish Trend!"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Latam Crypto Exchange Buda Exposes 190K Users in Data Breach"
+    "Halogen lists Malaysia’s first Shariah Bitcoin ETF on Bursa Malaysia",
+    "Fidelity's FLNK Filing Puts LINK in Line for a Third US ETF. What's Next for Chainlink?"
    ]
   },
   {
    "sujet": "Binance",
-   "mentions": 1,
+   "mentions": 2,
    "sentiment": "bearish",
    "titres": [
+    "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
     "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge"
    ]
   },
   {
-   "sujet": "XRP",
+   "sujet": "Solana",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Tokenized equity holders on Solana jump 26.9% to a record 2.2 million",
+    "SOLANA: How a Breakout Above $85 Could Reverse Bearish Trend!"
+   ]
+  },
+  {
+   "sujet": "Coinbase",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "XRP price prediction 2026-2032: Will XRP reach $5?"
+    "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell"
    ]
   }
  ],
