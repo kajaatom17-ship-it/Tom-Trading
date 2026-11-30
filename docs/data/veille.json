@@ -1570,11 +1570,19 @@
  ],
  "alertes": [
   {
+   "sym": "MSTR",
+   "horizon": "15 min",
+   "variation_pct": 1.74,
+   "prix": 73.97366026707348,
+   "t": "2026-11-30T21:02:10Z",
+   "position": "contre nous"
+  },
+  {
    "sym": "ORCL",
    "horizon": "15 min",
    "variation_pct": -1.77,
-   "prix": 100.02940960223513,
-   "t": "2026-11-30T21:01:13Z"
+   "prix": 100.02849029032525,
+   "t": "2026-11-30T21:02:10Z"
   },
   {
    "sym": "NVDA",
@@ -1640,14 +1648,6 @@
    "t": "2026-11-30T17:20:33Z"
   },
   {
-   "sym": "MSTR",
-   "horizon": "15 min",
-   "variation_pct": 2.17,
-   "prix": 75.35506659798367,
-   "t": "2026-11-30T16:08:29Z",
-   "position": "contre nous"
-  },
-  {
    "sym": "COIN",
    "horizon": "15 min",
    "variation_pct": 1.67,
@@ -1701,5 +1701,5 @@
  ],
  "t_actus": "2026-11-30T20:53:25Z",
  "erreurs_sources": [],
- "t": "2026-11-30T21:01:13Z"
+ "t": "2026-11-30T21:02:10Z"
 }
