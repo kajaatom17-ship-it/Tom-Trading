@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T02:50:00Z",
+   "verifie_jusqu_a": "2026-11-30T02:51:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.305e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T02:50:00Z",
+   "verifie_jusqu_a": "2026-11-30T02:51:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55433.9,
+   "dernier_prix": 55381.5,
    "atr": 640.9446,
    "rollover": 0.6298454416961591,
    "rollover_periodes": 36
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T02:50:00Z",
+   "verifie_jusqu_a": "2026-11-30T02:51:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.135382980477665,
+   "dernier_prix": 46.131579429492696,
    "atr": 0.4821303,
    "rollover": 0.18254888645829037,
    "rollover_periodes": 14
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T02:50:00Z",
+   "verifie_jusqu_a": "2026-11-30T02:51:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 99.8561704700569,
+   "dernier_prix": 99.84793800267482,
    "atr": 0.5475606,
    "rollover": 0.13583884065064422,
    "rollover_periodes": 14
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T02:50:00Z",
+   "verifie_jusqu_a": "2026-11-30T02:51:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 75.73495057577618,
+   "dernier_prix": 75.80198963047103,
    "atr": 0.6184861,
    "rollover": 0.01618896996047269,
    "rollover_periodes": 1
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T02:50:52Z",
+ "maj": "2026-11-30T02:51:49Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -274,21 +274,30 @@
   }
  },
  "buzz_t": "2026-11-30T02:37:23Z",
- "sources_t": "2026-11-30T02:31:36Z",
+ "sources_t": "2026-11-30T02:51:48Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
    "mentions": 6,
    "sentiment": "neutral",
    "titres": [
-    "Latvijas Banka cools talk of a national Bitcoin reserve and 2027 tokenized bonds",
-    "BTC 1H Night: Capped at 60,385, 59,515 FVG is the line"
+    "Bitcoin at the Crossroads: Equilibrium Break or Liquidity Sweep?",
+    "Don't Get Overconfident Near 60K: BTC"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 3,
+   "sentiment": "neutral",
+   "titres": [
+    "Trader Who Never Opened a Position Briefly Led Aster’s $1M Competition at Binance Blockchain Week",
+    "BTC 4H: 8 Red Weeks in a Row. Does 60K Hold Into the Monthly?"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 6,
-   "sentiment": "neutral",
+   "mentions": 3,
+   "sentiment": "bullish",
    "titres": [
     "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
     "BoJ governor Ueda watches stock volatility as US AI rules stay murky"
@@ -296,29 +305,18 @@
   },
   {
    "sujet": "Ethereum",
-   "mentions": 2,
+   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.044461223 | 🚶 0.044920438 | 🚀 0.049412481 Gwei",
-    "数据：曾因 ETH 爆仓亏损的交易者开设约 5812 万美元 BTC 多头"
+    "数据：链上最大 ETH 多单，交易员 0x9c6a 以 20 倍杠杆做多 3 万枚 ETH，仓位价值 5003 万美元"
    ]
   },
   {
-   "sujet": "Binance",
-   "mentions": 2,
+   "sujet": "Cardano",
+   "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "BTC 4H: 8 Red Weeks in a Row. Does 60K Hold Into the Monthly?",
-    "Binance coin price prediction 2026-2032: How high will BNB go?"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "数据：Ethena USDe 在以太坊供应量达 32.5 亿美元",
-    "Brazil’s stock exchange wants a stablecoin to settle tokenized trades around the clock"
+    "Cardano Holds Key Support: Is a Rotation to Resistance Next?"
    ]
   },
   {
@@ -338,11 +336,11 @@
    ]
   },
   {
-   "sujet": "ETF",
+   "sujet": "Stablecoins",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF"
+    "数据：Ethena USDe 在以太坊供应量达 32.5 亿美元"
    ]
   }
  ],
