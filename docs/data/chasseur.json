@@ -1,39 +1,39 @@
 {
- "t": "2026-11-30T03:38:26Z",
+ "t": "2026-11-30T03:44:10Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 2,
+ "nb_en_mouvement": 1,
  "tendance": [
+  "AAVE",
+  "AKE",
   "BLK",
   "BTC",
-  "CASHCAT",
-  "DRV",
   "EVAA",
+  "FCX",
   "FIGHT",
-  "HYPE",
   "JNJ",
+  "KAS",
   "KORU",
   "LIT",
   "LLY",
+  "MON",
   "MRK",
   "MU",
   "NDAQ",
   "NEAR",
+  "NFLX",
   "NVDA",
+  "PEARL",
   "PENGU",
   "RBLX",
-  "SECZ",
   "SLS",
-  "SOL",
-  "SUI",
   "TOSHI",
   "TRUMP",
-  "TTMI",
-  "USD1",
+  "USDCHF",
   "VRTX",
+  "VVV",
   "WLFI",
   "XAUUSD",
-  "XMR",
-  "XRP"
+  "ZAMA"
  ],
  "buzz_reseaux": {
   "NVDA": {
@@ -43,8 +43,8 @@
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 33,
-   "x_vs_hier": 2.2
+   "mentions": 34,
+   "x_vs_hier": 2.3
   },
   "LLY": {
    "source": "StockTwits",
@@ -61,27 +61,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SLS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "WLFI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RBLX": {
+  "NFLX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CASHCAT": {
+  "VRTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "XAUUSD": {
+  "TOSHI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -96,12 +91,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "TTMI": {
+  "XAUUSD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TOSHI": {
+  "SLS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "USDCHF": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -111,12 +111,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SECZ": {
+  "RBLX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "VRTX": {
+  "FCX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -124,23 +124,13 @@
  },
  "candidats": [
   {
-   "sym": "EUL",
-   "pair": "EULEUR",
-   "action": false,
-   "variation_24h_pct": 21.18,
-   "volume_24h_eur": 92189.11,
-   "spread_pct": 0.2628,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 5.16,
-   "volume_24h_eur": 259627.66,
-   "spread_pct": 0.1601,
-   "tendance": false,
+   "variation_24h_pct": 4.82,
+   "volume_24h_eur": 259609.83,
+   "spread_pct": 0.1406,
+   "tendance": true,
    "impulsion": null
   }
  ],
