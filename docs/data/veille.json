@@ -1507,18 +1507,25 @@
  ],
  "alertes": [
   {
+   "sym": "2Z",
+   "horizon": "15 min",
+   "variation_pct": 3.27,
+   "prix": 0.01641,
+   "t": "2026-11-30T17:18:39Z"
+  },
+  {
    "sym": "SPACE",
    "horizon": "15 min",
-   "variation_pct": -3.16,
+   "variation_pct": -3.62,
    "prix": 0.005172,
-   "t": "2026-11-30T17:17:42Z"
+   "t": "2026-11-30T17:18:39Z"
   },
   {
    "sym": "TRUMP",
    "horizon": "15 min",
-   "variation_pct": 5.61,
-   "prix": 0.699,
-   "t": "2026-11-30T17:17:42Z"
+   "variation_pct": 5.0,
+   "prix": 0.695,
+   "t": "2026-11-30T17:18:39Z"
   },
   {
    "sym": "ORCL",
@@ -1540,13 +1547,6 @@
    "variation_pct": -3.5,
    "prix": 0.2726,
    "t": "2026-11-30T16:36:23Z"
-  },
-  {
-   "sym": "2Z",
-   "horizon": "15 min",
-   "variation_pct": -2.72,
-   "prix": 0.01572,
-   "t": "2026-11-30T16:31:25Z"
   },
   {
    "sym": "MSTR",
@@ -1640,5 +1640,5 @@
  "erreurs_sources": [
   "Google (Nasdaq stocks): HTTP Error 429: Too Many Requests"
  ],
- "t": "2026-11-30T17:17:42Z"
+ "t": "2026-11-30T17:18:39Z"
 }
