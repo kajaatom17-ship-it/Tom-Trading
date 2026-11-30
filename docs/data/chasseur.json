@@ -1,7 +1,7 @@
 {
- "t": "2026-11-30T02:48:57Z",
+ "t": "2026-11-30T02:54:43Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
   "ABBV",
   "ALM",
@@ -11,6 +11,7 @@
   "EVAA",
   "FIGHT",
   "HYPE",
+  "IONQ",
   "JNJ",
   "LIT",
   "LLY",
@@ -19,31 +20,31 @@
   "NEAR",
   "NVDA",
   "OCUL",
-  "OXLC",
   "PENGU",
-  "QQQM",
+  "RBLX",
+  "RDW",
+  "SECZ",
   "SLS",
   "SOL",
   "SUI",
+  "TOSHI",
   "TRUMP",
   "UCO",
   "USD1",
   "WLFI",
-  "WMT",
   "XMR",
-  "XOM",
   "XRP"
  ],
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 139,
-   "x_vs_hier": 2.0
+   "mentions": 143,
+   "x_vs_hier": 2.1
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 31,
-   "x_vs_hier": 2.1
+   "mentions": 33,
+   "x_vs_hier": 2.2
   },
   "JNJ": {
    "source": "StockTwits",
@@ -55,7 +56,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "WLFI": {
+  "SLS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -70,17 +71,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "BB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SLS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "OCUL": {
+  "WLFI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -90,12 +81,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "XOM": {
+  "OCUL": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "WMT": {
+  "BB": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "IONQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -105,17 +101,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "QQQM": {
+  "SECZ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "OXLC": {
+  "TOSHI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TRUMP": {
+  "RDW": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "RBLX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -127,8 +128,18 @@
    "pair": "ZAMAEUR",
    "action": false,
    "variation_24h_pct": 5.98,
-   "volume_24h_eur": 259145.65,
-   "spread_pct": 0.1192,
+   "volume_24h_eur": 259222.4,
+   "spread_pct": 0.1787,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "TRIA",
+   "pair": "TRIAEUR",
+   "action": false,
+   "variation_24h_pct": 5.17,
+   "volume_24h_eur": 44910.74,
+   "spread_pct": 0.1519,
    "tendance": false,
    "impulsion": null
   }
