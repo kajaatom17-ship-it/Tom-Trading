@@ -1475,11 +1475,18 @@
  ],
  "alertes": [
   {
+   "sym": "SOXL",
+   "horizon": "15 min",
+   "variation_pct": 3.0,
+   "prix": 37.22114006394943,
+   "t": "2026-11-30T23:14:10Z"
+  },
+  {
    "sym": "HOOD",
    "horizon": "15 min",
-   "variation_pct": 1.83,
-   "prix": 66.23605725941309,
-   "t": "2026-11-30T23:13:12Z"
+   "variation_pct": 1.92,
+   "prix": 66.292403248925,
+   "t": "2026-11-30T23:14:10Z"
   },
   {
    "sym": "MSTR",
@@ -1565,5 +1572,5 @@
   "Google (crypto market): HTTP Error 429: Too Many Requests",
   "Google (stock market today): HTTP Error 429: Too Many Requests"
  ],
- "t": "2026-11-30T23:13:12Z"
+ "t": "2026-11-30T23:14:10Z"
 }
