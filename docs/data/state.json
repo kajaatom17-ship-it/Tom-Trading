@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T16:44:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:46:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.355e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T16:45:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:46:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 53990.4,
+   "dernier_prix": 54064.9,
    "atr": 640.9446,
    "rollover": 0.6998282685512879,
    "rollover_periodes": 40
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T16:45:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:46:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.15201987669089,
+   "dernier_prix": 44.1495822444698,
    "atr": 0.4821303,
    "rollover": 0.2216665049850669,
    "rollover_periodes": 17
@@ -92,10 +92,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T16:45:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:46:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 73.93024753841907,
+   "dernier_prix": 73.9445691781074,
    "atr": 0.6184861,
    "rollover": 0.06475587984189075,
    "rollover_periodes": 4
@@ -120,7 +120,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T16:45:03Z",
+ "maj": "2026-11-30T16:47:07Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -143,7 +143,7 @@
   "2026-11-30": 483.14
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-30T16:41:12Z",
+ "chasseur_t": "2026-11-30T16:47:00Z",
  "tendance": [
   "XTEN",
   "EVAA",
@@ -295,75 +295,66 @@
   }
  },
  "buzz_t": "2026-11-30T16:35:19Z",
- "sources_t": "2026-11-30T16:27:13Z",
+ "sources_t": "2026-11-30T16:47:04Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
    "mentions": 9,
-   "sentiment": "bearish",
+   "sentiment": "neutral",
    "titres": [
-    "Quick 4 hour BITCOIN UPDATE = WARNING, DXY moving higher",
-    "BTC NEXT 3 MONTH MOVE"
+    "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+    "Sberbank Crypto Wallet Brings Bitcoin to 110M Clients"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 9,
-   "sentiment": "neutral",
+   "mentions": 6,
+   "sentiment": "bullish",
    "titres": [
-    "Ericsson reports generative AI’s mobile data traffic rises fivefold",
-    "TrendForce reports widening MLCC demand gap as AI orders rise"
+    "Apple partners with array of news agencies to provide content for Siri AI",
+    "PwC and AWS launch Intelligent Cloud Group aimed at regulated industries"
    ]
   },
   {
    "sujet": "Ethereum",
-   "mentions": 3,
+   "mentions": 5,
    "sentiment": "neutral",
    "titres": [
-    "Ethereum passes 215 million non-empty wallets as ETH price lags",
-    "Lido’s share of staked Ether drops to 21.9%, lowest since March 2022"
-   ]
-  },
-  {
-   "sujet": "ETF",
-   "mentions": 2,
-   "sentiment": "bearish",
-   "titres": [
-    "What It Would Take for BTC to Reclaim $65,000 After Its Worst Month Since 2022",
-    "$COIN 4H: Boxed In Under The Trendline"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn",
-    "Anthropic delays next AI model training as CEO calls for industry speed limits"
+    "⛽ ETH Gas: 🐢 0.401841548 | 🚶 0.40402577 | 🚀 0.501841548 Gwei",
+    "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says"
    ]
   },
   {
    "sujet": "Stablecoins",
+   "mentions": 2,
+   "sentiment": "bearish",
+   "titres": [
+    "Sberbank Crypto Wallet Brings Bitcoin to 110M Clients",
+    "EVAA/USDT: -75% Post-Parabolic Mean-Reversion Correction Setup"
+   ]
+  },
+  {
+   "sujet": "DeFi",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "EVAA/USDT: -75% Post-Parabolic Mean-Reversion Correction Setup"
+    "ETH: holders 17% underwater, 4-year line tested"
    ]
   },
   {
    "sujet": "Coinbase",
    "mentions": 1,
-   "sentiment": "bearish",
+   "sentiment": "neutral",
    "titres": [
-    "$COIN 4H: Boxed In Under The Trendline"
+    "Coinbase 執行長 Brian Armstrong：比特幣 2030 年有機會到 40 萬美元或更高"
    ]
   },
   {
-   "sujet": "Memecoins",
+   "sujet": "ETF",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Base B20 tokens cross $10 billion in cumulative DEX volume"
+    "What It Would Take for BTC to Reclaim $65,000 After Its Worst Month Since 2022"
    ]
   }
  ],
