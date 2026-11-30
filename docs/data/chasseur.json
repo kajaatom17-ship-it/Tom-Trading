@@ -1,36 +1,36 @@
 {
- "t": "2026-11-30T03:06:15Z",
+ "t": "2026-11-30T03:12:12Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
   "ABBV",
   "ALM",
-  "BB",
+  "BLK",
   "BTC",
   "DRV",
   "EVAA",
   "FIGHT",
   "HYPE",
-  "IONQ",
   "JNJ",
   "LIT",
   "LLY",
   "MRK",
   "MU",
+  "NDAQ",
   "NEAR",
+  "NTSK",
   "NVDA",
-  "OCUL",
   "PENGU",
   "RBLX",
   "RDW",
-  "SECZ",
   "SLS",
   "SOL",
   "SUI",
-  "TOSHI",
   "TRUMP",
+  "TTMI",
   "UCO",
   "USD1",
+  "USDCHF",
   "WLFI",
   "XMR",
   "XRP"
@@ -38,7 +38,7 @@
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 143,
+   "mentions": 145,
    "x_vs_hier": 2.1
   },
   "MU": {
@@ -46,12 +46,12 @@
    "mentions": 33,
    "x_vs_hier": 2.2
   },
-  "JNJ": {
+  "LLY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LLY": {
+  "JNJ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -76,22 +76,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "NTSK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "ALM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "OCUL": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "BB": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "IONQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -101,12 +91,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SECZ": {
+  "USDCHF": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TOSHI": {
+  "RBLX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TTMI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -116,7 +111,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "RBLX": {
+  "NDAQ": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "BLK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -124,12 +124,22 @@
  },
  "candidats": [
   {
+   "sym": "EUL",
+   "pair": "EULEUR",
+   "action": false,
+   "variation_24h_pct": 16.56,
+   "volume_24h_eur": 86040.48,
+   "spread_pct": 0.4098,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 6.17,
-   "volume_24h_eur": 259339.64,
-   "spread_pct": 0.1388,
+   "variation_24h_pct": 5.49,
+   "volume_24h_eur": 259379.75,
+   "spread_pct": 0.1197,
    "tendance": false,
    "impulsion": null
   }
