@@ -1,7 +1,7 @@
 {
- "t": "2026-11-30T12:30:27Z",
- "nb_analyses": 608,
- "nb_en_mouvement": 3,
+ "t": "2026-11-30T12:36:24Z",
+ "nb_analyses": 607,
+ "nb_en_mouvement": 5,
  "tendance": [
   "AMD",
   "AMZN",
@@ -145,9 +145,9 @@
    "sym": "USELESS",
    "pair": "USELESSEUR",
    "action": false,
-   "variation_24h_pct": 11.04,
-   "volume_24h_eur": 212753.53,
-   "spread_pct": 0.2316,
+   "variation_24h_pct": 10.77,
+   "volume_24h_eur": 211549.49,
+   "spread_pct": 0.2048,
    "tendance": false,
    "impulsion": null
   },
@@ -156,27 +156,41 @@
    "pair": "KNTQEUR",
    "action": false,
    "variation_24h_pct": -9.72,
-   "volume_24h_eur": 239240.87,
-   "spread_pct": 0.0805,
+   "volume_24h_eur": 238991.81,
+   "spread_pct": 0.09,
    "tendance": false,
    "impulsion": null
   },
   {
-   "sym": "TQQQ",
-   "pair": "TQQQxUSD",
-   "action": true,
-   "variation_24h_pct": 2.96,
-   "volume_24h_eur": 74731.5,
-   "spread_pct": 0.1996,
+   "sym": "XMR",
+   "pair": "XMREUR",
+   "action": false,
+   "variation_24h_pct": -4.89,
+   "volume_24h_eur": 162713.88,
+   "spread_pct": 0.3333,
+   "tendance": true,
+   "impulsion": null
+  },
+  {
+   "sym": "SKY",
+   "pair": "SKYEUR",
+   "action": false,
+   "variation_24h_pct": 5.0,
+   "volume_24h_eur": 102820.1,
+   "spread_pct": 0.0664,
    "tendance": false,
-   "impulsion": {
-    "sens": "long",
-    "mouvement_pct": 1.38,
-    "volume_x": 184.5
-   }
+   "impulsion": null
+  },
+  {
+   "sym": "SKHY",
+   "pair": "SKHYxUSD",
+   "action": true,
+   "variation_24h_pct": 3.07,
+   "volume_24h_eur": 206106.83,
+   "spread_pct": 0.0236,
+   "tendance": true,
+   "impulsion": null
   }
  ],
- "ajoutes": [
-  "TQQQ"
- ]
+ "ajoutes": []
 }
