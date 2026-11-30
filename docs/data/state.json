@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T16:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:27:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.354e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T16:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:27:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54334.1,
+   "dernier_prix": 54251.1,
    "atr": 640.9446,
    "rollover": 0.6998282685512879,
    "rollover_periodes": 40
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T16:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:27:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.313404413861626,
+   "dernier_prix": 44.30892065419357,
    "atr": 0.4821303,
    "rollover": 0.2216665049850669,
    "rollover_periodes": 17
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T16:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:27:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 100.22722463961438,
+   "dernier_prix": 100.21708335632945,
    "atr": 0.5475606,
    "rollover": 0.16494716364721088,
    "rollover_periodes": 17
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T16:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T16:27:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 75.09452361020395,
+   "dernier_prix": 75.08692532700479,
    "atr": 0.6184861,
    "rollover": 0.06475587984189075,
    "rollover_periodes": 4
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T16:26:16Z",
+ "maj": "2026-11-30T16:27:22Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -314,66 +314,75 @@
   }
  },
  "buzz_t": "2026-11-30T16:17:21Z",
- "sources_t": "2026-11-30T16:07:12Z",
+ "sources_t": "2026-11-30T16:27:13Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 7,
-   "sentiment": "neutral",
+   "mentions": 9,
+   "sentiment": "bearish",
    "titres": [
-    "598.5 Bitcoin Tied to Liquid Exploit Moves for First Time Since September",
-    "Strategy Adds 1,195 Bitcoin and Repurchases $227 Million of STRC"
+    "Quick 4 hour BITCOIN UPDATE = WARNING, DXY moving higher",
+    "BTC NEXT 3 MONTH MOVE"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 5,
+   "mentions": 9,
    "sentiment": "neutral",
    "titres": [
-    "摩根大通“2027 全球股市展望”：市场低估了 AI 需求，但实现标普 8200 点目标需同时满足三个条件",
-    "Amazon betters its Quick productivity software to rival Google, Microsoft"
+    "Ericsson reports generative AI’s mobile data traffic rises fivefold",
+    "TrendForce reports widening MLCC demand gap as AI orders rise"
    ]
   },
   {
    "sujet": "Ethereum",
-   "mentions": 2,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Bitmine’s Holdings Fall for an Eighth Straight Week, to $10.9 Billion, as Ether Slides",
-    "Ethereum / U.S. Dollar (ETHUSD) 12H Technical Outlook"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance RWA Earn: $300,000 in Bonuses for a Vault With Up to 5× Leverage",
-    "Crypto powers daily payments across Latin America, frequently without users knowing"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "598.5 Bitcoin Tied to Liquid Exploit Moves for First Time Since September"
+    "Ethereum passes 215 million non-empty wallets as ETH price lags",
+    "Lido’s share of staked Ether drops to 21.9%, lowest since March 2022"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 1,
-   "sentiment": "neutral",
+   "mentions": 2,
+   "sentiment": "bearish",
    "titres": [
-    "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in"
+    "What It Would Take for BTC to Reclaim $65,000 After Its Worst Month Since 2022",
+    "$COIN 4H: Boxed In Under The Trendline"
    ]
   },
   {
-   "sujet": "Binance",
+   "sujet": "SEC/Regulation",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Hacking group WhiteArmor demands $15 million in Bitcoin from Foxconn",
+    "Anthropic delays next AI model training as CEO calls for industry speed limits"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Binance RWA Earn: $300,000 in Bonuses for a Vault With Up to 5× Leverage"
+    "EVAA/USDT: -75% Post-Parabolic Mean-Reversion Correction Setup"
+   ]
+  },
+  {
+   "sujet": "Coinbase",
+   "mentions": 1,
+   "sentiment": "bearish",
+   "titres": [
+    "$COIN 4H: Boxed In Under The Trendline"
+   ]
+  },
+  {
+   "sujet": "Memecoins",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Base B20 tokens cross $10 billion in cumulative DEX volume"
    ]
   }
  ],
