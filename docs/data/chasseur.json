@@ -1,7 +1,7 @@
 {
- "t": "2026-11-30T01:50:56Z",
- "nb_analyses": 603,
- "nb_en_mouvement": 1,
+ "t": "2026-11-30T01:56:42Z",
+ "nb_analyses": 604,
+ "nb_en_mouvement": 3,
  "tendance": [
   "ABBV",
   "ABVX",
@@ -117,13 +117,33 @@
  },
  "candidats": [
   {
+   "sym": "EUL",
+   "pair": "EULEUR",
+   "action": false,
+   "variation_24h_pct": 24.84,
+   "volume_24h_eur": 71610.46,
+   "spread_pct": 0.3827,
+   "tendance": true,
+   "impulsion": null
+  },
+  {
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 6.4,
-   "volume_24h_eur": 291484.53,
-   "spread_pct": 0.1187,
+   "variation_24h_pct": 5.58,
+   "volume_24h_eur": 298292.36,
+   "spread_pct": 0.1595,
    "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "KNTQ",
+   "pair": "KNTQEUR",
+   "action": false,
+   "variation_24h_pct": -4.61,
+   "volume_24h_eur": 222953.72,
+   "spread_pct": 0.112,
+   "tendance": true,
    "impulsion": null
   }
  ],
