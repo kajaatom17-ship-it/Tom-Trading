@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T22:28:00Z",
+   "verifie_jusqu_a": "2026-11-30T22:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.363e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T22:28:00Z",
+   "verifie_jusqu_a": "2026-11-30T22:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54075.2,
+   "dernier_prix": 54070.2,
    "atr": 640.9446,
    "rollover": 0.7173239752650701,
    "rollover_periodes": 41
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T22:28:00Z",
+   "verifie_jusqu_a": "2026-11-30T22:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.84894148779771,
+   "dernier_prix": 44.84688111579702,
    "atr": 0.4821303,
    "rollover": 0.24774491733625126,
    "rollover_periodes": 19
@@ -92,10 +92,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T22:28:00Z",
+   "verifie_jusqu_a": "2026-11-30T22:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 75.18009408997354,
+   "dernier_prix": 75.17664029695783,
    "atr": 0.6184861,
    "rollover": 0.09713381976283612,
    "rollover_periodes": 6
@@ -116,10 +116,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-11-30T22:28:00Z",
+   "verifie_jusqu_a": "2026-11-30T22:30:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 446.4403851808292,
+   "dernier_prix": 446.4198755937778,
    "atr": 1.370347,
    "rollover": 0.009617277413327338,
    "rollover_periodes": 1
@@ -145,7 +145,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T22:28:14Z",
+ "maj": "2026-11-30T22:30:18Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -168,25 +168,25 @@
   "2026-11-30": 483.14
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-30T22:24:21Z",
+ "chasseur_t": "2026-11-30T22:30:12Z",
  "tendance": [
-  "EVAA",
+  "WLFI",
   "PUMPCHAN",
+  "EVAA",
   "XTEN",
   "PENGU",
-  "LIT",
-  "PEARL",
-  "USDC",
-  "WLFI",
+  "SKY",
+  "LINK",
   "BTC",
-  "HYPE",
-  "SUI",
-  "DRV",
   "ETH",
-  "CASHCAT",
+  "LIT",
+  "XMR",
+  "DRV",
+  "SOL",
+  "VVV",
   "TAO"
  ],
- "tendance_t": "2026-11-30T21:28:28Z",
+ "tendance_t": "2026-11-30T22:30:12Z",
  "buzz": {
   "NVDA": {
    "source": "Reddit",
@@ -340,24 +340,50 @@
   }
  },
  "buzz_t": "2026-11-30T22:18:30Z",
- "sources_t": "2026-11-30T22:09:47Z",
+ "sources_t": "2026-11-30T22:30:16Z",
  "actus_tendance": [
   {
-   "sujet": "AI",
-   "mentions": 9,
-   "sentiment": "bullish",
+   "sujet": "Bitcoin",
+   "mentions": 5,
+   "sentiment": "bearish",
    "titres": [
-    "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-    "MRVL Earnings Watch: Can AI Momentum Break the 148–150 Resistanc"
+    "Bitcoin faces worst month since 2022 as sell-off deepens",
+    "BTC.D 1D – Triangle Support Test"
    ]
   },
   {
-   "sujet": "Bitcoin",
-   "mentions": 6,
+   "sujet": "AI",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "Anthropic gets Outperform rating and $120 price target in first Wall Street coverage",
+    "Amazon’s Anthropic bet is turning into a cloud contract and a paper fortune"
+   ]
+  },
+  {
+   "sujet": "XRP",
+   "mentions": 2,
    "sentiment": "bearish",
    "titres": [
-    "BTC.D 1D – Triangle Support Test",
-    "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide"
+    "XRP (XRPUSDT) | $0.86 — A Critical Weekly Support",
+    "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment"
+   ]
+  },
+  {
+   "sujet": "Security",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+    "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment"
+   ]
+  },
+  {
+   "sujet": "NFTs",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment"
    ]
   },
   {
@@ -366,30 +392,6 @@
    "sentiment": "neutral",
    "titres": [
     "Solana’s rent reduction could go live on mainnet soon"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Anthropic pushes for AI regulation, and Cleo Capital’s Sarah Kunst calls it lobbying"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "O/USDT (`OUSDT` — o1.exchange): +150% Post-Pullback Breakout"
-   ]
-  },
-  {
-   "sujet": "DeFi",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "World Liberty Financial repays nearly $14M on Dolomite, withdrawals follow"
    ]
   }
  ],
