@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T07:14:00Z",
+   "verifie_jusqu_a": "2026-11-30T07:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.315e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T07:14:00Z",
+   "verifie_jusqu_a": "2026-11-30T07:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54946.5,
+   "dernier_prix": 54930.2,
    "atr": 640.9446,
    "rollover": 0.6648368551237235,
    "rollover_periodes": 38
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T07:14:00Z",
+   "verifie_jusqu_a": "2026-11-30T07:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.049256028732685,
+   "dernier_prix": 46.04545912618069,
    "atr": 0.4821303,
    "rollover": 0.19558809263388255,
    "rollover_periodes": 15
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T07:14:00Z",
+   "verifie_jusqu_a": "2026-11-30T07:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 100.63768965769992,
+   "dernier_prix": 100.62939177118358,
    "atr": 0.5475606,
    "rollover": 0.1455416149828331,
    "rollover_periodes": 15
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T07:14:00Z",
+   "verifie_jusqu_a": "2026-11-30T07:15:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 75.40496958147035,
+   "dernier_prix": 75.38959075792695,
    "atr": 0.6184861,
    "rollover": 0.03237793992094538,
    "rollover_periodes": 2
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T07:14:41Z",
+ "maj": "2026-11-30T07:15:39Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -279,33 +279,42 @@
   }
  },
  "buzz_t": "2026-11-30T07:12:47Z",
- "sources_t": "2026-11-30T06:55:28Z",
+ "sources_t": "2026-11-30T07:15:38Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 19,
-   "sentiment": "bearish",
+   "mentions": 11,
+   "sentiment": "neutral",
    "titres": [
-    "The Nine straight candle rule",
-    "EVAA Up 600% in a Month — Leverage Pump or a New TON Leader?"
+    "BTCUSDT | 4H Triangle Squeeze – Rejection at 61K or Breakout Abo",
+    "BITCOIN BTCUSD 1H MARKET ANALYSIS"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 11,
-   "sentiment": "bearish",
+   "mentions": 5,
+   "sentiment": "neutral",
    "titres": [
     "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "Viking Global makes TSMC its top holding, exits Microsoft, and halves Meta"
+    "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks"
    ]
   },
   {
-   "sujet": "SEC/Regulation",
-   "mentions": 3,
-   "sentiment": "bullish",
+   "sujet": "Ethereum",
+   "mentions": 2,
+   "sentiment": "neutral",
    "titres": [
-    "Here’s what happened in crypto today",
-    "Coinbase CEO sees regulatory progress, adoption boosting crypto industry"
+    "#ETH Trade Plan: Rejection Awaited In Resistance. 30.11.26",
+    "ETH Needs a 78% Gain Just to Erase 2026 Losses as Bitcoin Looks Set to Recover First"
+   ]
+  },
+  {
+   "sujet": "DeFi",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "The Hidden Difference Between TVL and Real Liquidity",
+    "Here’s what happened in crypto today"
    ]
   },
   {
@@ -314,7 +323,7 @@
    "sentiment": "neutral",
    "titres": [
     "Ripple Prepares Its Final XRP Unlock of 2026: How Will the Price React in December?",
-    "Ripple’s native lending system set to go live on the XRP Ledger December 11"
+    "XRP Lending Wins Validator Vote, Bringing Interest Payments to Ripple Ledger by Dec. 11"
    ]
   },
   {
@@ -334,19 +343,11 @@
    ]
   },
   {
-   "sujet": "DeFi",
+   "sujet": "SEC/Regulation",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
     "Here’s what happened in crypto today"
-   ]
-  },
-  {
-   "sujet": "ETF",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Bitcoin ETFs bleed $1.64 billion in a week as November outflows set a record"
    ]
   }
  ],
