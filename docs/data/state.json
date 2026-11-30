@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T08:35:00Z",
+   "verifie_jusqu_a": "2026-11-30T08:36:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.32e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T08:35:00Z",
+   "verifie_jusqu_a": "2026-11-30T08:36:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54459.9,
+   "dernier_prix": 54440.3,
    "atr": 640.9446,
    "rollover": 0.6648368551237235,
    "rollover_periodes": 38
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T08:35:00Z",
+   "verifie_jusqu_a": "2026-11-30T08:36:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.57901002793169,
+   "dernier_prix": 45.57525365371232,
    "atr": 0.4821303,
    "rollover": 0.19558809263388255,
    "rollover_periodes": 15
@@ -92,10 +92,10 @@
    "risque_eur": 2.3006288259869843,
    "rr_net": 2.72,
    "ouvert_le": "2026-11-27T18:19:56Z",
-   "verifie_jusqu_a": "2026-11-30T08:35:00Z",
+   "verifie_jusqu_a": "2026-11-30T08:36:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-181956-ORCL",
-   "dernier_prix": 100.59068638673932,
+   "dernier_prix": 100.58239624922166,
    "atr": 0.5475606,
    "rollover": 0.1455416149828331,
    "rollover_periodes": 15
@@ -116,10 +116,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T08:35:00Z",
+   "verifie_jusqu_a": "2026-11-30T08:36:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 74.35322130134163,
+   "dernier_prix": 74.27383612321894,
    "atr": 0.6184861,
    "rollover": 0.03237793992094538,
    "rollover_periodes": 2
@@ -144,7 +144,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T08:35:57Z",
+ "maj": "2026-11-30T08:36:59Z",
  "seq": 32,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -279,15 +279,42 @@
   }
  },
  "buzz_t": "2026-11-30T08:22:29Z",
- "sources_t": "2026-11-30T08:16:41Z",
+ "sources_t": "2026-11-30T08:36:56Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 7,
+   "mentions": 11,
    "sentiment": "bearish",
    "titres": [
-    "BTC: gamma flip estimate moves down to $63.3k, spot below it",
-    "BTCUSD | BEARISH PRESSURE CONTINUES - SELLER CONTROL"
+    "BTC | Still a Sales Priority",
+    "BTC: gamma flip estimate moves down to $63.3k, spot below it"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "Ethereum: Is a New ATH Coming?",
+    "ETHUSDT.P · 15m · Both edges of the range, until one breaks"
+   ]
+  },
+  {
+   "sujet": "AI",
+   "mentions": 3,
+   "sentiment": "bearish",
+   "titres": [
+    "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+    "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations"
+   ]
+  },
+  {
+   "sujet": "Solana",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "$SOL 4H: Still Pinned Under The Trendline",
+    "A Solana update can cut off one supply feed while servers still look healthy"
    ]
   },
   {
@@ -300,12 +327,11 @@
    ]
   },
   {
-   "sujet": "Ethereum",
-   "mentions": 2,
-   "sentiment": "bearish",
+   "sujet": "Stablecoins",
+   "mentions": 1,
+   "sentiment": "neutral",
    "titres": [
-    "ETHUSDT.P · 15m · Both edges of the range, until one breaks",
-    "#ETH Trade Plan: Rejection Awaited In Resistance. 30.11.26"
+    "SWARMS/USDT: +100% Post-ATL Mean-Reversion Squeeze Setup"
    ]
   },
   {
@@ -322,22 +348,6 @@
    "sentiment": "neutral",
    "titres": [
     "An increase is possible of ADA"
-   ]
-  },
-  {
-   "sujet": "AI",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets"
-   ]
-  },
-  {
-   "sujet": "Solana",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "A Solana update can cut off one supply feed while servers still look healthy"
    ]
   }
  ],
