@@ -1,38 +1,38 @@
 {
- "t": "2026-11-30T05:22:44Z",
+ "t": "2026-11-30T05:28:31Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 2,
  "tendance": [
   "BB",
   "BTC",
   "DOT",
-  "DRTS",
   "EVAA",
   "FIGHT",
-  "IBRX",
+  "KORU",
   "LIT",
-  "LKNCY",
+  "LRCX",
   "LULU",
   "MON",
   "MU",
   "NEAR",
-  "NIGHT",
+  "NFLX",
   "NVDA",
-  "ONON",
-  "PATH",
   "PEARL",
   "PENGU",
-  "RARE",
+  "RGTI",
   "SKYD",
   "SNDK",
-  "SNDX",
   "TAO",
+  "TMUS",
   "TRUMP",
   "TSLA",
   "TSM",
+  "UCO",
   "USD1",
+  "UVXY",
   "WLFI",
   "XCN",
+  "XLE",
   "XMR",
   "ZEC"
  ],
@@ -62,27 +62,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "DRTS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SNDK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "XCN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "IBRX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SNDX": {
+  "UCO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -92,17 +77,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LULU": {
+  "XLE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "PATH": {
+  "RGTI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ONON": {
+  "KORU": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "NFLX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SNDK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -112,17 +107,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NIGHT": {
+  "LULU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LKNCY": {
+  "TMUS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RARE": {
+  "LRCX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "UVXY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -134,8 +134,18 @@
    "pair": "ZAMAEUR",
    "action": false,
    "variation_24h_pct": 5.49,
-   "volume_24h_eur": 257989.7,
-   "spread_pct": 0.1596,
+   "volume_24h_eur": 256108.51,
+   "spread_pct": 0.1397,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "TQQQ",
+   "pair": "TQQQxUSD",
+   "action": true,
+   "variation_24h_pct": 3.43,
+   "volume_24h_eur": 64458.39,
+   "spread_pct": 0.4169,
    "tendance": false,
    "impulsion": null
   }
