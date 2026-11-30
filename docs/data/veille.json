@@ -1462,6 +1462,14 @@
  ],
  "alertes": [
   {
+   "sym": "MSTR",
+   "horizon": "15 min",
+   "variation_pct": 1.74,
+   "prix": 74.82780500813847,
+   "t": "2026-11-30T16:03:13Z",
+   "position": "contre nous"
+  },
+  {
    "sym": "COIN",
    "horizon": "15 min",
    "variation_pct": 1.67,
@@ -1489,14 +1497,6 @@
    "prix": 43.67615282055997,
    "t": "2026-11-30T16:01:18Z",
    "position": "en notre faveur"
-  },
-  {
-   "sym": "MSTR",
-   "horizon": "15 min",
-   "variation_pct": 1.66,
-   "prix": 74.65403889476346,
-   "t": "2026-11-30T16:01:18Z",
-   "position": "contre nous"
   },
   {
    "sym": "SPACE",
@@ -1581,5 +1581,5 @@
  "erreurs_sources": [
   "Google (crypto market): HTTP Error 429: Too Many Requests"
  ],
- "t": "2026-11-30T16:02:15Z"
+ "t": "2026-11-30T16:03:13Z"
 }
