@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T20:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T20:28:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.322e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T20:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T20:28:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 53270.0,
+   "dernier_prix": 53200.1,
    "atr": 640.9446,
    "rollover": 0.7173239752650701,
    "rollover_periodes": 41
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T20:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T20:28:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.1919423878897,
+   "dernier_prix": 44.194784078486855,
    "atr": 0.4821303,
    "rollover": 0.23470571116065908,
    "rollover_periodes": 18
@@ -92,10 +92,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T20:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T20:28:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 72.26314919258539,
+   "dernier_prix": 72.03814108158261,
    "atr": 0.6184861,
    "rollover": 0.08094484980236344,
    "rollover_periodes": 5
@@ -116,10 +116,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-11-30T20:26:00Z",
+   "verifie_jusqu_a": "2026-11-30T20:28:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 448.68002865908545,
+   "dernier_prix": 448.70888029469313,
    "atr": 1.370347
   }
  ],
@@ -143,7 +143,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T20:26:22Z",
+ "maj": "2026-11-30T20:28:27Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -166,75 +166,70 @@
   "2026-11-30": 483.14
  },
  "ordres_attente": [],
- "chasseur_t": "2026-11-30T20:22:23Z",
+ "chasseur_t": "2026-11-30T20:28:19Z",
  "tendance": [
-  "WLFI",
   "EVAA",
-  "XTEN",
-  "PUMPCHAN",
-  "ETH",
-  "PENGU",
+  "WLFI",
   "LIT",
-  "PEARL",
+  "PUMPCHAN",
+  "XTEN",
   "BTC",
-  "SOL",
+  "PENGU",
+  "USDC",
+  "MON",
+  "TAO",
   "DRV",
-  "HYPE",
-  "TRUMP",
-  "XRP",
-  "FIGHT"
+  "XMR",
+  "USD1",
+  "AAVE",
+  "EUL"
  ],
- "tendance_t": "2026-11-30T19:28:03Z",
+ "tendance_t": "2026-11-30T20:28:19Z",
  "buzz": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 473,
+   "mentions": 484,
    "x_vs_hier": 9.7
   },
   "SPY": {
    "source": "Reddit",
-   "mentions": 191,
-   "x_vs_hier": 2.7
+   "mentions": 197,
+   "x_vs_hier": 2.8
   },
   "TSLA": {
-   "source": "Reddit + StockTwits",
+   "source": "Reddit",
    "mentions": 110,
    "x_vs_hier": 22.0
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 102,
-   "x_vs_hier": 4.9
+   "mentions": 103,
+   "x_vs_hier": 5.2
   },
   "QQQ": {
    "source": "Reddit",
-   "mentions": 87,
-   "x_vs_hier": 3.8
+   "mentions": 92,
+   "x_vs_hier": 4.0
   },
   "GOOGL": {
-   "source": "Reddit + StockTwits",
-   "mentions": 68,
-   "x_vs_hier": 17.0
+   "source": "Reddit",
+   "mentions": 71,
+   "x_vs_hier": 17.8
   },
   "GOOG": {
-   "source": "Reddit + StockTwits",
-   "mentions": 65,
-   "x_vs_hier": 10.8
+   "source": "Reddit",
+   "mentions": 67,
+   "x_vs_hier": 11.2
   },
   "SPCX": {
    "source": "Reddit",
-   "mentions": 63,
-   "x_vs_hier": 5.7
+   "mentions": 62,
+   "x_vs_hier": 5.2
   },
   "SNDK": {
    "source": "Reddit",
    "mentions": 55,
    "x_vs_hier": 4.2
-  },
-  "DTE": {
-   "source": "Reddit",
-   "mentions": 48,
-   "x_vs_hier": 2.4
   },
   "AAPL": {
    "source": "Reddit",
@@ -246,22 +241,32 @@
    "mentions": 47,
    "x_vs_hier": 2.6
   },
+  "DTE": {
+   "source": "Reddit",
+   "mentions": 47,
+   "x_vs_hier": 2.4
+  },
   "NBIS": {
    "source": "Reddit",
-   "mentions": 45,
-   "x_vs_hier": 2.6
+   "mentions": 46,
+   "x_vs_hier": 2.7
   },
   "MSTR": {
    "source": "Reddit + StockTwits",
-   "mentions": 30,
-   "x_vs_hier": 3.3
+   "mentions": 31,
+   "x_vs_hier": 3.4
   },
-  "NLST": {
+  "SOXL": {
+   "source": "Reddit",
+   "mentions": 30,
+   "x_vs_hier": 3.0
+  },
+  "BTC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "BTC": {
+  "NLST": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -276,11 +281,6 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "WDC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "CRMD": {
    "source": "StockTwits",
    "mentions": null,
@@ -291,17 +291,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "RBRK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "IBIT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "PHAT": {
+  "WDC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "RBRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -310,69 +310,74 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
+  },
+  "UEC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "RTX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TTMI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "CELH": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
   }
  },
- "buzz_t": "2026-11-30T20:10:28Z",
- "sources_t": "2026-11-30T20:08:10Z",
+ "buzz_t": "2026-11-30T20:28:20Z",
+ "sources_t": "2026-11-30T20:28:26Z",
  "actus_tendance": [
   {
    "sujet": "AI",
-   "mentions": 7,
-   "sentiment": "neutral",
+   "mentions": 14,
+   "sentiment": "bullish",
    "titres": [
-    "AMD: AI Chip Uncertainty, Volatility and What I'm Watching Next",
-    "Anthropic CEO proposes AI self-improvement ‘speed limit’ for safety measures"
+    "Raeto launches on Arc, giving AI agents accounts with onchain records",
+    "Over 1,000 AI experts accuse Anthropic of diluting safety commitments"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 6,
+   "mentions": 12,
    "sentiment": "neutral",
    "titres": [
-    "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-    "BTC 4H: still below the 200D EMA, no long breakouts yet"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "RIVER/USDT: +100% Oversold Mean-Reversion Squeeze Setup",
-    "Russia’s 22% USDT tax threatens to undermine its new regulated crypto market"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Bitmine Buys 7,640 Ethereum, Portfolio Down $3.6 Billion in 4 Weeks",
-    "ETHUSD Approaching Critical Trend Support | Bullish Recovery"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 1,
-   "sentiment": "bearish",
-   "titres": [
-    "Ansem pauses Discord server after blaming hack for token sales"
+    "BTC 4H: Squeeze Breaks Down Into the Monthly Close",
+    "Silvia Inc sells 375 Bitcoin, has now repurchased 25% of its shares"
    ]
   },
   {
    "sujet": "XRP",
-   "mentions": 1,
+   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "Ripple’s RLUSD climbs the stablecoin ranks with $2.807 billion in supply"
+    "Altseason Watch #6: XRP — Follow-Up Analysis at Critical Support",
+    "XRP futures volume slides to $61 billion in November as traders pull back"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "GRVT/USDT: +170% Post-Unlock Capitulation Squeeze Setup",
+    "RIVER/USDT: +100% Oversold Mean-Reversion Squeeze Setup"
    ]
   },
   {
    "sujet": "SEC/Regulation",
-   "mentions": 1,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Ripple’s RLUSD climbs the stablecoin ranks with $2.807 billion in supply"
+    "Amazon Prime Video debuts docuseries on Sam Bankman-Fried and FTX",
+    "OpenAI countersues Apple over alleged trade secret theft"
    ]
   },
   {
@@ -380,7 +385,15 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Galaxy’s $103 Million SKY Deal Takes Aim at DeFi’s Withdrawal Crisis"
+    "Crypto borrowers rush to cut debt as Trump-backed lending pool runs dry"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "ETHUSD Approaching Critical Trend Support | Bullish Recovery"
    ]
   }
  ],
