@@ -2,7 +2,7 @@
  "mode": "PAPER_ONLY",
  "devise": "EUR",
  "capital_initial": 500,
- "cash": 214.50815025965244,
+ "cash": 166.38329408336244,
  "positions": [
   {
    "id": "P0027",
@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T17:07:00Z",
+   "verifie_jusqu_a": "2026-11-30T17:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.365e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-11-30T17:07:00Z",
+   "verifie_jusqu_a": "2026-11-30T17:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54218.0,
+   "dernier_prix": 54165.0,
    "atr": 640.9446,
    "rollover": 0.6998282685512879,
    "rollover_periodes": 40
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-11-30T17:07:00Z",
+   "verifie_jusqu_a": "2026-11-30T17:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 44.11697026039413,
+   "dernier_prix": 44.11209792462381,
    "atr": 0.4821303,
    "rollover": 0.2216665049850669,
    "rollover_periodes": 17
@@ -92,16 +92,38 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-11-30T17:07:00Z",
+   "verifie_jusqu_a": "2026-11-30T17:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 74.31679905746343,
+   "dernier_prix": 74.30859141318854,
    "atr": 0.6184861,
    "rollover": 0.06475587984189075,
    "rollover_periodes": 4
+  },
+  {
+   "id": "P0033",
+   "sym": "MSFT",
+   "pair": "MSFTxUSD",
+   "side": "short",
+   "strategie": "SWG-1",
+   "qty": 0.10671123947641149,
+   "entry": 450.6216,
+   "notionnel": 48.08638706663669,
+   "frais_entree": 0.03846910965330935,
+   "stop": 460.8655,
+   "stop_initial": 460.8655,
+   "tp": 421.8671,
+   "risque_eur": 1.1709544029222718,
+   "rr_net": 2.06,
+   "ouvert_le": "2026-11-30T17:09:43Z",
+   "verifie_jusqu_a": "2026-11-30T17:09:43Z",
+   "duree_max_h": 192.0,
+   "decision_id": "S-20261130-170943-MSFT",
+   "dernier_prix": 450.62157746997383,
+   "atr": 1.370347
   }
  ],
- "frais_cumules": 20.614708386548507,
+ "frais_cumules": 20.653177496201817,
  "pnl_realise": -21.044070803751538,
  "pic_equity": 516.8047301078759,
  "entrees_par_jour": {
@@ -116,12 +138,13 @@
   "2026-11-24": 1,
   "2026-11-27": 2,
   "2026-11-28": 1,
-  "2026-11-29": 1
+  "2026-11-29": 1,
+  "2026-11-30": 1
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-11-30T17:07:46Z",
- "seq": 32,
+ "maj": "2026-11-30T17:08:42Z",
+ "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
   "2026-11-14": 500.18,
@@ -384,7 +407,8 @@
   "2026-11-24": 2,
   "2026-11-27": 2,
   "2026-11-28": 1,
-  "2026-11-29": 1
+  "2026-11-29": 1,
+  "2026-11-30": 1
  },
  "swing_vus": {
   "BTC": 1795471200,
@@ -400,6 +424,7 @@
   "PEPE": 1795284000,
   "CRCL": 1795798800,
   "ORCL": 1795798800,
-  "MSTR": 1795986000
+  "MSTR": 1795986000,
+  "MSFT": 1796054400
  }
 }

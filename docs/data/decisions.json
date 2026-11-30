@@ -14679,5 +14679,37 @@
   },
   "cree_le": "2026-11-29T22:03:08Z",
   "traite_le": "2026-11-29T22:03:08Z"
+ },
+ {
+  "id": "S-20261130-170943-MSFT",
+  "action": "open",
+  "sym": "MSFT",
+  "side": "short",
+  "strategie": "SWG-1",
+  "entry_ref": 451.1159,
+  "atr": 1.370347,
+  "stop": 460.8655,
+  "tp": 421.8671,
+  "duree_max_h": 192,
+  "risque_pct_override": 1.0,
+  "agents": {
+   "trader_de_garde": {
+    "avis": "favorable",
+    "resume": "Tendance de fond 20 jours baissière (actif et marché), tendance 4 h baissière, rebond sur l'EMA20 1 h puis rechute."
+   },
+   "risk_manager": {
+    "verdict": "valide",
+    "motif": "Règles automatiques SWG-1 testées sur l'historique (lab/RESULTATS.md)."
+   }
+  },
+  "synthese": "Entrée automatique SWG-1 sur MSFT (vente à découvert) : Tendance de fond 20 jours baissière (actif et marché), tendance 4 h baissière, rebond sur l'EMA20 1 h puis rechute. RR net 2.18. Position prévue pour durer plusieurs jours.",
+  "resultat": {
+   "statut": "execute",
+   "position_id": "P0033",
+   "prix": 450.6216,
+   "risque_eur": 1.17
+  },
+  "cree_le": "2026-11-30T17:09:43Z",
+  "traite_le": "2026-11-30T17:09:43Z"
  }
 ]
