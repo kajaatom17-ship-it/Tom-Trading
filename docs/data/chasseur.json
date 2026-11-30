@@ -1,17 +1,18 @@
 {
- "t": "2026-11-30T05:40:16Z",
+ "t": "2026-11-30T05:46:03Z",
  "nb_analyses": 605,
  "nb_en_mouvement": 1,
  "tendance": [
+  "AMZN",
   "BB",
   "BTC",
   "DOT",
   "EVAA",
   "FIGHT",
-  "KORU",
+  "GOOG",
   "LIT",
-  "LRCX",
-  "LULU",
+  "LMT",
+  "LTC",
   "MON",
   "MU",
   "NEAR",
@@ -20,32 +21,31 @@
   "PEARL",
   "PENGU",
   "RGTI",
+  "SKHY",
   "SKYD",
-  "SNDK",
   "TAO",
-  "TMUS",
   "TRUMP",
   "TSLA",
-  "TSM",
   "UCO",
   "USD1",
-  "UVXY",
   "WLFI",
+  "XBI",
   "XCN",
   "XLE",
+  "XLV",
   "XMR",
   "ZEC"
  ],
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 157,
-   "x_vs_hier": 2.5
+   "mentions": 159,
+   "x_vs_hier": 2.6
   },
   "TSLA": {
    "source": "Reddit",
-   "mentions": 36,
-   "x_vs_hier": 7.2
+   "mentions": 37,
+   "x_vs_hier": 7.4
   },
   "MU": {
    "source": "Reddit",
@@ -57,7 +57,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "WLFI": {
+  "SKHY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LTC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "AMZN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -67,27 +77,32 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "UCO": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "SKYD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "XLE": {
+  "XLV": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RGTI": {
+  "UCO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "KORU": {
+  "GOOG": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "WLFI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LMT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -97,32 +112,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "SNDK": {
+  "XLE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "TSM": {
+  "XBI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LULU": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TMUS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LRCX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "UVXY": {
+  "RGTI": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -133,9 +133,9 @@
    "sym": "ZAMA",
    "pair": "ZAMAEUR",
    "action": false,
-   "variation_24h_pct": 5.49,
-   "volume_24h_eur": 255662.14,
-   "spread_pct": 0.1397,
+   "variation_24h_pct": 5.41,
+   "volume_24h_eur": 255769.79,
+   "spread_pct": 0.1797,
    "tendance": false,
    "impulsion": null
   }
