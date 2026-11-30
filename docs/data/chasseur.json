@@ -1,35 +1,34 @@
 {
- "t": "2026-11-30T00:46:58Z",
+ "t": "2026-11-30T00:52:48Z",
  "nb_analyses": 450,
- "nb_en_mouvement": 0,
+ "nb_en_mouvement": 1,
  "tendance": [
   "ABBV",
   "AERO",
   "CHTR",
-  "ET",
   "ETHFI",
   "EVAA",
   "FIGHT",
   "IBB",
   "JNJ",
   "KNTQ",
+  "LABU",
   "LIT",
+  "LLY",
   "MCD",
-  "MELANIA",
   "MON",
   "MRK",
-  "OKTA",
-  "ONON",
+  "OSCR",
   "PEARL",
   "PENGU",
   "PONS",
-  "PURR",
   "RTY_F",
+  "SE",
   "SOL",
   "TRUMP",
   "USDCHF",
+  "WEN",
   "WLFI",
-  "XAGUSD",
   "ZEC",
   "ZRO"
  ],
@@ -39,27 +38,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MCD": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "OKTA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "RTY_F": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "JNJ": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "USDCHF": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -69,7 +48,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "PURR": {
+  "MCD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -79,22 +58,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "LLY": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LABU": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "IBB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MELANIA": {
+  "USDCHF": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ET": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "ONON": {
+  "RTY_F": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -104,12 +88,38 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "XAGUSD": {
+  "SE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TRUMP": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "WEN": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "OSCR": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "candidats": [],
+ "candidats": [
+  {
+   "sym": "BASED",
+   "pair": "BASEDEUR",
+   "action": false,
+   "variation_24h_pct": 7.91,
+   "volume_24h_eur": 51656.7,
+   "spread_pct": 0.1685,
+   "tendance": false,
+   "impulsion": null
+  }
+ ],
  "ajoutes": []
 }
