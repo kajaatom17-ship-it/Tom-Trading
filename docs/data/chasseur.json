@@ -1,34 +1,34 @@
 {
- "t": "2026-11-30T01:21:54Z",
+ "t": "2026-11-30T01:27:37Z",
  "nb_analyses": 603,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 0,
  "tendance": [
   "ABBV",
+  "ABVX",
   "AERO",
-  "CHTR",
   "ETHFI",
   "EVAA",
   "FIGHT",
-  "IBB",
+  "GEV",
+  "GNRC",
+  "HYMC",
   "JNJ",
   "KNTQ",
   "LABU",
   "LIT",
   "LLY",
+  "LULU",
   "MA",
-  "MCD",
   "MON",
   "MRK",
-  "OKTA",
-  "OSCR",
   "PEARL",
   "PENGU",
   "PONS",
-  "PURR",
-  "SE",
   "SOL",
   "TRUMP",
+  "TSN",
   "WLFI",
+  "XLP",
   "ZEC",
   "ZRO"
  ],
@@ -38,17 +38,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "JNJ": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "MRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LLY": {
+  "JNJ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -58,7 +53,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MCD": {
+  "LLY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -68,32 +63,42 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "GNRC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "HYMC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ABVX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "LABU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CHTR": {
+  "GEV": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "IBB": {
+  "TSN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "OKTA": {
+  "LULU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SE": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "PURR": {
+  "XLP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -102,24 +107,8 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
-  },
-  "OSCR": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
   }
  },
- "candidats": [
-  {
-   "sym": "ZEC",
-   "pair": "ZECEUR",
-   "action": false,
-   "variation_24h_pct": 3.83,
-   "volume_24h_eur": 3787421.38,
-   "spread_pct": 0.0644,
-   "tendance": true,
-   "impulsion": null
-  }
- ],
+ "candidats": [],
  "ajoutes": []
 }
