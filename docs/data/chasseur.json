@@ -1,13 +1,13 @@
 {
- "t": "2026-12-01T02:51:57Z",
+ "t": "2026-12-01T02:57:43Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 2,
+ "nb_en_mouvement": 3,
  "tendance": [
   "AAPL",
   "AERO",
-  "AVAV",
   "BB",
   "BE",
+  "BONK",
   "BTC",
   "DRV",
   "ET",
@@ -15,11 +15,9 @@
   "GOOG",
   "GOOGL",
   "IBRX",
-  "KO",
+  "KORU",
   "LIT",
   "LULU",
-  "LUNC",
-  "MDB",
   "MSTR",
   "MU",
   "NBIS",
@@ -40,47 +38,47 @@
   "SPY",
   "TSLA",
   "WDC",
+  "WEN",
   "WLFI",
   "XMR",
-  "XPEV",
   "XRP",
   "XTEN"
  ],
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 508,
-   "x_vs_hier": 3.8
+   "mentions": 506,
+   "x_vs_hier": 3.7
   },
   "SPY": {
    "source": "Reddit",
-   "mentions": 222,
-   "x_vs_hier": 2.4
+   "mentions": 223,
+   "x_vs_hier": 2.2
   },
   "MU": {
-   "source": "Reddit",
-   "mentions": 109,
-   "x_vs_hier": 3.5
+   "source": "Reddit + StockTwits",
+   "mentions": 113,
+   "x_vs_hier": 3.6
   },
   "QQQ": {
    "source": "Reddit",
    "mentions": 104,
-   "x_vs_hier": 3.0
+   "x_vs_hier": 2.8
   },
   "TSLA": {
    "source": "Reddit",
-   "mentions": 103,
-   "x_vs_hier": 6.9
+   "mentions": 100,
+   "x_vs_hier": 6.7
   },
   "GOOG": {
    "source": "Reddit",
    "mentions": 83,
-   "x_vs_hier": 20.8
+   "x_vs_hier": 11.9
   },
   "SPCX": {
    "source": "Reddit",
-   "mentions": 81,
-   "x_vs_hier": 5.1
+   "mentions": 78,
+   "x_vs_hier": 4.9
   },
   "BE": {
    "source": "Reddit + StockTwits",
@@ -88,46 +86,36 @@
    "x_vs_hier": 77.0
   },
   "GOOGL": {
-   "source": "Reddit",
+   "source": "Reddit + StockTwits",
    "mentions": 77,
    "x_vs_hier": 19.2
   },
   "AAPL": {
    "source": "Reddit",
-   "mentions": 57,
-   "x_vs_hier": 5.2
+   "mentions": 58,
+   "x_vs_hier": 5.3
   },
   "SNDK": {
    "source": "Reddit",
-   "mentions": 53,
-   "x_vs_hier": 4.8
+   "mentions": 54,
+   "x_vs_hier": 3.9
   },
   "NBIS": {
    "source": "Reddit",
-   "mentions": 42,
-   "x_vs_hier": 3.5
+   "mentions": 43,
+   "x_vs_hier": 3.6
   },
   "MSTR": {
    "source": "Reddit",
-   "mentions": 40,
-   "x_vs_hier": 4.0
+   "mentions": 39,
+   "x_vs_hier": 3.9
   },
   "ET": {
    "source": "Reddit",
    "mentions": 36,
-   "x_vs_hier": 7.2
-  },
-  "IBRX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
+   "x_vs_hier": 6.0
   },
   "WDC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LULU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -137,12 +125,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NLST": {
+  "BB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SMMT": {
+  "LULU": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "SOXS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "BONK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -152,37 +150,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "AVAV": {
+  "NLST": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MDB": {
+  "IBRX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "KO": {
+  "SMMT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "BB": {
+  "WEN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LUNC": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "XPEV": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SOXS": {
+  "KORU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -190,12 +178,22 @@
  },
  "candidats": [
   {
+   "sym": "SYRUP",
+   "pair": "SYRUPEUR",
+   "action": false,
+   "variation_24h_pct": 5.95,
+   "volume_24h_eur": 129957.46,
+   "spread_pct": 0.1911,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
    "sym": "PUMP",
    "pair": "PUMPEUR",
    "action": false,
-   "variation_24h_pct": 6.27,
-   "volume_24h_eur": 370977.14,
-   "spread_pct": 0.1099,
+   "variation_24h_pct": 5.22,
+   "volume_24h_eur": 371159.43,
+   "spread_pct": 0.148,
    "tendance": false,
    "impulsion": null
   },
@@ -204,7 +202,7 @@
    "pair": "SKHYxUSD",
    "action": true,
    "variation_24h_pct": 3.08,
-   "volume_24h_eur": 366693.75,
+   "volume_24h_eur": 365114.52,
    "spread_pct": 0.0519,
    "tendance": false,
    "impulsion": null
