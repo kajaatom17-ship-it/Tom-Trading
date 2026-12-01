@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T14:39:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:40:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.39e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T14:39:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:40:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55325.4,
+   "dernier_prix": 55352.2,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T14:39:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:40:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.73008321240287,
+   "dernier_prix": 45.788487675862314,
    "atr": 0.4821303,
    "rollover": 0.29990174203861997,
    "rollover_periodes": 23
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T14:39:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:40:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 440.8604125718694,
+   "dernier_prix": 440.8037321382654,
    "atr": 1.370347,
    "rollover": 0.04808638706663669,
    "rollover_periodes": 5
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T14:39:33Z",
+ "maj": "2026-12-01T14:40:30Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -277,51 +277,69 @@
   }
  },
  "buzz_t": "2026-12-01T14:37:38Z",
- "sources_t": "2026-12-01T14:20:15Z",
+ "sources_t": "2026-12-01T14:40:29Z",
  "actus_tendance": [
   {
-   "sujet": "Bitcoin",
-   "mentions": 8,
-   "sentiment": "neutral",
-   "titres": [
-    "Localhost Proposes NAEST to Bring Watch-Only Wallets to Post-Quantum Bitcoin",
-    "Adam Back's Lattice Warning Resurfaces After Anthropic Quantum Research"
-   ]
-  },
-  {
    "sujet": "AI",
-   "mentions": 7,
-   "sentiment": "neutral",
-   "titres": [
-    "Mercedes-Benz teams up with Meta to bring AI glasses into the car",
-    "AWS brings Anthropic’s Claude on-premises for the first time"
-   ]
-  },
-  {
-   "sujet": "Solana",
-   "mentions": 3,
+   "mentions": 9,
    "sentiment": "bullish",
    "titres": [
-    "Solana Mobile Seeker Price Prediction 2026–2032: Can SKR Token Sustain the Bullish Surge?",
-    "Bitget Wallet integrates Solana trading rewards program into mobile app"
+    "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders"
+   ]
+  },
+  {
+   "sujet": "Bitcoin",
+   "mentions": 6,
+   "sentiment": "bearish",
+   "titres": [
+    "Bitcoin (BTC/USD) | Bearish Outlook – Target $53,0",
+    "Bitcoin falls back below $61,000 after a morning rebound"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 2,
+   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "iShares Core 5-10 Year USD Bond ETF declares monthly distribution of $0.1700",
-    "iShares Core 10+ Year USD Bond ETF declares monthly distribution of $0.2062"
+    "iShares BBB Rate Corporate Bond ETF declares monthly distribution of $0.3493",
+    "iShares iBoxx $ Investment Grade Corporate Bond ETF declares monthly distribution of $0.4392"
    ]
   },
   {
    "sujet": "Stablecoins",
+   "mentions": 3,
+   "sentiment": "bullish",
+   "titres": [
+    "Whale Alert flags $200 million USDC moving from Aave to Poloniex",
+    "Japan lets tourists take tax refunds in JPYC stablecoin via Avalanche"
+   ]
+  },
+  {
+   "sujet": "SEC/Regulation",
+   "mentions": 3,
+   "sentiment": "neutral",
+   "titres": [
+    "Fidelity registers Hyperliquid fund in Delaware",
+    "Fidelity files to register a Hyperliquid fund in Delaware"
+   ]
+  },
+  {
+   "sujet": "Avalanche",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "AVAX/USDT long — Signal #104",
-    "SideShift Adds Zero-Confirmation Swaps for Liquid USDT"
+    "Japan lets tourists take tax refunds in JPYC stablecoin via Avalanche",
+    "AVAX/USDT long — Signal #104"
+   ]
+  },
+  {
+   "sujet": "Institutions",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Fidelity registers Hyperliquid fund in Delaware",
+    "Fidelity files to register a Hyperliquid fund in Delaware"
    ]
   },
   {
@@ -329,23 +347,7 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.213647488 | 🚶 0.213657488 | 🚀 0.263647488 Gwei"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "ECB’s digital euro draws interest from 130 banks, fintechs and universities"
-   ]
-  },
-  {
-   "sujet": "Avalanche",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "AVAX/USDT long — Signal #104"
+    "⛽ ETH Gas: 🐢 0.65249327 | 🚶 0.652494955 | 🚀 0.75249327 Gwei"
    ]
   }
  ],
