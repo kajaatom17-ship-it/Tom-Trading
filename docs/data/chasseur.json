@@ -1,24 +1,23 @@
 {
- "t": "2026-12-01T01:07:39Z",
+ "t": "2026-12-01T01:13:23Z",
  "nb_analyses": 606,
  "nb_en_mouvement": 0,
  "tendance": [
   "AAPL",
+  "ALGO",
   "AMD",
   "BB",
   "BE",
   "BTC",
-  "CCL",
   "DRV",
   "DTE",
-  "EROC",
   "ET",
   "ETH",
   "EVAA",
+  "GAP",
   "GOOG",
   "GOOGL",
   "HOOD",
-  "JPM",
   "LULU",
   "MON",
   "MONTRA",
@@ -26,8 +25,8 @@
   "MU",
   "NBIS",
   "NLST",
-  "NNE",
   "NVDA",
+  "OKTA",
   "OPEAZZX",
   "PEARL",
   "PENGU",
@@ -44,6 +43,7 @@
   "TSLA",
   "VICR",
   "VVV",
+  "WDC",
   "WEN",
   "WLFI",
   "XTEN",
@@ -52,28 +52,28 @@
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 522,
-   "x_vs_hier": 5.4
+   "mentions": 518,
+   "x_vs_hier": 4.7
   },
   "SPY": {
    "source": "Reddit",
-   "mentions": 228,
-   "x_vs_hier": 2.8
+   "mentions": 224,
+   "x_vs_hier": 2.7
   },
   "TSLA": {
    "source": "Reddit",
-   "mentions": 111,
-   "x_vs_hier": 15.9
-  },
-  "MU": {
-   "source": "Reddit",
    "mentions": 110,
-   "x_vs_hier": 5.5
+   "x_vs_hier": 15.7
   },
   "QQQ": {
    "source": "Reddit",
-   "mentions": 105,
+   "mentions": 106,
    "x_vs_hier": 3.4
+  },
+  "MU": {
+   "source": "Reddit",
+   "mentions": 103,
+   "x_vs_hier": 4.7
   },
   "GOOG": {
    "source": "Reddit",
@@ -87,33 +87,33 @@
   },
   "GOOGL": {
    "source": "Reddit",
-   "mentions": 78,
-   "x_vs_hier": 39.0
+   "mentions": 77,
+   "x_vs_hier": 38.5
   },
   "BE": {
    "source": "Reddit + StockTwits",
-   "mentions": 72,
-   "x_vs_hier": 72.0
-  },
-  "SNDK": {
-   "source": "Reddit",
-   "mentions": 59,
-   "x_vs_hier": 9.8
+   "mentions": 74,
+   "x_vs_hier": 74.0
   },
   "AAPL": {
    "source": "Reddit",
    "mentions": 58,
    "x_vs_hier": 5.8
   },
-  "DTE": {
+  "SNDK": {
    "source": "Reddit",
-   "mentions": 51,
-   "x_vs_hier": 2.4
+   "mentions": 57,
+   "x_vs_hier": 9.5
   },
   "AMD": {
    "source": "Reddit",
    "mentions": 50,
-   "x_vs_hier": 2.1
+   "x_vs_hier": 2.0
+  },
+  "DTE": {
+   "source": "Reddit",
+   "mentions": 50,
+   "x_vs_hier": 2.4
   },
   "NBIS": {
    "source": "Reddit",
@@ -127,15 +127,10 @@
   },
   "ET": {
    "source": "Reddit",
-   "mentions": 34,
-   "x_vs_hier": 6.8
+   "mentions": 33,
+   "x_vs_hier": 6.6
   },
   "RBRK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "HOOD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -145,27 +140,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LULU": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "WEN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NLST": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SMMT": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "JPM": {
+  "HOOD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -175,17 +150,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "OPEAZZX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "CCL": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "EROC": {
+  "WEN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -195,7 +160,42 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NNE": {
+  "SMMT": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LULU": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "WDC": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "NLST": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "OKTA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "OPEAZZX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ALGO": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "GAP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
