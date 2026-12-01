@@ -1,9 +1,10 @@
 {
- "t": "2026-12-01T14:43:26Z",
+ "t": "2026-12-01T14:49:17Z",
  "nb_analyses": 608,
- "nb_en_mouvement": 4,
+ "nb_en_mouvement": 9,
  "tendance": [
   "AAPL",
+  "AAVE",
   "ALM",
   "AM",
   "AMZN",
@@ -23,22 +24,22 @@
   "INFQ",
   "JEPQ",
   "KNTQ",
-  "LIT",
   "LLY",
   "LULU",
   "MLTX",
   "MONTRA",
   "NLST",
+  "PEARL",
   "PENGU",
   "QQQ",
   "RBRK",
   "SKY",
-  "TAO",
   "TRUMP",
   "VICR",
   "WLFI",
   "XLE",
-  "XTEN"
+  "XMR",
+  "ZEC"
  ],
  "buzz_reseaux": {
   "ETH": {
@@ -154,22 +155,22 @@
  },
  "candidats": [
   {
-   "sym": "WLFI",
-   "pair": "WLFIEUR",
+   "sym": "EUL",
+   "pair": "EULEUR",
    "action": false,
-   "variation_24h_pct": 10.66,
-   "volume_24h_eur": 126923.42,
-   "spread_pct": 0.1517,
-   "tendance": true,
+   "variation_24h_pct": -10.44,
+   "volume_24h_eur": 101758.05,
+   "spread_pct": 0.468,
+   "tendance": false,
    "impulsion": null
   },
   {
    "sym": "SYRUP",
    "pair": "SYRUPEUR",
    "action": false,
-   "variation_24h_pct": 10.16,
-   "volume_24h_eur": 111769.09,
-   "spread_pct": 0.2828,
+   "variation_24h_pct": 10.25,
+   "volume_24h_eur": 107009.91,
+   "spread_pct": 0.3391,
    "tendance": false,
    "impulsion": null
   },
@@ -177,19 +178,59 @@
    "sym": "SKY",
    "pair": "SKYEUR",
    "action": false,
-   "variation_24h_pct": 7.44,
-   "volume_24h_eur": 177604.82,
-   "spread_pct": 0.1018,
+   "variation_24h_pct": 8.77,
+   "volume_24h_eur": 176534.93,
+   "spread_pct": 0.1408,
    "tendance": true,
    "impulsion": null
   },
   {
-   "sym": "STRK",
-   "pair": "STRKEUR",
+   "sym": "WLFI",
+   "pair": "WLFIEUR",
    "action": false,
-   "variation_24h_pct": -5.37,
-   "volume_24h_eur": 51714.72,
-   "spread_pct": 0.1167,
+   "variation_24h_pct": 8.73,
+   "volume_24h_eur": 128504.27,
+   "spread_pct": 0.3089,
+   "tendance": true,
+   "impulsion": null
+  },
+  {
+   "sym": "ENA",
+   "pair": "ENAEUR",
+   "action": false,
+   "variation_24h_pct": 6.18,
+   "volume_24h_eur": 386646.95,
+   "spread_pct": 0.2388,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "PUMP",
+   "pair": "PUMPEUR",
+   "action": false,
+   "variation_24h_pct": 5.8,
+   "volume_24h_eur": 518039.16,
+   "spread_pct": 0.1104,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "SNDK",
+   "pair": "SNDKxUSD",
+   "action": true,
+   "variation_24h_pct": -5.3,
+   "volume_24h_eur": 252567.97,
+   "spread_pct": 0.3067,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "BASED",
+   "pair": "BASEDEUR",
+   "action": false,
+   "variation_24h_pct": 5.12,
+   "volume_24h_eur": 136151.84,
+   "spread_pct": 0.2667,
    "tendance": false,
    "impulsion": null
   }
