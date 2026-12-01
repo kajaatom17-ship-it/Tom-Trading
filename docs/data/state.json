@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T13:37:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.411e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T13:37:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55630.3,
+   "dernier_prix": 55608.0,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T13:37:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.153277974033124,
+   "dernier_prix": 47.153710636423696,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T13:37:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:39:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.1621782814149,
+   "dernier_prix": 445.166262937679,
    "atr": 1.370347,
    "rollover": 0.04808638706663669,
    "rollover_periodes": 5
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T13:37:39Z",
+ "maj": "2026-12-01T13:39:39Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T13:33:44Z",
+ "chasseur_t": "2026-12-01T13:39:36Z",
  "tendance": [
   "XTEN",
   "EVAA",
@@ -302,42 +302,69 @@
   }
  },
  "buzz_t": "2026-12-01T13:27:59Z",
- "sources_t": "2026-12-01T13:18:58Z",
+ "sources_t": "2026-12-01T13:39:39Z",
  "actus_tendance": [
   {
-   "sujet": "Bitcoin",
-   "mentions": 12,
-   "sentiment": "neutral",
-   "titres": [
-    "Live updates: Bitcoin bounces after disastrous November",
-    "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
-   ]
-  },
-  {
    "sujet": "AI",
-   "mentions": 7,
+   "mentions": 10,
    "sentiment": "bullish",
    "titres": [
-    "Live updates: Bitcoin bounces after disastrous November",
-    "S&P 500 logs third straight monthly loss as AI stocks drag November down 3.1%"
+    "BlackRock Investment Institute shifts to tactical overweight on US equities",
+    "CrowdStrike and AWS expand partnership with multibillion-dollar AI security commitment"
    ]
   },
   {
-   "sujet": "Ethereum",
-   "mentions": 3,
+   "sujet": "Bitcoin",
+   "mentions": 7,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.209482717 | 🚶 0.209483981 | 🚀 0.230433074 Gwei",
-    "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
+    "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
+    "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan"
    ]
   },
   {
-   "sujet": "ETF",
-   "mentions": 3,
-   "sentiment": "bearish",
+   "sujet": "Institutions",
+   "mentions": 4,
+   "sentiment": "neutral",
    "titres": [
-    "Bitcoin flirts with $60,000 after worst month since June 2022",
-    "阿布扎比证交所批准灰度比特币和以太坊 ETF 12 月 9 日上市"
+    "BlackRock Investment Institute shifts to tactical overweight on US equities",
+    "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows"
+   ]
+  },
+  {
+   "sujet": "Security",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Abu Dhabi judge keeps six-week deadline for return of Binance hack assets",
+    "Judge backs six-week deadline to return crypto from Binance hack"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Abu Dhabi judge keeps six-week deadline for return of Binance hack assets",
+    "Judge backs six-week deadline to return crypto from Binance hack"
+   ]
+  },
+  {
+   "sujet": "Layer 2",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "NASDAQ-100 enters December struggling to turn a bounce into a recovery",
+    "92.65 Million ARB Unlock Each Month as Arbitrum Supply Grows 25% in a Single Year"
+   ]
+  },
+  {
+   "sujet": "DeFi",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+    "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies"
    ]
   },
   {
@@ -345,34 +372,8 @@
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "S&P 500 logs third straight monthly loss as AI stocks drag November down 3.1%",
-    "Brent Kovar jailed 12 years for crypto Ponzi an SEC ban didn't stop"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity",
-    "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
-   ]
-  },
-  {
-   "sujet": "Solana",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Solana tops monthly app revenue with $85.6M in November",
-    "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price"
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity"
+    "Putin calls for crypto tax rules to take effect September 1",
+    "Uphold acquires DLT Finance to expand regulated services in Europe"
    ]
   }
  ],
