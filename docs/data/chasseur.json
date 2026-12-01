@@ -1,7 +1,7 @@
 {
- "t": "2026-12-01T02:23:03Z",
+ "t": "2026-12-01T02:28:47Z",
  "nb_analyses": 606,
- "nb_en_mouvement": 1,
+ "nb_en_mouvement": 3,
  "tendance": [
   "AAPL",
   "ADBE",
@@ -196,13 +196,33 @@
  },
  "candidats": [
   {
+   "sym": "SYRUP",
+   "pair": "SYRUPEUR",
+   "action": false,
+   "variation_24h_pct": 5.55,
+   "volume_24h_eur": 121795.61,
+   "spread_pct": 0.3394,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
    "sym": "PUMP",
    "pair": "PUMPEUR",
    "action": false,
-   "variation_24h_pct": 3.43,
-   "volume_24h_eur": 369419.51,
-   "spread_pct": 0.1883,
+   "variation_24h_pct": 3.12,
+   "volume_24h_eur": 369776.35,
+   "spread_pct": 0.1133,
    "tendance": true,
+   "impulsion": null
+  },
+  {
+   "sym": "SKHY",
+   "pair": "SKHYxUSD",
+   "action": true,
+   "variation_24h_pct": 2.73,
+   "volume_24h_eur": 380796.02,
+   "spread_pct": 0.0818,
+   "tendance": false,
    "impulsion": null
   }
  ],
