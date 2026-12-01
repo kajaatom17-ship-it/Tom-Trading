@@ -1,16 +1,15 @@
 {
- "t": "2026-12-01T07:33:07Z",
+ "t": "2026-12-01T07:38:55Z",
  "nb_analyses": 606,
  "nb_en_mouvement": 6,
  "tendance": [
   "AAPL",
   "AMZN",
   "ARB",
-  "AVGO",
-  "AXSM",
   "BE",
   "BTC",
   "BTW",
+  "CCL",
   "ET",
   "ETH",
   "EUL",
@@ -18,45 +17,40 @@
   "GOOG",
   "GOOGL",
   "HYPE",
-  "IBIT",
+  "JPM",
   "LUNC",
   "MLTX",
   "MSTR",
   "MU",
   "NBIS",
   "NLST",
+  "NNE",
   "NVDA",
+  "PATH",
   "PEARL",
   "PENGU",
-  "PFE",
   "PONS",
   "PYPL",
+  "QBTS",
   "QQQ",
   "RBRK",
+  "RIVN",
   "SNDK",
   "SOXL",
-  "SOXS",
   "SPCX",
-  "SPY",
   "TAO",
+  "TRUMP",
   "TSLA",
-  "WEN",
   "WLFI",
   "XLM",
   "XMR",
-  "XPEV",
   "XTEN"
  ],
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 512,
+   "mentions": 513,
    "x_vs_hier": 3.1
-  },
-  "SPY": {
-   "source": "Reddit",
-   "mentions": 223,
-   "x_vs_hier": 2.0
   },
   "MU": {
    "source": "Reddit",
@@ -65,18 +59,23 @@
   },
   "QQQ": {
    "source": "Reddit",
-   "mentions": 106,
-   "x_vs_hier": 2.5
-  },
-  "TSLA": {
-   "source": "Reddit",
-   "mentions": 88,
-   "x_vs_hier": 2.1
+   "mentions": 105,
+   "x_vs_hier": 2.6
   },
   "GOOG": {
    "source": "Reddit",
    "mentions": 87,
    "x_vs_hier": 10.9
+  },
+  "TSLA": {
+   "source": "Reddit",
+   "mentions": 87,
+   "x_vs_hier": 2.1
+  },
+  "GOOGL": {
+   "source": "Reddit + StockTwits",
+   "mentions": 82,
+   "x_vs_hier": 27.3
   },
   "BE": {
    "source": "Reddit + StockTwits",
@@ -87,11 +86,6 @@
    "source": "Reddit",
    "mentions": 79,
    "x_vs_hier": 3.0
-  },
-  "GOOGL": {
-   "source": "Reddit + StockTwits",
-   "mentions": 79,
-   "x_vs_hier": 26.3
   },
   "AAPL": {
    "source": "Reddit",
@@ -116,34 +110,19 @@
   "SOXL": {
    "source": "Reddit",
    "mentions": 35,
-   "x_vs_hier": 2.2
+   "x_vs_hier": 2.1
   },
   "MSTR": {
    "source": "Reddit",
    "mentions": 34,
    "x_vs_hier": 2.0
   },
-  "RBRK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "MLTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "AMZN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "AXSM": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "IBIT": {
+  "RBRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -153,7 +132,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "XPEV": {
+  "AMZN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -168,22 +147,37 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "AVGO": {
+  "TRUMP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "WEN": {
+  "RIVN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SOXS": {
+  "PATH": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "PFE": {
+  "CCL": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "NNE": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "JPM": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "QBTS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -194,9 +188,9 @@
    "sym": "SYRUP",
    "pair": "SYRUPEUR",
    "action": false,
-   "variation_24h_pct": 9.81,
-   "volume_24h_eur": 131299.52,
-   "spread_pct": 0.2695,
+   "variation_24h_pct": 9.97,
+   "volume_24h_eur": 133101.87,
+   "spread_pct": 0.2266,
    "tendance": false,
    "impulsion": null
   },
@@ -205,8 +199,8 @@
    "pair": "VVVEUR",
    "action": false,
    "variation_24h_pct": 8.01,
-   "volume_24h_eur": 478269.03,
-   "spread_pct": 0.0951,
+   "volume_24h_eur": 477489.31,
+   "spread_pct": 0.0993,
    "tendance": false,
    "impulsion": null
   },
@@ -214,20 +208,10 @@
    "sym": "USELESS",
    "pair": "USELESSEUR",
    "action": false,
-   "variation_24h_pct": 6.77,
-   "volume_24h_eur": 210749.32,
-   "spread_pct": 0.1832,
+   "variation_24h_pct": 6.48,
+   "volume_24h_eur": 213101.01,
+   "spread_pct": 0.1715,
    "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "WLFI",
-   "pair": "WLFIEUR",
-   "action": false,
-   "variation_24h_pct": 5.37,
-   "volume_24h_eur": 97759.41,
-   "spread_pct": 0.3187,
-   "tendance": true,
    "impulsion": null
   },
   {
@@ -235,8 +219,8 @@
    "pair": "SNDKxUSD",
    "action": true,
    "variation_24h_pct": -4.54,
-   "volume_24h_eur": 507895.84,
-   "spread_pct": 0.0902,
+   "volume_24h_eur": 507648.93,
+   "spread_pct": 0.124,
    "tendance": true,
    "impulsion": null
   },
@@ -245,9 +229,19 @@
    "pair": "MELANIAEUR",
    "action": false,
    "variation_24h_pct": 5.03,
-   "volume_24h_eur": 75305.28,
+   "volume_24h_eur": 74159.8,
    "spread_pct": 0.3817,
    "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "WLFI",
+   "pair": "WLFIEUR",
+   "action": false,
+   "variation_24h_pct": 4.62,
+   "volume_24h_eur": 96484.65,
+   "spread_pct": 0.4013,
+   "tendance": true,
    "impulsion": null
   }
  ],
