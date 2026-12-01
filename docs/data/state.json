@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T12:15:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:17:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.429e-06,
+   "dernier_prix": 3.426e-06,
    "atr": 3.3103e-08,
    "rollover": 0.2571145251456481,
    "rollover_periodes": 45
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T12:15:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:17:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 56109.2,
+   "dernier_prix": 56098.0,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T12:15:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:17:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.62384581562363,
+   "dernier_prix": 47.624718318890494,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T12:15:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:17:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.24036347647666,
+   "dernier_prix": 445.2485206016525,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T12:16:00Z",
+ "maj": "2026-12-01T12:18:03Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T12:12:13Z",
+ "chasseur_t": "2026-12-01T12:17:56Z",
  "tendance": [
   "XTEN",
   "WLFI",
@@ -166,24 +166,24 @@
  "tendance_t": "2026-12-01T11:43:11Z",
  "buzz": {
   "NVDA": {
-   "source": "Reddit + StockTwits",
-   "mentions": 572,
+   "source": "Reddit",
+   "mentions": 569,
    "x_vs_hier": 2.6
   },
   "QQQ": {
    "source": "Reddit",
-   "mentions": 106,
+   "mentions": 107,
    "x_vs_hier": 2.3
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 105,
+   "mentions": 104,
    "x_vs_hier": 2.2
   },
   "GOOG": {
    "source": "Reddit",
-   "mentions": 90,
-   "x_vs_hier": 11.2
+   "mentions": 92,
+   "x_vs_hier": 10.2
   },
   "BE": {
    "source": "Reddit + StockTwits",
@@ -192,8 +192,8 @@
   },
   "SPCX": {
    "source": "Reddit",
-   "mentions": 82,
-   "x_vs_hier": 2.6
+   "mentions": 81,
+   "x_vs_hier": 2.5
   },
   "GOOGL": {
    "source": "Reddit",
@@ -202,8 +202,8 @@
   },
   "AAPL": {
    "source": "Reddit",
-   "mentions": 64,
-   "x_vs_hier": 5.3
+   "mentions": 63,
+   "x_vs_hier": 5.2
   },
   "NBIS": {
    "source": "Reddit",
@@ -222,13 +222,13 @@
   },
   "SOXL": {
    "source": "Reddit",
-   "mentions": 36,
-   "x_vs_hier": 2.4
+   "mentions": 35,
+   "x_vs_hier": 2.2
   },
   "AM": {
    "source": "Reddit",
-   "mentions": 30,
-   "x_vs_hier": 2.1
+   "mentions": 31,
+   "x_vs_hier": 2.2
   },
   "INFQ": {
    "source": "StockTwits",
@@ -255,17 +255,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "HOOD": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SOXS": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MS": {
+  "IBIT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -275,46 +265,61 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "IREN": {
+  "AVGO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "XMAX": {
+  "HOOD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "GTBIF": {
+  "AMZN": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NVTS": {
+  "MS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "VKTX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "PRAX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "PANW": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-12-01T12:00:38Z",
- "sources_t": "2026-12-01T11:57:40Z",
+ "buzz_t": "2026-12-01T12:17:57Z",
+ "sources_t": "2026-12-01T12:18:01Z",
  "actus_tendance": [
   {
-   "sujet": "Bitcoin",
-   "mentions": 10,
+   "sujet": "AI",
+   "mentions": 11,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-    "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day"
+    "OpenAI struggles to raise $20 billion as cash burn concerns mount: Report",
+    "Eli Lilly signs AI antibody deal with Biolojic Design and takes an equity stake"
    ]
   },
   {
-   "sujet": "AI",
-   "mentions": 8,
+   "sujet": "Bitcoin",
+   "mentions": 7,
    "sentiment": "neutral",
    "titres": [
-    "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-    "Hut 8 stock pops on $7.2B AI lease deal"
+    "Bitcoin long liquidations wipe out more than 9% of open interest in 30 days",
+    "BTC is pressing the floor of a rising wedge just under the"
    ]
   },
   {
@@ -322,26 +327,17 @@
    "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
-    "iShares Euro High Yield Corporate Bond USD Hedged ETF declares monthly distribution of $0.2226"
+    "Bitcoin ETFs Record $6.2B in November Outflows",
+    "iShares High Yield Bond Factor ETF declares monthly distribution of $0.2764"
    ]
   },
   {
-   "sujet": "Binance",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance’s lawyers reportedly serve $6.5B freeze notices to 23,500 addresses",
-    "Binance Executive Tied to Drug Traffickers"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
+   "sujet": "Stablecoins",
    "mentions": 2,
-   "sentiment": "neutral",
+   "sentiment": "bearish",
    "titres": [
-    "Solana leads blockchains in tokenized equities trading volume at $5.5B",
-    "Binance’s lawyers reportedly serve $6.5B freeze notices to 23,500 addresses"
+    "Tether Bets on Multisig Bitcoin Loans via Banks as It Invests in Debifi",
+    "BTC/USDT (4H):  — $62.7K Breakout vs. $58.5K Invalidation"
    ]
   },
   {
@@ -349,23 +345,7 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.166323316 | 🚶 0.166325844 | 🚀 0.171898316 Gwei"
-   ]
-  },
-  {
-   "sujet": "XRP",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Ripple Unlocks 900 million XRP From Escrow Accounts"
-   ]
-  },
-  {
-   "sujet": "Solana",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "Solana leads blockchains in tokenized equities trading volume at $5.5B"
+    "⛽ ETH Gas: 🐢 0.162471964 | 🚶 0.162571964 | 🚀 0.169703901 Gwei"
    ]
   }
  ],
