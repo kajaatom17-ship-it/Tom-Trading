@@ -1575,11 +1575,18 @@
  ],
  "alertes": [
   {
+   "sym": "PORTAL",
+   "horizon": "15 min",
+   "variation_pct": 3.15,
+   "prix": 0.01178,
+   "t": "2026-12-01T12:12:16Z"
+  },
+  {
    "sym": "AMZN",
    "horizon": "15 min",
-   "variation_pct": -2.38,
-   "prix": 233.91373640968337,
-   "t": "2026-12-01T12:10:14Z"
+   "variation_pct": -2.23,
+   "prix": 234.28440577055187,
+   "t": "2026-12-01T12:12:16Z"
   },
   {
    "sym": "USELESS",
@@ -1631,13 +1638,6 @@
    "t": "2026-12-01T09:09:22Z"
   },
   {
-   "sym": "PORTAL",
-   "horizon": "15 min",
-   "variation_pct": 4.13,
-   "prix": 0.01235,
-   "t": "2026-12-01T07:54:36Z"
-  },
-  {
    "sym": "SPACE",
    "horizon": "15 min",
    "variation_pct": 2.58,
@@ -1647,5 +1647,5 @@
  ],
  "t_actus": "2026-12-01T12:08:22Z",
  "erreurs_sources": [],
- "t": "2026-12-01T12:10:14Z"
+ "t": "2026-12-01T12:12:16Z"
 }
