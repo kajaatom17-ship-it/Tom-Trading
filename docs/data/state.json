@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T00:52:00Z",
+   "verifie_jusqu_a": "2026-12-01T00:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.403e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T00:52:00Z",
+   "verifie_jusqu_a": "2026-12-01T00:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 54551.4,
+   "dernier_prix": 54541.2,
    "atr": 640.9446,
    "rollover": 0.7348196819788523,
    "rollover_periodes": 42
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T00:52:00Z",
+   "verifie_jusqu_a": "2026-12-01T00:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 45.094689664039976,
+   "dernier_prix": 45.09220483432517,
    "atr": 0.4821303,
    "rollover": 0.24774491733625126,
    "rollover_periodes": 19
@@ -92,10 +92,10 @@
    "risque_eur": 4.8187575318306815,
    "rr_net": 2.84,
    "ouvert_le": "2026-11-29T22:03:08Z",
-   "verifie_jusqu_a": "2026-12-01T00:52:00Z",
+   "verifie_jusqu_a": "2026-12-01T00:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261129-220308-MSTR",
-   "dernier_prix": 75.97215334031337,
+   "dernier_prix": 75.9679670854456,
    "atr": 0.6184861,
    "rollover": 0.09713381976283612,
    "rollover_periodes": 6
@@ -116,10 +116,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T00:52:00Z",
+   "verifie_jusqu_a": "2026-12-01T00:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 446.75887658198786,
+   "dernier_prix": 446.7342590551759,
    "atr": 1.370347,
    "rollover": 0.009617277413327338,
    "rollover_periodes": 1
@@ -145,7 +145,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T00:52:15Z",
+ "maj": "2026-12-01T00:53:13Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -341,24 +341,24 @@
   }
  },
  "buzz_t": "2026-12-01T00:38:53Z",
- "sources_t": "2026-12-01T00:33:04Z",
+ "sources_t": "2026-12-01T00:53:12Z",
  "actus_tendance": [
   {
    "sujet": "AI",
-   "mentions": 11,
+   "mentions": 12,
    "sentiment": "neutral",
    "titres": [
-    "Nvidia CEO Jensen Huang set to testify on US export controls as Blackwell rack surfaces in Shanghai",
-    "AI supply chain sees strong 2027 demand despite market turbulence"
+    "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+    "Nvidia CEO Jensen Huang set to testify on US export controls as Blackwell rack surfaces in Shanghai"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 9,
+   "mentions": 11,
    "sentiment": "bearish",
    "titres": [
-    "BTC 4H: Bounce Into the Monthly, but Shorts Didn't Close",
-    "BTC.D daily: failed retest of the ice, under the POC..."
+    "Russia Opens Its Crypto Market With 6 Big Changes",
+    "BTC 4H: Bounce Into the Monthly, but Shorts Didn't Close"
    ]
   },
   {
@@ -368,6 +368,15 @@
    "titres": [
     "Cosmos Hub validators halt blockchain to patch security flaw",
     "Mercado Bitcoin restores more trading services after $49M hack"
+   ]
+  },
+  {
+   "sujet": "XRP",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days",
+    "XRP (XRPUSDT) | $0.86 — A Critical Weekly Support"
    ]
   },
   {
@@ -392,14 +401,6 @@
    "sentiment": "neutral",
    "titres": [
     "Here’s what happened in crypto today"
-   ]
-  },
-  {
-   "sujet": "XRP",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days"
    ]
   }
  ],
