@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T14:18:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.406e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T14:18:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55493.3,
+   "dernier_prix": 55519.6,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T14:18:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.265646527178205,
+   "dernier_prix": 47.26391006447583,
    "atr": 0.4821303,
    "rollover": 0.29990174203861997,
    "rollover_periodes": 23
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T14:18:00Z",
+   "verifie_jusqu_a": "2026-12-01T14:20:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.6160332127046,
+   "dernier_prix": 445.599662007017,
    "atr": 1.370347,
    "rollover": 0.04808638706663669,
    "rollover_periodes": 5
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T14:18:14Z",
+ "maj": "2026-12-01T14:20:18Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T14:14:22Z",
+ "chasseur_t": "2026-12-01T14:20:11Z",
  "tendance": [
   "ASENSE",
   "HYPE",
@@ -165,15 +165,20 @@
  ],
  "tendance_t": "2026-12-01T13:45:22Z",
  "buzz": {
+  "ETH": {
+   "source": "Reddit",
+   "mentions": 41,
+   "x_vs_hier": 2.0
+  },
   "QQQ": {
    "source": "Reddit",
    "mentions": 116,
-   "x_vs_hier": 2.4
+   "x_vs_hier": 2.2
   },
   "GOOG": {
    "source": "Reddit",
    "mentions": 98,
-   "x_vs_hier": 8.9
+   "x_vs_hier": 9.8
   },
   "BE": {
    "source": "Reddit + StockTwits",
@@ -182,33 +187,28 @@
   },
   "GOOGL": {
    "source": "Reddit",
-   "mentions": 80,
-   "x_vs_hier": 8.0
+   "mentions": 82,
+   "x_vs_hier": 8.2
   },
   "AAPL": {
    "source": "Reddit",
    "mentions": 66,
-   "x_vs_hier": 4.7
-  },
-  "NBIS": {
-   "source": "Reddit",
-   "mentions": 45,
-   "x_vs_hier": 2.1
+   "x_vs_hier": 4.4
   },
   "ET": {
    "source": "Reddit",
-   "mentions": 43,
-   "x_vs_hier": 5.4
+   "mentions": 41,
+   "x_vs_hier": 4.1
   },
   "AM": {
    "source": "Reddit",
-   "mentions": 36,
-   "x_vs_hier": 2.8
+   "mentions": 34,
+   "x_vs_hier": 2.3
   },
   "AMZN": {
    "source": "Reddit + StockTwits",
-   "mentions": 30,
-   "x_vs_hier": 2.7
+   "mentions": 31,
+   "x_vs_hier": 2.8
   },
   "INFQ": {
    "source": "StockTwits",
@@ -225,12 +225,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LULU": {
+  "MLTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MLTX": {
+  "VICR": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "LULU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -245,12 +250,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "VICR": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "BMNR": {
+  "BB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -260,68 +260,59 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "BB": {
+  "SNDX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "ABBV": {
+  "IBIT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "F": {
+  "HOOD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-12-01T14:02:50Z",
- "sources_t": "2026-12-01T13:59:53Z",
+ "buzz_t": "2026-12-01T14:20:12Z",
+ "sources_t": "2026-12-01T14:20:15Z",
  "actus_tendance": [
   {
-   "sujet": "AI",
-   "mentions": 12,
-   "sentiment": "bullish",
+   "sujet": "Bitcoin",
+   "mentions": 8,
+   "sentiment": "neutral",
    "titres": [
-    "Wedbush sees limited impact from Anthropic’s six-week AI pretraining delay",
-    "Nvidia’s Huang warns US must retain AI leadership amid China export tensions"
+    "Localhost Proposes NAEST to Bring Watch-Only Wallets to Post-Quantum Bitcoin",
+    "Adam Back's Lattice Warning Resurfaces After Anthropic Quantum Research"
    ]
   },
   {
-   "sujet": "Bitcoin",
-   "mentions": 9,
+   "sujet": "AI",
+   "mentions": 7,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin: Monthly Gaussian Channel signalling bottom again?",
-    "Abu Dhabi Securities Exchange to list Grayscale’s Bitcoin and Ether ETFs from December 9"
+    "Mercedes-Benz teams up with Meta to bring AI glasses into the car",
+    "AWS brings Anthropic’s Claude on-premises for the first time"
+   ]
+  },
+  {
+   "sujet": "Solana",
+   "mentions": 3,
+   "sentiment": "bullish",
+   "titres": [
+    "Solana Mobile Seeker Price Prediction 2026–2032: Can SKR Token Sustain the Bullish Surge?",
+    "Bitget Wallet integrates Solana trading rewards program into mobile app"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 6,
-   "sentiment": "neutral",
-   "titres": [
-    "Abu Dhabi Securities Exchange to list Grayscale’s Bitcoin and Ether ETFs from December 9",
-    "iShares 1-5 Year Investment Grade Corporate Bond ETF declares monthly distribution of $0.2068"
-   ]
-  },
-  {
-   "sujet": "Institutions",
-   "mentions": 3,
-   "sentiment": "neutral",
-   "titres": [
-    "Abu Dhabi Securities Exchange to list Grayscale’s Bitcoin and Ether ETFs from December 9",
-    "BlackRock Investment Institute shifts to tactical overweight on US equities"
-   ]
-  },
-  {
-   "sujet": "SEC/Regulation",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Nvidia’s Huang warns US must retain AI leadership amid China export tensions",
-    "Here’s what happened in crypto today"
+    "iShares Core 5-10 Year USD Bond ETF declares monthly distribution of $0.1700",
+    "iShares Core 10+ Year USD Bond ETF declares monthly distribution of $0.2062"
    ]
   },
   {
@@ -329,8 +320,8 @@
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "WLFI/USDT (World Liberty Financial): +122% Oversold",
-    "Gloam brings private USDC payments and payroll to Starknet"
+    "AVAX/USDT long — Signal #104",
+    "SideShift Adds Zero-Confirmation Swaps for Liquid USDT"
    ]
   },
   {
@@ -338,15 +329,23 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "ETH: First Long, Then the Big Dump"
+    "⛽ ETH Gas: 🐢 0.213647488 | 🚶 0.213657488 | 🚀 0.263647488 Gwei"
    ]
   },
   {
-   "sujet": "DeFi",
+   "sujet": "SEC/Regulation",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Here’s what happened in crypto today"
+    "ECB’s digital euro draws interest from 130 banks, fintechs and universities"
+   ]
+  },
+  {
+   "sujet": "Avalanche",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "AVAX/USDT long — Signal #104"
    ]
   }
  ],
