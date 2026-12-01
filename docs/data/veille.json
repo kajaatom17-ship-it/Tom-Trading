@@ -1495,11 +1495,18 @@
  ],
  "alertes": [
   {
+   "sym": "ICNT",
+   "horizon": "15 min",
+   "variation_pct": 2.64,
+   "prix": 0.2605,
+   "t": "2026-12-01T12:25:47Z"
+  },
+  {
    "sym": "PORTAL",
    "horizon": "15 min",
    "variation_pct": 5.69,
    "prix": 0.01207,
-   "t": "2026-12-01T12:24:49Z"
+   "t": "2026-12-01T12:25:47Z"
   },
   {
    "sym": "AMZN",
@@ -1521,13 +1528,6 @@
    "variation_pct": 1.58,
    "prix": 103.57241000274801,
    "t": "2026-12-01T11:41:15Z"
-  },
-  {
-   "sym": "ICNT",
-   "horizon": "15 min",
-   "variation_pct": -3.84,
-   "prix": 0.253,
-   "t": "2026-12-01T11:34:28Z"
   },
   {
    "sym": "SOXL",
@@ -1570,5 +1570,5 @@
   "Google (crypto market): HTTP Error 429: Too Many Requests",
   "Google (Federal Reserve): HTTP Error 429: Too Many Requests"
  ],
- "t": "2026-12-01T12:24:49Z"
+ "t": "2026-12-01T12:25:47Z"
 }
