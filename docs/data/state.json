@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T15:45:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:47:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.432e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T15:45:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:47:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55943.0,
+   "dernier_prix": 56053.7,
    "atr": 640.9446,
    "rollover": 0.8048025088339811,
    "rollover_periodes": 46
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T15:45:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:47:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.26350885260979,
+   "dernier_prix": 46.113803791007165,
    "atr": 0.4821303,
    "rollover": 0.29990174203861997,
    "rollover_periodes": 23
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T15:45:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:47:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 440.47827086686596,
+   "dernier_prix": 440.45396437078665,
    "atr": 1.370347,
    "rollover": 0.04808638706663669,
    "rollover_periodes": 5
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T15:45:46Z",
+ "maj": "2026-12-01T15:47:48Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,29 +145,29 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T15:41:52Z",
+ "chasseur_t": "2026-12-01T15:47:44Z",
  "tendance": [
   "ASENSE",
-  "BTC",
-  "HYPE",
-  "PENGU",
-  "MONTRA",
-  "EVAA",
-  "PEARL",
   "WLFI",
+  "XTEN",
+  "EVAA",
+  "PENGU",
+  "BTC",
+  "MONTRA",
   "TRUMP",
-  "ZEC",
-  "DRV",
-  "SKY",
-  "XMR",
-  "KNTQ",
-  "AAVE"
+  "HYPE",
+  "SOL",
+  "JUP",
+  "PEARL",
+  "NEAR",
+  "ETH",
+  "XMR"
  ],
- "tendance_t": "2026-12-01T14:49:12Z",
+ "tendance_t": "2026-12-01T15:47:44Z",
  "buzz": {
   "QQQ": {
    "source": "Reddit",
-   "mentions": 121,
+   "mentions": 127,
    "x_vs_hier": 2.0
   },
   "BE": {
@@ -177,13 +177,13 @@
   },
   "GOOG": {
    "source": "Reddit",
-   "mentions": 90,
-   "x_vs_hier": 6.4
+   "mentions": 87,
+   "x_vs_hier": 4.8
   },
   "GOOGL": {
    "source": "Reddit",
    "mentions": 77,
-   "x_vs_hier": 4.8
+   "x_vs_hier": 4.1
   },
   "AAPL": {
    "source": "Reddit",
@@ -192,8 +192,8 @@
   },
   "ET": {
    "source": "Reddit",
-   "mentions": 46,
-   "x_vs_hier": 2.7
+   "mentions": 47,
+   "x_vs_hier": 2.8
   },
   "AM": {
    "source": "Reddit",
@@ -202,15 +202,10 @@
   },
   "AMZN": {
    "source": "Reddit",
-   "mentions": 37,
-   "x_vs_hier": 2.6
+   "mentions": 38,
+   "x_vs_hier": 2.7
   },
   "RBRK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "INFQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -220,12 +215,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "SLS": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "AUPH": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MLTX": {
+  "INFQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -245,17 +245,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "USDCHF": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "USO": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SNDK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LULU": {
+  "LUNC": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -265,18 +265,18 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "CELH": {
+  "SMMT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SLS": {
+  "MLTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-12-01T15:30:16Z",
+ "buzz_t": "2026-12-01T15:47:44Z",
  "sources_t": "2026-12-01T15:41:56Z",
  "actus_tendance": [
   {
