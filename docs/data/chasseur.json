@@ -1,7 +1,7 @@
 {
- "t": "2026-12-01T02:57:43Z",
+ "t": "2026-12-01T03:03:31Z",
  "nb_analyses": 605,
- "nb_en_mouvement": 3,
+ "nb_en_mouvement": 5,
  "tendance": [
   "AAPL",
   "AERO",
@@ -178,22 +178,32 @@
  },
  "candidats": [
   {
-   "sym": "SYRUP",
-   "pair": "SYRUPEUR",
+   "sym": "PUMP",
+   "pair": "PUMPEUR",
    "action": false,
-   "variation_24h_pct": 5.95,
-   "volume_24h_eur": 129957.46,
-   "spread_pct": 0.1911,
+   "variation_24h_pct": 5.88,
+   "volume_24h_eur": 371215.64,
+   "spread_pct": 0.1471,
    "tendance": false,
    "impulsion": null
   },
   {
-   "sym": "PUMP",
-   "pair": "PUMPEUR",
+   "sym": "VVV",
+   "pair": "VVVEUR",
    "action": false,
-   "variation_24h_pct": 5.22,
-   "volume_24h_eur": 371159.43,
-   "spread_pct": 0.148,
+   "variation_24h_pct": 5.75,
+   "volume_24h_eur": 473479.29,
+   "spread_pct": 0.1267,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "SYRUP",
+   "pair": "SYRUPEUR",
+   "action": false,
+   "variation_24h_pct": 5.47,
+   "volume_24h_eur": 129557.94,
+   "spread_pct": 0.2658,
    "tendance": false,
    "impulsion": null
   },
@@ -202,9 +212,19 @@
    "pair": "SKHYxUSD",
    "action": true,
    "variation_24h_pct": 3.08,
-   "volume_24h_eur": 365114.52,
-   "spread_pct": 0.0519,
+   "volume_24h_eur": 364550.4,
+   "spread_pct": 0.037,
    "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "SKY",
+   "pair": "SKYEUR",
+   "action": false,
+   "variation_24h_pct": 3.08,
+   "volume_24h_eur": 175425.82,
+   "spread_pct": 0.1273,
+   "tendance": true,
    "impulsion": null
   }
  ],
