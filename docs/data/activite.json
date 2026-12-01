@@ -1,21 +1,5 @@
 [
  {
-  "t": "2026-11-30T06:55:29Z",
-  "agent": "Veille",
-  "type": "alerte",
-  "msg": "SPACE +3.93 % en 15 min"
- },
- {
-  "t": "2026-11-30T06:59:20Z",
-  "agent": "Veille",
-  "type": "actu",
-  "msg": "[hausse, banque centrale] Dollar hovers near 20-month high on AI rally, hawkish Fed bets - CNBC (CNBC)",
-  "data": {
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2VadnpHNENjMU9OcjBSRk9qNF9Ka0pSc2YzcFRSRXhwVWs5NlNEVEtjQmRzQ3BzVWJQakRZN29lTVVLd2tpUE0zWjN3SFp0TU5YVnZQYjNtdG5yUUk4emx3LUc3Q3I5dHlhM1cxZWRKUGI1LUlzTURIa3BZMGJfM3JxVV8wTkllZEHSAY8BQVVfeXFMTnlGVUxjMzNlc0ZIbzlCUVdHMmYwVG9NUVVFcE85cHd1ay0xR2QxaVVNN1ZOZGM5aXh2MzdYSlctWHZjczdqcGV2QXd4VEs5NUNObWN0NkIzdWcyUzhLZG1IV0hveTMyMG1yMDE1N1o2Sk9IUXlBZURVLWFkM2toVkJwOGJYampnbUZPZDM4NnM?oc=5",
-   "actifs": []
-  }
- },
- {
   "t": "2026-11-30T06:59:20Z",
   "agent": "Veille",
   "type": "actu",
@@ -2855,5 +2839,17 @@
   "agent": "Scanner",
   "type": "scan",
   "msg": "47 actifs analysés, 0 signal(aux). Rien qui respecte les règles."
+ },
+ {
+  "t": "2026-12-01T00:04:00Z",
+  "agent": "Chasseur de mouvements",
+  "type": "réseaux sociaux",
+  "msg": "On en parle beaucoup (Reddit, StockTwits) : AAPL, AMD, BE, CRO, DOGE, DTE, ET, GOOG, GOOGL, HOOD, LULU, MLTX"
+ },
+ {
+  "t": "2026-12-01T00:04:02Z",
+  "agent": "Chasseur de mouvements",
+  "type": "scan",
+  "msg": "607 actifs hors univers analysés, 3 en mouvement : SKHY +5.3 %, XNY +5.4 %, SPCX +2.7 %."
  }
 ]
