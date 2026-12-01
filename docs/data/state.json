@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T08:09:00Z",
+   "verifie_jusqu_a": "2026-12-01T08:10:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.427e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T08:09:00Z",
+   "verifie_jusqu_a": "2026-12-01T08:10:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55503.5,
+   "dernier_prix": 55523.6,
    "atr": 640.9446,
    "rollover": 0.7698110954064167,
    "rollover_periodes": 44
@@ -71,7 +71,7 @@
    "verifie_jusqu_a": "2026-12-01T08:10:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.46260997067449,
+   "dernier_prix": 46.46473903679604,
    "atr": 0.4821303,
    "rollover": 0.2738233296874356,
    "rollover_periodes": 21
@@ -95,7 +95,7 @@
    "verifie_jusqu_a": "2026-12-01T08:10:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.2529325513197,
+   "dernier_prix": 445.27333547175,
    "atr": 1.370347,
    "rollover": 0.028851832239982014,
    "rollover_periodes": 3
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T08:10:03Z",
+ "maj": "2026-12-01T08:11:00Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -307,24 +307,33 @@
   }
  },
  "buzz_t": "2026-12-01T07:56:33Z",
- "sources_t": "2026-12-01T07:50:32Z",
+ "sources_t": "2026-12-01T08:10:58Z",
  "actus_tendance": [
   {
    "sujet": "AI",
-   "mentions": 12,
-   "sentiment": "neutral",
+   "mentions": 7,
+   "sentiment": "bullish",
    "titres": [
-    "WSTS raises 2026 chip market forecast to $1.8 trillion as memory sales surge",
-    "Micron readies $35.16 billion buyback as CHIPS Act limits expire Dec. 9"
+    "General Catalyst puts $500 million behind Aries Global’s buy-and-hold software strategy",
+    "Morgan Stanley says the S&P 500 correction is over and lifts its 12-month target to 8,700"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 9,
+   "mentions": 6,
    "sentiment": "neutral",
    "titres": [
-    "$BTC 1D: Back Under The Broken Line",
-    "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical"
+    "Quick BITCOIN  UPDATE 4 Hour - heading into resistance.But......",
+    "BTC/USD Chart Analysis – Bullish Setup | 1 December 2026"
+   ]
+  },
+  {
+   "sujet": "ETF",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "JPMorgan BetaBuilders U.S. Treasury Bond 20+ Year ETF declares $0.3389 dividend",
+    "REX NVDA Enhanced Growth & Income ETF declares $0.166 dividend"
    ]
   },
   {
@@ -332,40 +341,43 @@
    "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Ethereum (ETH): Multi-Year Channel Support in Focus",
-    "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more"
+    "ETHUSDT - Risk-on momentum extends the rally",
+    "ETH Buyer Bitmine Steps In Again With 7,640 Coins: Here's What Swing Traders Can Do"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 1,
+   "mentions": 2,
    "sentiment": "neutral",
    "titres": [
+    "MYX/USDT (MYX Finance): +110% Post-ATL Mean-Reversion Squeeze",
     "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games"
    ]
   },
   {
-   "sujet": "ETF",
-   "mentions": 1,
+   "sujet": "Binance",
+   "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows"
+    "ETHUSDT - Risk-on momentum extends the rally",
+    "Crypto Hack Losses Fell 96% in November, but One Number Just Hit a 2026 High"
    ]
   },
   {
-   "sujet": "SEC/Regulation",
-   "mentions": 1,
+   "sujet": "Security",
+   "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Jensen Huang will not appear before House Intelligence Committee this week"
+    "South African crypto investors remain locked out five days after EasyCrypto security breach",
+    "Crypto Hack Losses Fell 96% in November, but One Number Just Hit a 2026 High"
    ]
   },
   {
-   "sujet": "Solana",
+   "sujet": "Chainlink",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Solana (SOL): HTF Support and Potential Double-Bottom Formation"
+    "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow"
    ]
   }
  ],
