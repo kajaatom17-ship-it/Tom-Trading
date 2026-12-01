@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T14:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:00:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.427e-06,
+   "dernier_prix": 3.421e-06,
    "atr": 3.3103e-08,
    "rollover": 0.2571145251456481,
    "rollover_periodes": 45
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T14:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:00:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 56123.6,
+   "dernier_prix": 55916.3,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T14:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:00:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.8280582479673,
+   "dernier_prix": 46.416294417176786,
    "atr": 0.4821303,
    "rollover": 0.29990174203861997,
    "rollover_periodes": 23
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T14:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T15:00:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 442.2068078460196,
+   "dernier_prix": 442.3978381955551,
    "atr": 1.370347,
    "rollover": 0.04808638706663669,
    "rollover_periodes": 5
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T14:58:55Z",
+ "maj": "2026-12-01T15:00:59Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T14:55:03Z",
+ "chasseur_t": "2026-12-01T15:00:52Z",
  "tendance": [
   "ASENSE",
   "BTC",
@@ -272,77 +272,77 @@
   }
  },
  "buzz_t": "2026-12-01T14:55:04Z",
- "sources_t": "2026-12-01T14:40:29Z",
+ "sources_t": "2026-12-01T15:00:56Z",
  "actus_tendance": [
+  {
+   "sujet": "Bitcoin",
+   "mentions": 12,
+   "sentiment": "bearish",
+   "titres": [
+    "H100 Adopts New Bitcoin Strategy With 3,000 Bitcoin Treasury Floor",
+    "Bitcoin miner Hut 8 signs 18-year, $7.2 billion data center lease with frontier AI lab; stock jumps 12%"
+   ]
+  },
   {
    "sujet": "AI",
    "mentions": 9,
-   "sentiment": "bullish",
-   "titres": [
-    "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-    "Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders"
-   ]
-  },
-  {
-   "sujet": "Bitcoin",
-   "mentions": 6,
-   "sentiment": "bearish",
-   "titres": [
-    "Bitcoin (BTC/USD) | Bearish Outlook – Target $53,0",
-    "Bitcoin falls back below $61,000 after a morning rebound"
-   ]
-  },
-  {
-   "sujet": "ETF",
-   "mentions": 4,
    "sentiment": "neutral",
    "titres": [
-    "iShares BBB Rate Corporate Bond ETF declares monthly distribution of $0.3493",
-    "iShares iBoxx $ Investment Grade Corporate Bond ETF declares monthly distribution of $0.4392"
+    "Nvidia CFO sees no sign of AI spending peak",
+    "NVDA 1D: Testing The Falling Trendline Into GTC"
    ]
   },
   {
    "sujet": "Stablecoins",
-   "mentions": 3,
-   "sentiment": "bullish",
+   "mentions": 4,
+   "sentiment": "neutral",
    "titres": [
-    "Whale Alert flags $200 million USDC moving from Aave to Poloniex",
-    "Japan lets tourists take tax refunds in JPYC stablecoin via Avalanche"
+    "AGT/USDT (Alaya Governance Token): +200% Post-Capitulation",
+    "COAI/USDT (ChainOpera AI): +115% Post-Accumulation Breakout"
    ]
   },
   {
-   "sujet": "SEC/Regulation",
+   "sujet": "Binance",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "Binance says withdrawal delays should clear in about 45 minutes",
+    "#BNBUSDT Buyers Defending $500 – A Potential Move to $630"
+   ]
+  },
+  {
+   "sujet": "ETF",
    "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Fidelity registers Hyperliquid fund in Delaware",
-    "Fidelity files to register a Hyperliquid fund in Delaware"
+    "iShares New York Muni Bond ETF declares monthly distribution of $0.1574",
+    "\"BlackRock Short Maturity Bond ETF declares monthly distribution of $0.198580\t\""
    ]
   },
   {
-   "sujet": "Avalanche",
+   "sujet": "Solana",
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Japan lets tourists take tax refunds in JPYC stablecoin via Avalanche",
-    "AVAX/USDT long — Signal #104"
+    "DFlow launches equities API to deepen tokenized stock liquidity on Solana",
+    "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana"
+   ]
+  },
+  {
+   "sujet": "DeFi",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "DFlow launches equities API to deepen tokenized stock liquidity on Solana",
+    "Flare simplifies XRP DeFi access in Xaman wallet with one-signature deposits"
    ]
   },
   {
    "sujet": "Institutions",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Fidelity registers Hyperliquid fund in Delaware",
-    "Fidelity files to register a Hyperliquid fund in Delaware"
-   ]
-  },
-  {
-   "sujet": "Ethereum",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.65249327 | 🚶 0.652494955 | 🚀 0.75249327 Gwei"
+    "\"BlackRock Short Maturity Bond ETF declares monthly distribution of $0.198580\t\""
    ]
   }
  ],

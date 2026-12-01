@@ -1,7 +1,7 @@
 {
- "t": "2026-12-01T14:55:09Z",
- "nb_analyses": 608,
- "nb_en_mouvement": 9,
+ "t": "2026-12-01T15:00:56Z",
+ "nb_analyses": 607,
+ "nb_en_mouvement": 6,
  "tendance": [
   "AAPL",
   "AAVE",
@@ -149,21 +149,11 @@
  },
  "candidats": [
   {
-   "sym": "EUL",
-   "pair": "EULEUR",
-   "action": false,
-   "variation_24h_pct": -11.73,
-   "volume_24h_eur": 98821.38,
-   "spread_pct": 0.3352,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
    "sym": "SYRUP",
    "pair": "SYRUPEUR",
    "action": false,
    "variation_24h_pct": 11.6,
-   "volume_24h_eur": 107102.81,
+   "volume_24h_eur": 107004.49,
    "spread_pct": 0.2652,
    "tendance": false,
    "impulsion": null
@@ -172,9 +162,9 @@
    "sym": "WLFI",
    "pair": "WLFIEUR",
    "action": false,
-   "variation_24h_pct": 10.33,
-   "volume_24h_eur": 130149.02,
-   "spread_pct": 0.2283,
+   "variation_24h_pct": 9.15,
+   "volume_24h_eur": 134216.21,
+   "spread_pct": 0.1538,
    "tendance": true,
    "impulsion": null
   },
@@ -182,9 +172,9 @@
    "sym": "SKY",
    "pair": "SKYEUR",
    "action": false,
-   "variation_24h_pct": 9.34,
-   "volume_24h_eur": 177402.3,
-   "spread_pct": 0.12,
+   "variation_24h_pct": 8.38,
+   "volume_24h_eur": 176172.72,
+   "spread_pct": 0.1009,
    "tendance": true,
    "impulsion": null
   },
@@ -192,48 +182,38 @@
    "sym": "ENA",
    "pair": "ENAEUR",
    "action": false,
-   "variation_24h_pct": 6.81,
-   "volume_24h_eur": 384784.21,
-   "spread_pct": 0.1583,
+   "variation_24h_pct": 5.97,
+   "volume_24h_eur": 380906.36,
+   "spread_pct": 0.1595,
    "tendance": false,
    "impulsion": null
   },
   {
-   "sym": "VVV",
-   "pair": "VVVEUR",
+   "sym": "BASED",
+   "pair": "BASEDEUR",
    "action": false,
-   "variation_24h_pct": 6.1,
-   "volume_24h_eur": 506821.94,
-   "spread_pct": 0.1516,
+   "variation_24h_pct": 6.07,
+   "volume_24h_eur": 137637.47,
+   "spread_pct": 0.1923,
+   "tendance": false,
+   "impulsion": null
+  },
+  {
+   "sym": "SNDK",
+   "pair": "SNDKxUSD",
+   "action": true,
+   "variation_24h_pct": -3.38,
+   "volume_24h_eur": 240091.64,
+   "spread_pct": 0.2115,
    "tendance": false,
    "impulsion": {
     "sens": "long",
-    "mouvement_pct": 3.29,
-    "volume_x": 3.7
+    "mouvement_pct": 2.03,
+    "volume_x": 3.8
    }
-  },
-  {
-   "sym": "MELANIA",
-   "pair": "MELANIAEUR",
-   "action": false,
-   "variation_24h_pct": 6.95,
-   "volume_24h_eur": 75240.05,
-   "spread_pct": 0.3332,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "PUMP",
-   "pair": "PUMPEUR",
-   "action": false,
-   "variation_24h_pct": 5.76,
-   "volume_24h_eur": 517313.6,
-   "spread_pct": 0.1105,
-   "tendance": false,
-   "impulsion": null
   }
  ],
  "ajoutes": [
-  "VVV"
+  "SNDK"
  ]
 }

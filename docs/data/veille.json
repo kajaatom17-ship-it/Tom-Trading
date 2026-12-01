@@ -1582,17 +1582,24 @@
  ],
  "alertes": [
   {
+   "sym": "TRUMP",
+   "horizon": "15 min",
+   "variation_pct": 5.83,
+   "prix": 0.7981,
+   "t": "2026-12-01T15:00:59Z"
+  },
+  {
+   "sym": "AMD",
+   "horizon": "15 min",
+   "variation_pct": 2.88,
+   "prix": 413.6932664203386,
+   "t": "2026-12-01T15:00:59Z"
+  },
+  {
    "sym": "KNTQ",
    "horizon": "15 min",
    "variation_pct": 3.32,
    "prix": 0.26141,
-   "t": "2026-12-01T14:58:56Z"
-  },
-  {
-   "sym": "TRUMP",
-   "horizon": "15 min",
-   "variation_pct": 5.41,
-   "prix": 0.7968,
    "t": "2026-12-01T14:58:56Z"
   },
   {
@@ -1615,13 +1622,6 @@
    "horizon": "15 min",
    "variation_pct": 2.62,
    "prix": 80.08636133951951,
-   "t": "2026-12-01T14:58:56Z"
-  },
-  {
-   "sym": "AMD",
-   "horizon": "15 min",
-   "variation_pct": 1.84,
-   "prix": 409.52730947677895,
    "t": "2026-12-01T14:58:56Z"
   },
   {
@@ -1706,5 +1706,5 @@
  "erreurs_sources": [
   "Google (Federal Reserve): HTTP Error 429: Too Many Requests"
  ],
- "t": "2026-12-01T14:58:56Z"
+ "t": "2026-12-01T15:00:59Z"
 }
