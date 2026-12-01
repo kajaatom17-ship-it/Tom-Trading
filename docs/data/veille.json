@@ -1585,6 +1585,14 @@
  ],
  "alertes": [
   {
+   "sym": "CRCL",
+   "horizon": "15 min",
+   "variation_pct": -1.62,
+   "prix": 46.132446548817676,
+   "t": "2026-12-01T15:06:49Z",
+   "position": "en notre faveur"
+  },
+  {
    "sym": "MSTR",
    "horizon": "15 min",
    "variation_pct": -1.5,
@@ -1618,14 +1626,6 @@
    "variation_pct": 2.08,
    "prix": 104.2491616518903,
    "t": "2026-12-01T14:58:56Z"
-  },
-  {
-   "sym": "CRCL",
-   "horizon": "15 min",
-   "variation_pct": 1.8,
-   "prix": 46.8280582479673,
-   "t": "2026-12-01T14:58:56Z",
-   "position": "contre nous"
   },
   {
    "sym": "NVDA",
@@ -1707,5 +1707,5 @@
  ],
  "t_actus": "2026-12-01T15:02:54Z",
  "erreurs_sources": [],
- "t": "2026-12-01T15:04:48Z"
+ "t": "2026-12-01T15:06:49Z"
 }
