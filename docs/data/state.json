@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T12:56:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:58:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.432e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T12:56:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:58:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 56112.4,
+   "dernier_prix": 56054.1,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T12:56:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:58:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.632580098088646,
+   "dernier_prix": 47.63432678468294,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T12:56:00Z",
+   "verifie_jusqu_a": "2026-12-01T12:58:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 444.75409084658753,
+   "dernier_prix": 444.770399977998,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T12:56:38Z",
+ "maj": "2026-12-01T12:58:43Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T12:52:48Z",
+ "chasseur_t": "2026-12-01T12:58:38Z",
  "tendance": [
   "XTEN",
   "EVAA",
@@ -302,29 +302,38 @@
   }
  },
  "buzz_t": "2026-12-01T12:52:49Z",
- "sources_t": "2026-12-01T12:38:20Z",
+ "sources_t": "2026-12-01T12:58:42Z",
  "actus_tendance": [
   {
    "sujet": "Bitcoin",
-   "mentions": 10,
+   "mentions": 12,
    "sentiment": "neutral",
    "titres": [
-    "Bitcoin flirts with $60,000 after worst month since June 2022",
-    "Bitcoin investor’s Destiny project in Nevis would let only crypto banks in under new bill"
+    "Live updates: Bitcoin bounces after disastrous November",
+    "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
    ]
   },
   {
    "sujet": "AI",
-   "mentions": 8,
+   "mentions": 7,
+   "sentiment": "bullish",
+   "titres": [
+    "Live updates: Bitcoin bounces after disastrous November",
+    "S&P 500 logs third straight monthly loss as AI stocks drag November down 3.1%"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Aehr Test Systems lands first production order from OpenLight Photonics",
-    "OpenAI struggles to raise $20 billion as cash burn concerns mount: Report"
+    "⛽ ETH Gas: 🐢 0.209482717 | 🚶 0.209483981 | 🚀 0.230433074 Gwei",
+    "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 4,
+   "mentions": 3,
    "sentiment": "bearish",
    "titres": [
     "Bitcoin flirts with $60,000 after worst month since June 2022",
@@ -332,19 +341,38 @@
    ]
   },
   {
-   "sujet": "Ethereum",
-   "mentions": 1,
-   "sentiment": "bullish",
+   "sujet": "SEC/Regulation",
+   "mentions": 2,
+   "sentiment": "neutral",
    "titres": [
-    "Ethereum (ETH/USD) depicts a high-reward bullish reversal"
+    "S&P 500 logs third straight monthly loss as AI stocks drag November down 3.1%",
+    "Brent Kovar jailed 12 years for crypto Ponzi an SEC ban didn't stop"
    ]
   },
   {
    "sujet": "Stablecoins",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity",
+    "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support"
+   ]
+  },
+  {
+   "sujet": "Solana",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "Solana tops monthly app revenue with $85.6M in November",
+    "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price"
+   ]
+  },
+  {
+   "sujet": "Binance",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Tether Bets on Multisig Bitcoin Loans via Banks as It Invests in Debifi"
+    "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity"
    ]
   }
  ],
