@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T10:54:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.431e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T10:54:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 56014.6,
+   "dernier_prix": 56013.0,
    "atr": 640.9446,
    "rollover": 0.7698110954064167,
    "rollover_periodes": 44
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T10:54:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.326930296010765,
+   "dernier_prix": 47.33516483516483,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T10:54:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:56:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.0324577225574,
+   "dernier_prix": 445.1098901098901,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T10:54:30Z",
+ "maj": "2026-12-01T10:56:33Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T10:50:39Z",
+ "chasseur_t": "2026-12-01T10:56:28Z",
  "tendance": [
   "XTEN",
   "EVAA",
@@ -297,38 +297,38 @@
   }
  },
  "buzz_t": "2026-12-01T10:50:40Z",
- "sources_t": "2026-12-01T10:35:17Z",
+ "sources_t": "2026-12-01T10:56:32Z",
  "actus_tendance": [
   {
    "sujet": "AI",
    "mentions": 15,
-   "sentiment": "neutral",
+   "sentiment": "bullish",
    "titres": [
-    "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-    "Nvidia expands its open AI model lineup for enterprises and industries"
+    "洛杉磯開價 3000 萬美元豪宅，建商「願意用 AI 公司股票」換房子",
+    "Cerebras and Nvidia team up to split AI inference across two kinds of hardware"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 6,
+   "mentions": 7,
    "sentiment": "neutral",
    "titres": [
-    "Trump Media Retires $883.5 Million in Debt With Bitcoin-Backed Financing",
-    "Anthropic Calls Its Claude-Found Quantum Attack on Lattice Math ‘Galactic’ in Cost"
+    "BTC/USD 1H Analysis – Rejection at Resistance, Bearish Pullback",
+    "BTCUSD – Institutional (SMC) Analysis | Order Block, Liquidity"
    ]
   },
   {
-   "sujet": "SEC/Regulation",
-   "mentions": 4,
-   "sentiment": "bullish",
+   "sujet": "Stablecoins",
+   "mentions": 2,
+   "sentiment": "neutral",
    "titres": [
-    "Nvidia’s Megaspeed problem puts Jensen Huang under scrutiny",
-    "Tacit unveils silent speech headphones that read your lips for AI"
+    "BERA/USDT (Berachain): +110% Oversold Mean-Reversion Squeeze Set",
+    "JCT/USDT (Janction): +200% High-Beta Mean-Reversion Squeeze"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 3,
+   "mentions": 2,
    "sentiment": "neutral",
    "titres": [
     "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937",
@@ -336,28 +336,11 @@
    ]
   },
   {
-   "sujet": "Institutions",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "US BTC ETFs Shed $502M in 2026, on Track for Their First Year of Net Outflows",
-    "WisdomTree wins UK regulatory approval to operate as a registered crypto provider"
-   ]
-  },
-  {
-   "sujet": "Binance",
+   "sujet": "SEC/Regulation",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Binance Executive Tied to Drug Traffickers"
-   ]
-  },
-  {
-   "sujet": "Coinbase",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "WisdomTree wins UK regulatory approval to operate as a registered crypto provider"
+    "SK Hynix says no decision yet on building an Ohio DRAM fab this year"
    ]
   }
  ],
