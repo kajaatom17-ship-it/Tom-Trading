@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T11:35:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:37:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.43e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T11:35:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:37:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 56099.2,
+   "dernier_prix": 56058.8,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T11:35:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:37:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.79266940884398,
+   "dernier_prix": 47.67270362125667,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T11:35:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:37:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.27707289366884,
+   "dernier_prix": 445.26891472229096,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T11:35:24Z",
+ "maj": "2026-12-01T11:37:28Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T11:31:36Z",
+ "chasseur_t": "2026-12-01T11:37:23Z",
  "tendance": [
   "XTEN",
   "EVAA",
@@ -302,50 +302,76 @@
   }
  },
  "buzz_t": "2026-12-01T11:25:47Z",
- "sources_t": "2026-12-01T11:16:48Z",
+ "sources_t": "2026-12-01T11:37:26Z",
  "actus_tendance": [
   {
-   "sujet": "AI",
-   "mentions": 15,
-   "sentiment": "bullish",
-   "titres": [
-    "洛杉磯開價 3000 萬美元豪宅，建商「願意用 AI 公司股票」換房子",
-    "Cerebras and Nvidia team up to split AI inference across two kinds of hardware"
-   ]
-  },
-  {
    "sujet": "Bitcoin",
-   "mentions": 7,
+   "mentions": 10,
    "sentiment": "neutral",
    "titres": [
-    "BTC/USD 1H Analysis – Rejection at Resistance, Bearish Pullback",
-    "BTCUSD – Institutional (SMC) Analysis | Order Block, Liquidity"
-   ]
-  },
-  {
-   "sujet": "Stablecoins",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "BERA/USDT (Berachain): +110% Oversold Mean-Reversion Squeeze Set",
-    "JCT/USDT (Janction): +200% High-Beta Mean-Reversion Squeeze"
+    "Strategy Spent $855M on STRC and Just $216M on Bitcoin in November",
+    "4 Year-Low is in??? BTC Cycles"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 2,
+   "mentions": 8,
    "sentiment": "neutral",
    "titres": [
-    "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937",
-    "iShares iBonds Dec 2027 Term Corporate ETF declares monthly distribution of $0.0859"
+    "iShares Short-Term California Muni Active ETF declares monthly distribution of $0.1068",
+    "iShares Total USD Fixed Income Market ETF declares monthly distribution of $0.2133"
+   ]
+  },
+  {
+   "sujet": "AI",
+   "mentions": 4,
+   "sentiment": "neutral",
+   "titres": [
+    "Anthropic CEO calls for AI development slowdown to enhance safety measures",
+    "Anthropic stock jumps 10% premarket, adding $118B in value after record IPO"
    ]
   },
   {
    "sujet": "SEC/Regulation",
+   "mentions": 3,
+   "sentiment": "neutral",
+   "titres": [
+    "Binance’s lawyers reportedly serve $6.5B freeze notices to 23,500 addresses",
+    "Japan may allow crypto ETFs as early as 2028, Nikkei reports"
+   ]
+  },
+  {
+   "sujet": "Binance",
+   "mentions": 3,
+   "sentiment": "neutral",
+   "titres": [
+    "Binance’s lawyers reportedly serve $6.5B freeze notices to 23,500 addresses",
+    "Binance Executive Tied to Drug Traffickers"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "⛽ ETH Gas: 🐢 0.156135638 | 🚶 0.156136902 | 🚀 0.173949202 Gwei",
+    "US Stock Alert: BitMine Immersion Surges on December 1: Increased ETH Holdings, AI Crypto Concerns, and Tokenization"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "SK Hynix says no decision yet on building an Ohio DRAM fab this year"
+    "Bitget Upgrades Private Wealth Management (PWM), Opening Diversified Stablecoin Yield From 50,000 USD"
+   ]
+  },
+  {
+   "sujet": "XRP",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Will XRP Repeat Its December Pattern? It Has Held 6 Times in 7"
    ]
   }
  ],
