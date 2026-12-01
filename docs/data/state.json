@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T09:10:00Z",
+   "verifie_jusqu_a": "2026-12-01T09:12:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.427e-06,
+   "dernier_prix": 3.422e-06,
    "atr": 3.3103e-08,
    "rollover": 0.2514008690313004,
    "rollover_periodes": 44
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T09:10:00Z",
+   "verifie_jusqu_a": "2026-12-01T09:12:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55833.1,
+   "dernier_prix": 55783.6,
    "atr": 640.9446,
    "rollover": 0.7698110954064167,
    "rollover_periodes": 44
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T09:10:00Z",
+   "verifie_jusqu_a": "2026-12-01T09:12:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.05526588287042,
+   "dernier_prix": 47.058715714036964,
    "atr": 0.4821303,
    "rollover": 0.2738233296874356,
    "rollover_periodes": 21
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T09:10:00Z",
+   "verifie_jusqu_a": "2026-12-01T09:12:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 446.003280581341,
+   "dernier_prix": 446.03597906872307,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T09:10:18Z",
+ "maj": "2026-12-01T09:12:18Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T09:06:29Z",
+ "chasseur_t": "2026-12-01T09:12:15Z",
  "tendance": [
   "EVAA",
   "XTEN",
@@ -307,41 +307,33 @@
   }
  },
  "buzz_t": "2026-12-01T09:06:30Z",
- "sources_t": "2026-12-01T08:51:45Z",
+ "sources_t": "2026-12-01T09:12:17Z",
  "actus_tendance": [
   {
-   "sujet": "AI",
-   "mentions": 9,
-   "sentiment": "neutral",
-   "titres": [
-    "Binance Brings China’s Tokenized AI Stocks Into Crypto Margin Trading",
-    "微软 AI CEO 苏莱曼：反对为 Claude 提供福祉保护"
-   ]
-  },
-  {
    "sujet": "Bitcoin",
-   "mentions": 7,
+   "mentions": 8,
    "sentiment": "neutral",
    "titres": [
-    "BTC: $60k strike leads both OI sides, a pin reading near spot",
-    "Bitcoin Fell Below $58K Over an AI Encryption Paper That Broke ‘Nothing’"
+    "Bitcoin has lost a quarter of its value in a month!",
+    "BTC | Short Case for Today"
    ]
   },
   {
-   "sujet": "Ethereum",
-   "mentions": 2,
+   "sujet": "AI",
+   "mentions": 6,
    "sentiment": "neutral",
    "titres": [
-    "⛽ ETH Gas: 🐢 0.052212122 | 🚶 0.052214199 | 🚀 0.052222122 Gwei",
-    "贝莱德过去 24 小时向 Coinbase Prime 转移约 3.66 亿美元 BTC 和 ETH"
+    "$650 IS BACK IN SIGHT! ZEC Faces Growing AI Threats",
+    "Time spent checking AI work tops euro-area no-gain reasons, ECB survey shows"
    ]
   },
   {
-   "sujet": "Binance",
-   "mentions": 1,
+   "sujet": "ETF",
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "Binance Brings China’s Tokenized AI Stocks Into Crypto Margin Trading"
+    "Schwab U.S. TIPS ETF declares monthly distribution of $0.1290",
+    "Schwab 5-10 Year Corporate Bond ETF declares monthly distribution of $0.0937"
    ]
   },
   {
@@ -353,14 +345,6 @@
    ]
   },
   {
-   "sujet": "Coinbase",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "贝莱德过去 24 小时向 Coinbase Prime 转移约 3.66 亿美元 BTC 和 ETH"
-   ]
-  },
-  {
    "sujet": "Layer 2",
    "mentions": 1,
    "sentiment": "neutral",
@@ -369,11 +353,19 @@
    ]
   },
   {
-   "sujet": "SEC/Regulation",
+   "sujet": "Stablecoins",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "Megaspeed approves about $13 billion in AI equipment and data center contracts"
+    "MYX/USDT (MYX Finance): +110% Post-ATL Mean-Reversion Squeeze"
+   ]
+  },
+  {
+   "sujet": "Chainlink",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "LINK Reserve Adds $4.4M in Chainlink, Its 69th Straight Week Without an Outflow"
    ]
   }
  ],
