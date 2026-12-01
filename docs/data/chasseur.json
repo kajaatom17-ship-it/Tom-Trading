@@ -1,14 +1,12 @@
 {
- "t": "2026-12-01T09:18:07Z",
+ "t": "2026-12-01T09:23:57Z",
  "nb_analyses": 608,
  "nb_en_mouvement": 5,
  "tendance": [
   "AAPL",
   "ALGO",
-  "B",
-  "BA",
+  "ANET",
   "BE",
-  "BNB",
   "BTC",
   "BTW",
   "ET",
@@ -17,24 +15,24 @@
   "GOOG",
   "GOOGL",
   "HYPE",
+  "INTU",
   "KNTQ",
   "LIT",
-  "MRVL",
+  "MELANIA",
   "MSTR",
   "MU",
   "NBIS",
   "NLST",
-  "NTDOY",
   "NVDA",
   "PEARL",
   "PENGU",
   "QQQ",
   "RBRK",
-  "RIG",
   "RKLB",
   "SHOP",
   "SKYD",
   "SNDK",
+  "SNOW",
   "SOL",
   "SOXL",
   "SPCX",
@@ -43,6 +41,8 @@
   "TRLV",
   "TSLA",
   "USD1",
+  "VKTX",
+  "VRT",
   "WLFI",
   "XTEN",
   "ZEC"
@@ -55,7 +55,7 @@
   },
   "SPY": {
    "source": "Reddit",
-   "mentions": 226,
+   "mentions": 228,
    "x_vs_hier": 2.0
   },
   "QQQ": {
@@ -66,7 +66,7 @@
   "MU": {
    "source": "Reddit",
    "mentions": 107,
-   "x_vs_hier": 2.6
+   "x_vs_hier": 2.5
   },
   "GOOG": {
    "source": "Reddit + StockTwits",
@@ -91,7 +91,7 @@
   "SPCX": {
    "source": "Reddit",
    "mentions": 78,
-   "x_vs_hier": 2.9
+   "x_vs_hier": 2.8
   },
   "AAPL": {
    "source": "Reddit",
@@ -123,12 +123,12 @@
    "mentions": 34,
    "x_vs_hier": 2.0
   },
-  "SKYD": {
+  "RBRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "RBRK": {
+  "SKYD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -138,32 +138,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NLST": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "SHOP": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "BA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "MRVL": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "TRLV": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "B": {
+  "NLST": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -173,17 +153,37 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "RIG": {
+  "SNOW": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "BNB": {
+  "VRT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NTDOY": {
+  "VKTX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ANET": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "MELANIA": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "INTU": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "TRLV": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -194,9 +194,9 @@
    "sym": "VVV",
    "pair": "VVVEUR",
    "action": false,
-   "variation_24h_pct": 6.09,
-   "volume_24h_eur": 464393.27,
-   "spread_pct": 0.0758,
+   "variation_24h_pct": 6.22,
+   "volume_24h_eur": 463534.68,
+   "spread_pct": 0.0799,
    "tendance": false,
    "impulsion": null
   },
@@ -205,8 +205,8 @@
    "pair": "SYRUPEUR",
    "action": false,
    "variation_24h_pct": 6.7,
-   "volume_24h_eur": 132280.12,
-   "spread_pct": 0.1752,
+   "volume_24h_eur": 132113.0,
+   "spread_pct": 0.146,
    "tendance": false,
    "impulsion": null
   },
@@ -214,19 +214,9 @@
    "sym": "USELESS",
    "pair": "USELESSEUR",
    "action": false,
-   "variation_24h_pct": 5.39,
-   "volume_24h_eur": 208967.16,
-   "spread_pct": 0.198,
-   "tendance": false,
-   "impulsion": null
-  },
-  {
-   "sym": "SKY",
-   "pair": "SKYEUR",
-   "action": false,
-   "variation_24h_pct": 5.23,
-   "volume_24h_eur": 167326.24,
-   "spread_pct": 0.1247,
+   "variation_24h_pct": 5.31,
+   "volume_24h_eur": 208952.14,
+   "spread_pct": 0.1858,
    "tendance": false,
    "impulsion": null
   },
@@ -234,9 +224,19 @@
    "sym": "SNDK",
    "pair": "SNDKxUSD",
    "action": true,
-   "variation_24h_pct": -4.15,
-   "volume_24h_eur": 492771.77,
-   "spread_pct": 0.0898,
+   "variation_24h_pct": -4.21,
+   "volume_24h_eur": 484533.01,
+   "spread_pct": 0.146,
+   "tendance": true,
+   "impulsion": null
+  },
+  {
+   "sym": "MELANIA",
+   "pair": "MELANIAEUR",
+   "action": false,
+   "variation_24h_pct": 3.12,
+   "volume_24h_eur": 70933.52,
+   "spread_pct": 0.3024,
    "tendance": true,
    "impulsion": null
   }
