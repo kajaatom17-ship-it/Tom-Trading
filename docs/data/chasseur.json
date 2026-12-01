@@ -1,5 +1,5 @@
 {
- "t": "2026-12-01T00:15:48Z",
+ "t": "2026-12-01T00:21:34Z",
  "nb_analyses": 607,
  "nb_en_mouvement": 0,
  "tendance": [
@@ -7,44 +7,44 @@
   "AMD",
   "BE",
   "BTC",
-  "CRO",
-  "DOGE",
+  "CCL",
   "DTE",
   "ET",
   "EVAA",
   "GOOG",
   "GOOGL",
   "HOOD",
+  "JEPQ",
+  "JPM",
   "LINK",
   "LULU",
-  "MLTX",
   "MSTR",
   "MU",
   "NBIS",
   "NLST",
   "NNE",
   "NVDA",
+  "OPEAZZX",
   "PEARL",
   "PENGU",
   "PUMP",
   "PUMPCHAN",
   "QQQ",
   "RBRK",
+  "SHIB",
   "SKY",
   "SMMT",
   "SNDK",
   "SOL",
-  "SOXL",
   "SPCX",
   "SPY",
   "TAO",
   "TSLA",
-  "VKTX",
   "VOYG",
+  "VSTM",
   "VVV",
   "WEN",
   "WLFI",
-  "WYNN",
   "XTEN",
   "ZEC",
   "ZRO"
@@ -52,33 +52,33 @@
  "buzz_reseaux": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 533,
+   "mentions": 530,
    "x_vs_hier": 6.0
   },
   "SPY": {
    "source": "Reddit",
    "mentions": 229,
-   "x_vs_hier": 3.1
+   "x_vs_hier": 2.9
   },
   "TSLA": {
    "source": "Reddit",
-   "mentions": 112,
-   "x_vs_hier": 18.7
+   "mentions": 114,
+   "x_vs_hier": 19.0
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 112,
-   "x_vs_hier": 6.6
+   "mentions": 111,
+   "x_vs_hier": 6.5
   },
   "QQQ": {
    "source": "Reddit",
    "mentions": 104,
-   "x_vs_hier": 3.5
+   "x_vs_hier": 3.4
   },
   "SPCX": {
    "source": "Reddit",
-   "mentions": 82,
-   "x_vs_hier": 6.3
+   "mentions": 84,
+   "x_vs_hier": 7.0
   },
   "GOOG": {
    "source": "Reddit",
@@ -86,14 +86,14 @@
    "x_vs_hier": 11.3
   },
   "GOOGL": {
-   "source": "Reddit + StockTwits",
+   "source": "Reddit",
    "mentions": 79,
    "x_vs_hier": 39.5
   },
   "BE": {
    "source": "Reddit + StockTwits",
-   "mentions": 68,
-   "x_vs_hier": 68.0
+   "mentions": 72,
+   "x_vs_hier": 72.0
   },
   "AAPL": {
    "source": "Reddit",
@@ -107,18 +107,18 @@
   },
   "DTE": {
    "source": "Reddit",
-   "mentions": 54,
-   "x_vs_hier": 2.5
+   "mentions": 52,
+   "x_vs_hier": 2.4
   },
   "AMD": {
    "source": "Reddit",
    "mentions": 49,
-   "x_vs_hier": 2.3
+   "x_vs_hier": 2.2
   },
   "NBIS": {
    "source": "Reddit",
    "mentions": 42,
-   "x_vs_hier": 3.8
+   "x_vs_hier": 3.2
   },
   "MSTR": {
    "source": "Reddit",
@@ -128,12 +128,7 @@
   "ET": {
    "source": "Reddit",
    "mentions": 34,
-   "x_vs_hier": 11.3
-  },
-  "SOXL": {
-   "source": "Reddit",
-   "mentions": 30,
-   "x_vs_hier": 2.7
+   "x_vs_hier": 8.5
   },
   "HOOD": {
    "source": "StockTwits",
@@ -150,6 +145,11 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "NLST": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "LULU": {
    "source": "StockTwits",
    "mentions": null,
@@ -160,12 +160,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MLTX": {
+  "NNE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NNE": {
+  "SHIB": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "JPM": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "VSTM": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -175,27 +185,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "NLST": {
+  "CCL": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "WYNN": {
+  "OPEAZZX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CRO": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "VKTX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "DOGE": {
+  "JEPQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
