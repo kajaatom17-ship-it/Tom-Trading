@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T10:34:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.428e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T10:34:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55898.2,
+   "dernier_prix": 55936.2,
    "atr": 640.9446,
    "rollover": 0.7698110954064167,
    "rollover_periodes": 44
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T10:34:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.191834119101024,
+   "dernier_prix": 47.192698177290744,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T10:34:00Z",
+   "verifie_jusqu_a": "2026-12-01T10:35:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 444.64686226941916,
+   "dernier_prix": 444.9754195160803,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T10:34:19Z",
+ "maj": "2026-12-01T10:35:17Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -302,41 +302,59 @@
   }
  },
  "buzz_t": "2026-12-01T10:33:19Z",
- "sources_t": "2026-12-01T10:14:43Z",
+ "sources_t": "2026-12-01T10:35:17Z",
  "actus_tendance": [
   {
-   "sujet": "Bitcoin",
-   "mentions": 8,
-   "sentiment": "bearish",
+   "sujet": "AI",
+   "mentions": 15,
+   "sentiment": "neutral",
    "titres": [
-    "BTC Bearish Opportunity Near Major Supply Watching for Seller",
-    "BTC/USD: Oversold Bounce Above $59K — Key Whale Buy/Sell Zones"
+    "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+    "Nvidia expands its open AI model lineup for enterprises and industries"
    ]
   },
   {
-   "sujet": "AI",
-   "mentions": 8,
+   "sujet": "Bitcoin",
+   "mentions": 6,
    "sentiment": "neutral",
    "titres": [
-    "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-    "‘Sathoshi’s Coins Will Be Stolen’: Hoskinson’s Quantum Scare Backfires"
+    "Trump Media Retires $883.5 Million in Debt With Bitcoin-Backed Financing",
+    "Anthropic Calls Its Claude-Found Quantum Attack on Lattice Math ‘Galactic’ in Cost"
+   ]
+  },
+  {
+   "sujet": "SEC/Regulation",
+   "mentions": 4,
+   "sentiment": "bullish",
+   "titres": [
+    "Nvidia’s Megaspeed problem puts Jensen Huang under scrutiny",
+    "Tacit unveils silent speech headphones that read your lips for AI"
    ]
   },
   {
    "sujet": "ETF",
-   "mentions": 6,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "iShares Core U.S. Aggregate Bond ETF declares monthly distribution of $0.3410",
-    "Schwab Government Money Market ETF declares monthly distribution of $0.2894"
+    "iShares iBonds Dec 2028 Term Corporate ETF declares monthly distribution of $0.0937",
+    "iShares iBonds Dec 2027 Term Corporate ETF declares monthly distribution of $0.0859"
    ]
   },
   {
-   "sujet": "Stablecoins",
+   "sujet": "Institutions",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "US BTC ETFs Shed $502M in 2026, on Track for Their First Year of Net Outflows",
+    "WisdomTree wins UK regulatory approval to operate as a registered crypto provider"
+   ]
+  },
+  {
+   "sujet": "Binance",
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "LIGHTER/USDC, Accumulation With +70% Buy-Side Imbalance"
+    "Binance Executive Tied to Drug Traffickers"
    ]
   },
   {
@@ -344,15 +362,7 @@
    "mentions": 1,
    "sentiment": "neutral",
    "titres": [
-    "LIGHTER/USDC, Accumulation With +70% Buy-Side Imbalance"
-   ]
-  },
-  {
-   "sujet": "XRP",
-   "mentions": 1,
-   "sentiment": "neutral",
-   "titres": [
-    "$XRP 4H: Pressing The Lid At 0.9586"
+    "WisdomTree wins UK regulatory approval to operate as a registered crypto provider"
    ]
   }
  ],
