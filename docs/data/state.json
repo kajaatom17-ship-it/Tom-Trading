@@ -20,7 +20,7 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T05:51:00Z",
+   "verifie_jusqu_a": "2026-12-01T05:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
    "dernier_prix": 3.443e-06,
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T05:51:00Z",
+   "verifie_jusqu_a": "2026-12-01T05:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55536.1,
+   "dernier_prix": 55459.3,
    "atr": 640.9446,
    "rollover": 0.7523153886926345,
    "rollover_periodes": 43
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T05:51:00Z",
+   "verifie_jusqu_a": "2026-12-01T05:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 46.48087782930076,
+   "dernier_prix": 46.48685382630336,
    "atr": 0.4821303,
    "rollover": 0.26078412351184344,
    "rollover_periodes": 20
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T05:51:00Z",
+   "verifie_jusqu_a": "2026-12-01T05:53:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 446.2605022726229,
+   "dernier_prix": 446.31787751053804,
    "atr": 1.370347,
    "rollover": 0.028851832239982014,
    "rollover_periodes": 3
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T05:52:00Z",
+ "maj": "2026-12-01T05:54:01Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T05:47:52Z",
+ "chasseur_t": "2026-12-01T05:53:57Z",
  "tendance": [
   "WLFI",
   "EVAA",
@@ -167,36 +167,36 @@
  "buzz": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 510,
+   "mentions": 509,
    "x_vs_hier": 3.2
   },
   "SPY": {
    "source": "Reddit",
-   "mentions": 222,
-   "x_vs_hier": 2.1
+   "mentions": 221,
+   "x_vs_hier": 2.0
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 112,
+   "mentions": 113,
    "x_vs_hier": 3.2
   },
   "QQQ": {
    "source": "Reddit",
    "mentions": 103,
-   "x_vs_hier": 2.5
+   "x_vs_hier": 2.3
   },
   "TSLA": {
    "source": "Reddit",
-   "mentions": 91,
+   "mentions": 92,
    "x_vs_hier": 2.5
   },
   "GOOG": {
-   "source": "Reddit",
+   "source": "Reddit + StockTwits",
    "mentions": 85,
    "x_vs_hier": 10.6
   },
   "GOOGL": {
-   "source": "Reddit",
+   "source": "Reddit + StockTwits",
    "mentions": 80,
    "x_vs_hier": 20.0
   },
@@ -230,22 +230,17 @@
    "mentions": 38,
    "x_vs_hier": 6.3
   },
-  "MSTR": {
-   "source": "Reddit",
-   "mentions": 36,
-   "x_vs_hier": 2.8
-  },
   "SOXL": {
    "source": "Reddit",
-   "mentions": 34,
-   "x_vs_hier": 2.0
+   "mentions": 35,
+   "x_vs_hier": 2.1
+  },
+  "MSTR": {
+   "source": "Reddit",
+   "mentions": 33,
+   "x_vs_hier": 2.4
   },
   "NLST": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "SMMT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -255,7 +250,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LULU": {
+  "SMMT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -265,22 +260,22 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "ASTS": {
+  "LULU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "PYPL": {
+  "RBRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "GEV": {
+  "SHIB": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NKE": {
+  "CRWD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -290,28 +285,23 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MRNA": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "PANW": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "CELH": {
+  "NKE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "FISV": {
+  "ASTS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   }
  },
- "buzz_t": "2026-12-01T05:36:19Z",
+ "buzz_t": "2026-12-01T05:53:58Z",
  "sources_t": "2026-12-01T05:47:55Z",
  "actus_tendance": [
   {
