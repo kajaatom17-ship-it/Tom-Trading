@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T11:06:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:07:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.431e-06,
+   "dernier_prix": 3.436e-06,
    "atr": 3.3103e-08,
    "rollover": 0.2571145251456481,
    "rollover_periodes": 45
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T11:06:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:07:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 56173.4,
+   "dernier_prix": 56159.2,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T11:06:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.588518674555345,
+   "dernier_prix": 47.5959292473138,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T11:06:00Z",
+   "verifie_jusqu_a": "2026-12-01T11:08:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.1669627974282,
+   "dernier_prix": 445.23628502596887,
    "atr": 1.370347,
    "rollover": 0.03846910965330935,
    "rollover_periodes": 4
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T11:06:06Z",
+ "maj": "2026-12-01T11:08:08Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -145,7 +145,7 @@
   "2026-12-01": 477.66
  },
  "ordres_attente": [],
- "chasseur_t": "2026-12-01T11:02:17Z",
+ "chasseur_t": "2026-12-01T11:08:02Z",
  "tendance": [
   "XTEN",
   "EVAA",
@@ -167,36 +167,36 @@
  "buzz": {
   "NVDA": {
    "source": "Reddit",
-   "mentions": 535,
+   "mentions": 540,
    "x_vs_hier": 2.6
   },
   "MU": {
    "source": "Reddit",
-   "mentions": 104,
+   "mentions": 105,
    "x_vs_hier": 2.2
   },
   "QQQ": {
    "source": "Reddit",
-   "mentions": 104,
-   "x_vs_hier": 2.3
+   "mentions": 103,
+   "x_vs_hier": 2.2
   },
   "GOOG": {
    "source": "Reddit",
    "mentions": 89,
    "x_vs_hier": 12.7
   },
-  "GOOGL": {
-   "source": "Reddit",
-   "mentions": 81,
-   "x_vs_hier": 13.5
-  },
   "BE": {
    "source": "Reddit + StockTwits",
+   "mentions": 82,
+   "x_vs_hier": 82.0
+  },
+  "GOOGL": {
+   "source": "Reddit",
    "mentions": 80,
-   "x_vs_hier": 80.0
+   "x_vs_hier": 13.3
   },
   "SPCX": {
-   "source": "Reddit",
+   "source": "Reddit + StockTwits",
    "mentions": 78,
    "x_vs_hier": 2.6
   },
@@ -207,13 +207,13 @@
   },
   "SNDK": {
    "source": "Reddit",
-   "mentions": 49,
+   "mentions": 50,
    "x_vs_hier": 2.1
   },
   "NBIS": {
    "source": "Reddit",
-   "mentions": 44,
-   "x_vs_hier": 2.8
+   "mentions": 46,
+   "x_vs_hier": 2.9
   },
   "ET": {
    "source": "Reddit",
@@ -230,17 +230,7 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "RBRK": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "NLST": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "VKTX": {
+  "INFQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -250,17 +240,17 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "MLTX": {
+  "NLST": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "INFQ": {
+  "RBRK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "OKTA": {
+  "LABD": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -270,12 +260,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
+  "XBI": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "VKTX": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "NTSK": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
   "IBIT": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "LTC": {
+  "CLSK": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -284,19 +289,9 @@
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
-  },
-  "WEN": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "LPTH": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
   }
  },
- "buzz_t": "2026-12-01T10:50:40Z",
+ "buzz_t": "2026-12-01T11:08:03Z",
  "sources_t": "2026-12-01T10:56:32Z",
  "actus_tendance": [
   {
