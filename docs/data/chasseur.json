@@ -1,11 +1,11 @@
 {
- "t": "2026-12-01T14:31:53Z",
+ "t": "2026-12-01T14:37:41Z",
  "nb_analyses": 608,
  "nb_en_mouvement": 4,
  "tendance": [
   "AAPL",
+  "ALM",
   "AM",
-  "AMTM",
   "AMZN",
   "ASENSE",
   "BB",
@@ -20,11 +20,11 @@
   "GOOGL",
   "HOOD",
   "HYPE",
-  "IBIT",
   "INFQ",
   "JEPQ",
   "KNTQ",
   "LIT",
+  "LLY",
   "LULU",
   "MLTX",
   "MONTRA",
@@ -33,11 +33,11 @@
   "QQQ",
   "RBRK",
   "SKY",
-  "SNDX",
   "TAO",
   "TRUMP",
   "VICR",
   "WLFI",
+  "XLE",
   "XTEN"
  ],
  "buzz_reseaux": {
@@ -48,43 +48,43 @@
   },
   "QQQ": {
    "source": "Reddit",
-   "mentions": 116,
-   "x_vs_hier": 2.2
+   "mentions": 115,
+   "x_vs_hier": 2.1
   },
   "GOOG": {
    "source": "Reddit",
-   "mentions": 98,
-   "x_vs_hier": 9.8
+   "mentions": 99,
+   "x_vs_hier": 9.0
   },
   "BE": {
    "source": "Reddit + StockTwits",
-   "mentions": 87,
-   "x_vs_hier": 43.5
+   "mentions": 89,
+   "x_vs_hier": 44.5
   },
   "GOOGL": {
    "source": "Reddit",
-   "mentions": 82,
-   "x_vs_hier": 8.2
+   "mentions": 79,
+   "x_vs_hier": 7.2
   },
   "AAPL": {
    "source": "Reddit",
    "mentions": 66,
-   "x_vs_hier": 4.4
+   "x_vs_hier": 4.1
   },
   "ET": {
    "source": "Reddit",
-   "mentions": 41,
-   "x_vs_hier": 4.1
+   "mentions": 40,
+   "x_vs_hier": 3.6
   },
   "AM": {
    "source": "Reddit",
    "mentions": 34,
-   "x_vs_hier": 2.3
+   "x_vs_hier": 2.1
   },
   "AMZN": {
    "source": "Reddit + StockTwits",
-   "mentions": 31,
-   "x_vs_hier": 2.8
+   "mentions": 32,
+   "x_vs_hier": 2.7
   },
   "INFQ": {
    "source": "StockTwits",
@@ -96,12 +96,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "CBRS": {
+  "MLTX": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "MLTX": {
+  "CBRS": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -111,17 +111,12 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "LULU": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
   "JEPQ": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "NLST": {
+  "LULU": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -131,22 +126,27 @@
    "mentions": null,
    "x_vs_hier": null
   },
-  "AMTM": {
+  "NLST": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
-  "SNDX": {
-   "source": "StockTwits",
-   "mentions": null,
-   "x_vs_hier": null
-  },
-  "IBIT": {
+  "LLY": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
   },
   "HOOD": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "ALM": {
+   "source": "StockTwits",
+   "mentions": null,
+   "x_vs_hier": null
+  },
+  "XLE": {
    "source": "StockTwits",
    "mentions": null,
    "x_vs_hier": null
@@ -157,9 +157,9 @@
    "sym": "SYRUP",
    "pair": "SYRUPEUR",
    "action": false,
-   "variation_24h_pct": 9.92,
-   "volume_24h_eur": 111956.46,
-   "spread_pct": 0.3684,
+   "variation_24h_pct": 10.25,
+   "volume_24h_eur": 111996.76,
+   "spread_pct": 0.3673,
    "tendance": false,
    "impulsion": null
   },
@@ -167,9 +167,9 @@
    "sym": "WLFI",
    "pair": "WLFIEUR",
    "action": false,
-   "variation_24h_pct": 7.81,
-   "volume_24h_eur": 117046.64,
-   "spread_pct": 0.3115,
+   "variation_24h_pct": 9.74,
+   "volume_24h_eur": 122251.61,
+   "spread_pct": 0.3826,
    "tendance": true,
    "impulsion": null
   },
@@ -177,19 +177,19 @@
    "sym": "SKY",
    "pair": "SKYEUR",
    "action": false,
-   "variation_24h_pct": 6.89,
-   "volume_24h_eur": 179127.4,
-   "spread_pct": 0.1433,
+   "variation_24h_pct": 7.07,
+   "volume_24h_eur": 178241.89,
+   "spread_pct": 0.1022,
    "tendance": true,
    "impulsion": null
   },
   {
-   "sym": "ENA",
-   "pair": "ENAEUR",
+   "sym": "STRK",
+   "pair": "STRKEUR",
    "action": false,
-   "variation_24h_pct": 5.32,
-   "volume_24h_eur": 375753.16,
-   "spread_pct": 0.1806,
+   "variation_24h_pct": -5.04,
+   "volume_24h_eur": 51676.56,
+   "spread_pct": 0.0775,
    "tendance": false,
    "impulsion": null
   }
