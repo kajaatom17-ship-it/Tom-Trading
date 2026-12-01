@@ -20,10 +20,10 @@
    "risque_eur": 2.442822114536317,
    "rr_net": 2.35,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T13:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:59:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-SHIB",
-   "dernier_prix": 3.412e-06,
+   "dernier_prix": 3.403e-06,
    "atr": 3.3103e-08,
    "rollover": 0.2571145251456481,
    "rollover_periodes": 45
@@ -44,10 +44,10 @@
    "risque_eur": 4.883674475466303,
    "rr_net": 2.01,
    "ouvert_le": "2026-11-23T23:05:57Z",
-   "verifie_jusqu_a": "2026-12-01T13:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:59:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261123-230557-BTC",
-   "dernier_prix": 55592.4,
+   "dernier_prix": 55583.6,
    "atr": 640.9446,
    "rollover": 0.7873068021201989,
    "rollover_periodes": 45
@@ -68,10 +68,10 @@
    "risque_eur": 4.8488648473811296,
    "rr_net": 3.09,
    "ouvert_le": "2026-11-27T18:08:24Z",
-   "verifie_jusqu_a": "2026-12-01T13:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:59:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261127-180824-CRCL",
-   "dernier_prix": 47.246696035242294,
+   "dernier_prix": 47.24799691621465,
    "atr": 0.4821303,
    "rollover": 0.2868625358630278,
    "rollover_periodes": 22
@@ -92,10 +92,10 @@
    "risque_eur": 1.1709544029222718,
    "rr_net": 2.06,
    "ouvert_le": "2026-11-30T17:09:43Z",
-   "verifie_jusqu_a": "2026-12-01T13:58:00Z",
+   "verifie_jusqu_a": "2026-12-01T13:59:00Z",
    "duree_max_h": 192.0,
    "decision_id": "S-20261130-170943-MSFT",
-   "dernier_prix": 445.2643171806168,
+   "dernier_prix": 445.2765769982654,
    "atr": 1.370347,
    "rollover": 0.04808638706663669,
    "rollover_periodes": 5
@@ -121,7 +121,7 @@
  },
  "coupe_circuit": false,
  "cree_le": "2026-11-13T14:05:39Z",
- "maj": "2026-12-01T13:58:57Z",
+ "maj": "2026-12-01T13:59:54Z",
  "seq": 33,
  "equity_debut_jour": {
   "2026-11-13": 500.0,
@@ -282,69 +282,42 @@
   }
  },
  "buzz_t": "2026-12-01T13:45:23Z",
- "sources_t": "2026-12-01T13:39:39Z",
+ "sources_t": "2026-12-01T13:59:53Z",
  "actus_tendance": [
   {
    "sujet": "AI",
-   "mentions": 10,
+   "mentions": 12,
    "sentiment": "bullish",
    "titres": [
-    "BlackRock Investment Institute shifts to tactical overweight on US equities",
-    "CrowdStrike and AWS expand partnership with multibillion-dollar AI security commitment"
+    "Wedbush sees limited impact from Anthropic’s six-week AI pretraining delay",
+    "Nvidia’s Huang warns US must retain AI leadership amid China export tensions"
    ]
   },
   {
    "sujet": "Bitcoin",
-   "mentions": 7,
+   "mentions": 9,
    "sentiment": "neutral",
    "titres": [
-    "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows",
-    "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan"
+    "Bitcoin: Monthly Gaussian Channel signalling bottom again?",
+    "Abu Dhabi Securities Exchange to list Grayscale’s Bitcoin and Ether ETFs from December 9"
+   ]
+  },
+  {
+   "sujet": "ETF",
+   "mentions": 6,
+   "sentiment": "neutral",
+   "titres": [
+    "Abu Dhabi Securities Exchange to list Grayscale’s Bitcoin and Ether ETFs from December 9",
+    "iShares 1-5 Year Investment Grade Corporate Bond ETF declares monthly distribution of $0.2068"
    ]
   },
   {
    "sujet": "Institutions",
-   "mentions": 4,
+   "mentions": 3,
    "sentiment": "neutral",
    "titres": [
-    "BlackRock Investment Institute shifts to tactical overweight on US equities",
-    "Blackrock Drives $5.24B of Record $6.2B Bitcoin ETF Outflows"
-   ]
-  },
-  {
-   "sujet": "Security",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Abu Dhabi judge keeps six-week deadline for return of Binance hack assets",
-    "Judge backs six-week deadline to return crypto from Binance hack"
-   ]
-  },
-  {
-   "sujet": "Binance",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Abu Dhabi judge keeps six-week deadline for return of Binance hack assets",
-    "Judge backs six-week deadline to return crypto from Binance hack"
-   ]
-  },
-  {
-   "sujet": "Layer 2",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "NASDAQ-100 enters December struggling to turn a bounce into a recovery",
-    "92.65 Million ARB Unlock Each Month as Arbitrum Supply Grows 25% in a Single Year"
-   ]
-  },
-  {
-   "sujet": "DeFi",
-   "mentions": 2,
-   "sentiment": "neutral",
-   "titres": [
-    "Symbiotic launches Merkle Adapter for institutional DeFi strategies",
-    "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies"
+    "Abu Dhabi Securities Exchange to list Grayscale’s Bitcoin and Ether ETFs from December 9",
+    "BlackRock Investment Institute shifts to tactical overweight on US equities"
    ]
   },
   {
@@ -352,8 +325,33 @@
    "mentions": 2,
    "sentiment": "neutral",
    "titres": [
-    "Putin calls for crypto tax rules to take effect September 1",
-    "Uphold acquires DLT Finance to expand regulated services in Europe"
+    "Nvidia’s Huang warns US must retain AI leadership amid China export tensions",
+    "Here’s what happened in crypto today"
+   ]
+  },
+  {
+   "sujet": "Stablecoins",
+   "mentions": 2,
+   "sentiment": "neutral",
+   "titres": [
+    "WLFI/USDT (World Liberty Financial): +122% Oversold",
+    "Gloam brings private USDC payments and payroll to Starknet"
+   ]
+  },
+  {
+   "sujet": "Ethereum",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "ETH: First Long, Then the Big Dump"
+   ]
+  },
+  {
+   "sujet": "DeFi",
+   "mentions": 1,
+   "sentiment": "neutral",
+   "titres": [
+    "Here’s what happened in crypto today"
    ]
   }
  ],
